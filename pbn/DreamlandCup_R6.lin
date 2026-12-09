@@ -32,7 +32,7 @@
                 <PAIR>
                     <PAIR_NUMBER>1:6</PAIR_NUMBER>
                     <BOARDS_PLAYED>20</BOARDS_PLAYED>
-                    <PAIR_IMPS>-4.39</PAIR_IMPS>
+                    <PAIR_IMPS>-5.90</PAIR_IMPS>
                     <PLAYER>
                         <PLAYER_NAME>Wenxin Pang</PLAYER_NAME>
                         <NATIONAL_ID_NUMBER></NATIONAL_ID_NUMBER>
@@ -45,7 +45,7 @@
                 <PAIR>
                     <PAIR_NUMBER>1:7</PAIR_NUMBER>
                     <BOARDS_PLAYED>20</BOARDS_PLAYED>
-                    <PAIR_IMPS>14.35</PAIR_IMPS>
+                    <PAIR_IMPS>16.77</PAIR_IMPS>
                     <PLAYER>
                         <PLAYER_NAME>Ben Zhong</PLAYER_NAME>
                         <NATIONAL_ID_NUMBER></NATIONAL_ID_NUMBER>
@@ -65,14 +65,14 @@
                 </LABEL>
             </TEAM>
             <TEAM TEAM_ID="2" TEAM_NAME="茶馆聚朋友">
-                <TOTAL_SCORE>7.24</TOTAL_SCORE>
+                <TOTAL_SCORE>10.28</TOTAL_SCORE>
                 <CARRY_FORWARD>52.85</CARRY_FORWARD>
                 <ADJUSTMENT>0.00</ADJUSTMENT>
                 <PLACE>18</PLACE>
                 <PAIR>
                     <PAIR_NUMBER>2:1</PAIR_NUMBER>
                     <BOARDS_PLAYED>20</BOARDS_PLAYED>
-                    <PAIR_IMPS>0.58</PAIR_IMPS>
+                    <PAIR_IMPS>0.23</PAIR_IMPS>
                     <PLAYER>
                         <PLAYER_NAME>Ying Wang</PLAYER_NAME>
                         <NATIONAL_ID_NUMBER></NATIONAL_ID_NUMBER>
@@ -84,8 +84,8 @@
                 </PAIR>
                 <PAIR>
                     <PAIR_NUMBER>2:2</PAIR_NUMBER>
-                    <BOARDS_PLAYED>18</BOARDS_PLAYED>
-                    <PAIR_IMPS>-15.55</PAIR_IMPS>
+                    <BOARDS_PLAYED>20</BOARDS_PLAYED>
+                    <PAIR_IMPS>-2.94</PAIR_IMPS>
                     <PLAYER>
                         <PLAYER_NAME>Xinshan Zhao</PLAYER_NAME>
                         <NATIONAL_ID_NUMBER></NATIONAL_ID_NUMBER>
@@ -112,7 +112,7 @@
                 <PAIR>
                     <PAIR_NUMBER>3:1</PAIR_NUMBER>
                     <BOARDS_PLAYED>20</BOARDS_PLAYED>
-                    <PAIR_IMPS>-30.74</PAIR_IMPS>
+                    <PAIR_IMPS>-30.55</PAIR_IMPS>
                     <PLAYER>
                         <PLAYER_NAME>Mark Han</PLAYER_NAME>
                         <NATIONAL_ID_NUMBER></NATIONAL_ID_NUMBER>
@@ -124,8 +124,8 @@
                 </PAIR>
                 <PAIR>
                     <PAIR_NUMBER>3:2</PAIR_NUMBER>
-                    <BOARDS_PLAYED>19</BOARDS_PLAYED>
-                    <PAIR_IMPS>24.90</PAIR_IMPS>
+                    <BOARDS_PLAYED>20</BOARDS_PLAYED>
+                    <PAIR_IMPS>27.55</PAIR_IMPS>
                     <PLAYER>
                         <PLAYER_NAME>Chih-Kuang Lee</PLAYER_NAME>
                         <NATIONAL_ID_NUMBER>5198755</NATIONAL_ID_NUMBER>
@@ -145,14 +145,14 @@
                 </LABEL>
             </TEAM>
             <TEAM TEAM_ID="4" TEAM_NAME="A Team">
-                <TOTAL_SCORE>17.06</TOTAL_SCORE>
+                <TOTAL_SCORE>16.66</TOTAL_SCORE>
                 <CARRY_FORWARD>68.82</CARRY_FORWARD>
                 <ADJUSTMENT>0.00</ADJUSTMENT>
                 <PLACE>2</PLACE>
                 <PAIR>
                     <PAIR_NUMBER>4:2</PAIR_NUMBER>
-                    <BOARDS_PLAYED>17</BOARDS_PLAYED>
-                    <PAIR_IMPS>33.74</PAIR_IMPS>
+                    <BOARDS_PLAYED>20</BOARDS_PLAYED>
+                    <PAIR_IMPS>32.26</PAIR_IMPS>
                     <PLAYER>
                         <PLAYER_NAME>Qian Ren</PLAYER_NAME>
                         <NATIONAL_ID_NUMBER></NATIONAL_ID_NUMBER>
@@ -165,7 +165,7 @@
                 <PAIR>
                     <PAIR_NUMBER>4:7</PAIR_NUMBER>
                     <BOARDS_PLAYED>20</BOARDS_PLAYED>
-                    <PAIR_IMPS>-0.77</PAIR_IMPS>
+                    <PAIR_IMPS>-0.58</PAIR_IMPS>
                     <PLAYER>
                         <PLAYER_NAME>Candice Huang</PLAYER_NAME>
                         <NATIONAL_ID_NUMBER></NATIONAL_ID_NUMBER>
@@ -185,14 +185,14 @@
                 </LABEL>
             </TEAM>
             <TEAM TEAM_ID="5" TEAM_NAME="六尺巷">
-                <TOTAL_SCORE>6.59</TOTAL_SCORE>
+                <TOTAL_SCORE>5.61</TOTAL_SCORE>
                 <CARRY_FORWARD>41.80</CARRY_FORWARD>
                 <ADJUSTMENT>0.00</ADJUSTMENT>
-                <PLACE>24</PLACE>
+                <PLACE>26</PLACE>
                 <PAIR>
                     <PAIR_NUMBER>5:1</PAIR_NUMBER>
                     <BOARDS_PLAYED>20</BOARDS_PLAYED>
-                    <PAIR_IMPS>7.19</PAIR_IMPS>
+                    <PAIR_IMPS>7.32</PAIR_IMPS>
                     <PLAYER>
                         <PLAYER_NAME>Feng Liu</PLAYER_NAME>
                         <NATIONAL_ID_NUMBER></NATIONAL_ID_NUMBER>
@@ -204,8 +204,8 @@
                 </PAIR>
                 <PAIR>
                     <PAIR_NUMBER>5:2</PAIR_NUMBER>
-                    <BOARDS_PLAYED>18</BOARDS_PLAYED>
-                    <PAIR_IMPS>-24.81</PAIR_IMPS>
+                    <BOARDS_PLAYED>20</BOARDS_PLAYED>
+                    <PAIR_IMPS>-25.68</PAIR_IMPS>
                     <PLAYER>
                         <PLAYER_NAME>Zhang Xing Hua</PLAYER_NAME>
                         <NATIONAL_ID_NUMBER></NATIONAL_ID_NUMBER>
@@ -232,7 +232,7 @@
                 <PAIR>
                     <PAIR_NUMBER>6:1</PAIR_NUMBER>
                     <BOARDS_PLAYED>20</BOARDS_PLAYED>
-                    <PAIR_IMPS>7.29</PAIR_IMPS>
+                    <PAIR_IMPS>9.29</PAIR_IMPS>
                     <PLAYER>
                         <PLAYER_NAME>Roger Chu</PLAYER_NAME>
                         <NATIONAL_ID_NUMBER></NATIONAL_ID_NUMBER>
@@ -245,7 +245,7 @@
                 <PAIR>
                     <PAIR_NUMBER>6:3</PAIR_NUMBER>
                     <BOARDS_PLAYED>20</BOARDS_PLAYED>
-                    <PAIR_IMPS>8.90</PAIR_IMPS>
+                    <PAIR_IMPS>9.26</PAIR_IMPS>
                     <PLAYER>
                         <PLAYER_NAME>Qing Jiang</PLAYER_NAME>
                         <NATIONAL_ID_NUMBER>8806055</NATIONAL_ID_NUMBER>
@@ -272,7 +272,7 @@
                 <PAIR>
                     <PAIR_NUMBER>7:4</PAIR_NUMBER>
                     <BOARDS_PLAYED>20</BOARDS_PLAYED>
-                    <PAIR_IMPS>-8.90</PAIR_IMPS>
+                    <PAIR_IMPS>-9.26</PAIR_IMPS>
                     <PLAYER>
                         <PLAYER_NAME>Eric Yan</PLAYER_NAME>
                         <NATIONAL_ID_NUMBER></NATIONAL_ID_NUMBER>
@@ -285,7 +285,7 @@
                 <PAIR>
                     <PAIR_NUMBER>7:5</PAIR_NUMBER>
                     <BOARDS_PLAYED>20</BOARDS_PLAYED>
-                    <PAIR_IMPS>-7.29</PAIR_IMPS>
+                    <PAIR_IMPS>-9.29</PAIR_IMPS>
                     <PLAYER>
                         <PLAYER_NAME>Jianyong Yang</PLAYER_NAME>
                         <NATIONAL_ID_NUMBER></NATIONAL_ID_NUMBER>
@@ -305,14 +305,14 @@
                 </LABEL>
             </TEAM>
             <TEAM TEAM_ID="8" TEAM_NAME="枫雪桥缘">
-                <TOTAL_SCORE>10.00</TOTAL_SCORE>
+                <TOTAL_SCORE>10.28</TOTAL_SCORE>
                 <CARRY_FORWARD>37.71</CARRY_FORWARD>
                 <ADJUSTMENT>0.00</ADJUSTMENT>
-                <PLACE>26</PLACE>
+                <PLACE>25</PLACE>
                 <PAIR>
                     <PAIR_NUMBER>8:2</PAIR_NUMBER>
-                    <BOARDS_PLAYED>17</BOARDS_PLAYED>
-                    <PAIR_IMPS>6.42</PAIR_IMPS>
+                    <BOARDS_PLAYED>20</BOARDS_PLAYED>
+                    <PAIR_IMPS>8.35</PAIR_IMPS>
                     <PLAYER>
                         <PLAYER_NAME>Han Yi</PLAYER_NAME>
                         <NATIONAL_ID_NUMBER></NATIONAL_ID_NUMBER>
@@ -325,7 +325,7 @@
                 <PAIR>
                     <PAIR_NUMBER>8:6</PAIR_NUMBER>
                     <BOARDS_PLAYED>20</BOARDS_PLAYED>
-                    <PAIR_IMPS>-8.65</PAIR_IMPS>
+                    <PAIR_IMPS>-8.16</PAIR_IMPS>
                     <PLAYER>
                         <PLAYER_NAME>Kitty Wang</PLAYER_NAME>
                         <NATIONAL_ID_NUMBER></NATIONAL_ID_NUMBER>
@@ -352,7 +352,7 @@
                 <PAIR>
                     <PAIR_NUMBER>9:1</PAIR_NUMBER>
                     <BOARDS_PLAYED>20</BOARDS_PLAYED>
-                    <PAIR_IMPS>-5.45</PAIR_IMPS>
+                    <PAIR_IMPS>-3.39</PAIR_IMPS>
                     <PLAYER>
                         <PLAYER_NAME>Jeff Wang</PLAYER_NAME>
                         <NATIONAL_ID_NUMBER></NATIONAL_ID_NUMBER>
@@ -365,7 +365,7 @@
                 <PAIR>
                     <PAIR_NUMBER>9:3</PAIR_NUMBER>
                     <BOARDS_PLAYED>20</BOARDS_PLAYED>
-                    <PAIR_IMPS>-15.00</PAIR_IMPS>
+                    <PAIR_IMPS>-14.48</PAIR_IMPS>
                     <PLAYER>
                         <PLAYER_NAME>Darwin Qiu</PLAYER_NAME>
                         <NATIONAL_ID_NUMBER></NATIONAL_ID_NUMBER>
@@ -385,14 +385,14 @@
                 </LABEL>
             </TEAM>
             <TEAM TEAM_ID="10" TEAM_NAME="乔家大院一队">
-                <TOTAL_SCORE>2.94</TOTAL_SCORE>
+                <TOTAL_SCORE>3.34</TOTAL_SCORE>
                 <CARRY_FORWARD>62.94</CARRY_FORWARD>
                 <ADJUSTMENT>0.00</ADJUSTMENT>
-                <PLACE>12</PLACE>
+                <PLACE>11</PLACE>
                 <PAIR>
                     <PAIR_NUMBER>10:3</PAIR_NUMBER>
                     <BOARDS_PLAYED>20</BOARDS_PLAYED>
-                    <PAIR_IMPS>0.77</PAIR_IMPS>
+                    <PAIR_IMPS>0.58</PAIR_IMPS>
                     <PLAYER>
                         <PLAYER_NAME>Xiaofeng Xu</PLAYER_NAME>
                         <NATIONAL_ID_NUMBER>Xiaofeng Xu</NATIONAL_ID_NUMBER>
@@ -404,8 +404,8 @@
                 </PAIR>
                 <PAIR>
                     <PAIR_NUMBER>10:6</PAIR_NUMBER>
-                    <BOARDS_PLAYED>17</BOARDS_PLAYED>
-                    <PAIR_IMPS>-33.74</PAIR_IMPS>
+                    <BOARDS_PLAYED>20</BOARDS_PLAYED>
+                    <PAIR_IMPS>-32.26</PAIR_IMPS>
                     <PLAYER>
                         <PLAYER_NAME>David Dou</PLAYER_NAME>
                         <NATIONAL_ID_NUMBER>David</NATIONAL_ID_NUMBER>
@@ -432,7 +432,7 @@
                 <PAIR>
                     <PAIR_NUMBER>11:7</PAIR_NUMBER>
                     <BOARDS_PLAYED>20</BOARDS_PLAYED>
-                    <PAIR_IMPS>18.06</PAIR_IMPS>
+                    <PAIR_IMPS>18.61</PAIR_IMPS>
                     <PLAYER>
                         <PLAYER_NAME>Qi Li</PLAYER_NAME>
                         <NATIONAL_ID_NUMBER></NATIONAL_ID_NUMBER>
@@ -445,7 +445,7 @@
                 <PAIR>
                     <PAIR_NUMBER>11:8</PAIR_NUMBER>
                     <BOARDS_PLAYED>20</BOARDS_PLAYED>
-                    <PAIR_IMPS>-18.71</PAIR_IMPS>
+                    <PAIR_IMPS>-20.19</PAIR_IMPS>
                     <PLAYER>
                         <PLAYER_NAME>Qi Jiang</PLAYER_NAME>
                         <NATIONAL_ID_NUMBER></NATIONAL_ID_NUMBER>
@@ -472,7 +472,7 @@
                 <PAIR>
                     <PAIR_NUMBER>12:5</PAIR_NUMBER>
                     <BOARDS_PLAYED>20</BOARDS_PLAYED>
-                    <PAIR_IMPS>-14.35</PAIR_IMPS>
+                    <PAIR_IMPS>-16.77</PAIR_IMPS>
                     <PLAYER>
                         <PLAYER_NAME>Bin Hu</PLAYER_NAME>
                         <NATIONAL_ID_NUMBER></NATIONAL_ID_NUMBER>
@@ -485,7 +485,7 @@
                 <PAIR>
                     <PAIR_NUMBER>12:7</PAIR_NUMBER>
                     <BOARDS_PLAYED>20</BOARDS_PLAYED>
-                    <PAIR_IMPS>4.39</PAIR_IMPS>
+                    <PAIR_IMPS>5.90</PAIR_IMPS>
                     <PLAYER>
                         <PLAYER_NAME>Alvin Wang</PLAYER_NAME>
                         <NATIONAL_ID_NUMBER></NATIONAL_ID_NUMBER>
@@ -512,7 +512,7 @@
                 <PAIR>
                     <PAIR_NUMBER>13:1</PAIR_NUMBER>
                     <BOARDS_PLAYED>20</BOARDS_PLAYED>
-                    <PAIR_IMPS>-19.58</PAIR_IMPS>
+                    <PAIR_IMPS>-19.71</PAIR_IMPS>
                     <PLAYER>
                         <PLAYER_NAME>Ringo Chung</PLAYER_NAME>
                         <NATIONAL_ID_NUMBER></NATIONAL_ID_NUMBER>
@@ -525,7 +525,7 @@
                 <PAIR>
                     <PAIR_NUMBER>13:7</PAIR_NUMBER>
                     <BOARDS_PLAYED>20</BOARDS_PLAYED>
-                    <PAIR_IMPS>-15.13</PAIR_IMPS>
+                    <PAIR_IMPS>-16.48</PAIR_IMPS>
                     <PLAYER>
                         <PLAYER_NAME>Miroslav kovacevic</PLAYER_NAME>
                         <NATIONAL_ID_NUMBER>6176534</NATIONAL_ID_NUMBER>
@@ -552,7 +552,7 @@
                 <PAIR>
                     <PAIR_NUMBER>14:2</PAIR_NUMBER>
                     <BOARDS_PLAYED>20</BOARDS_PLAYED>
-                    <PAIR_IMPS>-11.61</PAIR_IMPS>
+                    <PAIR_IMPS>-13.55</PAIR_IMPS>
                     <PLAYER>
                         <PLAYER_NAME>Fumin Yang</PLAYER_NAME>
                         <NATIONAL_ID_NUMBER></NATIONAL_ID_NUMBER>
@@ -565,7 +565,7 @@
                 <PAIR>
                     <PAIR_NUMBER>14:6</PAIR_NUMBER>
                     <BOARDS_PLAYED>20</BOARDS_PLAYED>
-                    <PAIR_IMPS>8.94</PAIR_IMPS>
+                    <PAIR_IMPS>10.87</PAIR_IMPS>
                     <PLAYER>
                         <PLAYER_NAME>Sondra Blank</PLAYER_NAME>
                         <NATIONAL_ID_NUMBER>4863267</NATIONAL_ID_NUMBER>
@@ -592,7 +592,7 @@
                 <PAIR>
                     <PAIR_NUMBER>15:2</PAIR_NUMBER>
                     <BOARDS_PLAYED>20</BOARDS_PLAYED>
-                    <PAIR_IMPS>1.87</PAIR_IMPS>
+                    <PAIR_IMPS>2.52</PAIR_IMPS>
                     <PLAYER>
                         <PLAYER_NAME>Zheng Zhang</PLAYER_NAME>
                         <NATIONAL_ID_NUMBER></NATIONAL_ID_NUMBER>
@@ -605,7 +605,7 @@
                 <PAIR>
                     <PAIR_NUMBER>15:8</PAIR_NUMBER>
                     <BOARDS_PLAYED>20</BOARDS_PLAYED>
-                    <PAIR_IMPS>-8.10</PAIR_IMPS>
+                    <PAIR_IMPS>-6.45</PAIR_IMPS>
                     <PLAYER>
                         <PLAYER_NAME>Xiaodong Zhang</PLAYER_NAME>
                         <NATIONAL_ID_NUMBER>1620606</NATIONAL_ID_NUMBER>
@@ -632,7 +632,7 @@
                 <PAIR>
                     <PAIR_NUMBER>16:1</PAIR_NUMBER>
                     <BOARDS_PLAYED>20</BOARDS_PLAYED>
-                    <PAIR_IMPS>11.16</PAIR_IMPS>
+                    <PAIR_IMPS>11.23</PAIR_IMPS>
                     <PLAYER>
                         <PLAYER_NAME>Jerry Lan</PLAYER_NAME>
                         <NATIONAL_ID_NUMBER></NATIONAL_ID_NUMBER>
@@ -645,7 +645,7 @@
                 <PAIR>
                     <PAIR_NUMBER>16:4</PAIR_NUMBER>
                     <BOARDS_PLAYED>20</BOARDS_PLAYED>
-                    <PAIR_IMPS>-6.23</PAIR_IMPS>
+                    <PAIR_IMPS>-6.16</PAIR_IMPS>
                     <PLAYER>
                         <PLAYER_NAME>Yuan Chen</PLAYER_NAME>
                         <NATIONAL_ID_NUMBER></NATIONAL_ID_NUMBER>
@@ -672,7 +672,7 @@
                 <PAIR>
                     <PAIR_NUMBER>17:2</PAIR_NUMBER>
                     <BOARDS_PLAYED>20</BOARDS_PLAYED>
-                    <PAIR_IMPS>3.00</PAIR_IMPS>
+                    <PAIR_IMPS>2.94</PAIR_IMPS>
                     <PLAYER>
                         <PLAYER_NAME>Bing Le</PLAYER_NAME>
                         <NATIONAL_ID_NUMBER></NATIONAL_ID_NUMBER>
@@ -685,7 +685,7 @@
                 <PAIR>
                     <PAIR_NUMBER>17:6</PAIR_NUMBER>
                     <BOARDS_PLAYED>20</BOARDS_PLAYED>
-                    <PAIR_IMPS>15.55</PAIR_IMPS>
+                    <PAIR_IMPS>16.00</PAIR_IMPS>
                     <PLAYER>
                         <PLAYER_NAME>Wenbo Zhang</PLAYER_NAME>
                         <NATIONAL_ID_NUMBER>Wenbo Zhang</NATIONAL_ID_NUMBER>
@@ -711,8 +711,8 @@
                 <PLACE>30</PLACE>
                 <PAIR>
                     <PAIR_NUMBER>18:1</PAIR_NUMBER>
-                    <BOARDS_PLAYED>19</BOARDS_PLAYED>
-                    <PAIR_IMPS>-24.90</PAIR_IMPS>
+                    <BOARDS_PLAYED>20</BOARDS_PLAYED>
+                    <PAIR_IMPS>-27.55</PAIR_IMPS>
                     <PLAYER>
                         <PLAYER_NAME>Hao Wu</PLAYER_NAME>
                         <NATIONAL_ID_NUMBER></NATIONAL_ID_NUMBER>
@@ -725,7 +725,7 @@
                 <PAIR>
                     <PAIR_NUMBER>18:2</PAIR_NUMBER>
                     <BOARDS_PLAYED>20</BOARDS_PLAYED>
-                    <PAIR_IMPS>30.74</PAIR_IMPS>
+                    <PAIR_IMPS>30.55</PAIR_IMPS>
                     <PLAYER>
                         <PLAYER_NAME>Wei Xu</PLAYER_NAME>
                         <NATIONAL_ID_NUMBER></NATIONAL_ID_NUMBER>
@@ -752,7 +752,7 @@
                 <PAIR>
                     <PAIR_NUMBER>19:4</PAIR_NUMBER>
                     <BOARDS_PLAYED>20</BOARDS_PLAYED>
-                    <PAIR_IMPS>19.58</PAIR_IMPS>
+                    <PAIR_IMPS>19.71</PAIR_IMPS>
                     <PLAYER>
                         <PLAYER_NAME>Zhitao Chen</PLAYER_NAME>
                         <NATIONAL_ID_NUMBER></NATIONAL_ID_NUMBER>
@@ -765,7 +765,7 @@
                 <PAIR>
                     <PAIR_NUMBER>19:5</PAIR_NUMBER>
                     <BOARDS_PLAYED>20</BOARDS_PLAYED>
-                    <PAIR_IMPS>15.13</PAIR_IMPS>
+                    <PAIR_IMPS>16.48</PAIR_IMPS>
                     <PLAYER>
                         <PLAYER_NAME>Peter Qu</PLAYER_NAME>
                         <NATIONAL_ID_NUMBER></NATIONAL_ID_NUMBER>
@@ -788,11 +788,11 @@
                 <TOTAL_SCORE>7.70</TOTAL_SCORE>
                 <CARRY_FORWARD>58.43</CARRY_FORWARD>
                 <ADJUSTMENT>0.00</ADJUSTMENT>
-                <PLACE>11</PLACE>
+                <PLACE>12</PLACE>
                 <PAIR>
                     <PAIR_NUMBER>20:5</PAIR_NUMBER>
                     <BOARDS_PLAYED>20</BOARDS_PLAYED>
-                    <PAIR_IMPS>-7.52</PAIR_IMPS>
+                    <PAIR_IMPS>-7.58</PAIR_IMPS>
                     <PLAYER>
                         <PLAYER_NAME>Dawei Qi</PLAYER_NAME>
                         <NATIONAL_ID_NUMBER></NATIONAL_ID_NUMBER>
@@ -805,7 +805,7 @@
                 <PAIR>
                     <PAIR_NUMBER>20:6</PAIR_NUMBER>
                     <BOARDS_PLAYED>20</BOARDS_PLAYED>
-                    <PAIR_IMPS>-2.84</PAIR_IMPS>
+                    <PAIR_IMPS>-1.48</PAIR_IMPS>
                     <PLAYER>
                         <PLAYER_NAME>Fengming Chen</PLAYER_NAME>
                         <NATIONAL_ID_NUMBER>9440569</NATIONAL_ID_NUMBER>
@@ -832,7 +832,7 @@
                 <PAIR>
                     <PAIR_NUMBER>21:2</PAIR_NUMBER>
                     <BOARDS_PLAYED>20</BOARDS_PLAYED>
-                    <PAIR_IMPS>-11.16</PAIR_IMPS>
+                    <PAIR_IMPS>-11.23</PAIR_IMPS>
                     <PLAYER>
                         <PLAYER_NAME>Xiaqing Dai</PLAYER_NAME>
                         <NATIONAL_ID_NUMBER></NATIONAL_ID_NUMBER>
@@ -845,7 +845,7 @@
                 <PAIR>
                     <PAIR_NUMBER>21:3</PAIR_NUMBER>
                     <BOARDS_PLAYED>20</BOARDS_PLAYED>
-                    <PAIR_IMPS>6.23</PAIR_IMPS>
+                    <PAIR_IMPS>6.16</PAIR_IMPS>
                     <PLAYER>
                         <PLAYER_NAME>Teresa Xie</PLAYER_NAME>
                         <NATIONAL_ID_NUMBER></NATIONAL_ID_NUMBER>
@@ -872,7 +872,7 @@
                 <PAIR>
                     <PAIR_NUMBER>22:3</PAIR_NUMBER>
                     <BOARDS_PLAYED>20</BOARDS_PLAYED>
-                    <PAIR_IMPS>-1.87</PAIR_IMPS>
+                    <PAIR_IMPS>-2.52</PAIR_IMPS>
                     <PLAYER>
                         <PLAYER_NAME>Xi Xing</PLAYER_NAME>
                         <NATIONAL_ID_NUMBER></NATIONAL_ID_NUMBER>
@@ -885,7 +885,7 @@
                 <PAIR>
                     <PAIR_NUMBER>22:4</PAIR_NUMBER>
                     <BOARDS_PLAYED>20</BOARDS_PLAYED>
-                    <PAIR_IMPS>8.10</PAIR_IMPS>
+                    <PAIR_IMPS>6.45</PAIR_IMPS>
                     <PLAYER>
                         <PLAYER_NAME>Jianqiao Gu</PLAYER_NAME>
                         <NATIONAL_ID_NUMBER></NATIONAL_ID_NUMBER>
@@ -912,7 +912,7 @@
                 <PAIR>
                     <PAIR_NUMBER>23:1</PAIR_NUMBER>
                     <BOARDS_PLAYED>20</BOARDS_PLAYED>
-                    <PAIR_IMPS>7.52</PAIR_IMPS>
+                    <PAIR_IMPS>7.58</PAIR_IMPS>
                     <PLAYER>
                         <PLAYER_NAME>Xiong Yi</PLAYER_NAME>
                         <NATIONAL_ID_NUMBER>9461698</NATIONAL_ID_NUMBER>
@@ -925,7 +925,7 @@
                 <PAIR>
                     <PAIR_NUMBER>23:6</PAIR_NUMBER>
                     <BOARDS_PLAYED>20</BOARDS_PLAYED>
-                    <PAIR_IMPS>2.84</PAIR_IMPS>
+                    <PAIR_IMPS>1.48</PAIR_IMPS>
                     <PLAYER>
                         <PLAYER_NAME>Chen Zhou</PLAYER_NAME>
                         <NATIONAL_ID_NUMBER></NATIONAL_ID_NUMBER>
@@ -948,11 +948,11 @@
                 <TOTAL_SCORE>14.39</TOTAL_SCORE>
                 <CARRY_FORWARD>33.75</CARRY_FORWARD>
                 <ADJUSTMENT>0.00</ADJUSTMENT>
-                <PLACE>25</PLACE>
+                <PLACE>24</PLACE>
                 <PAIR>
                     <PAIR_NUMBER>24:1</PAIR_NUMBER>
                     <BOARDS_PLAYED>20</BOARDS_PLAYED>
-                    <PAIR_IMPS>15.00</PAIR_IMPS>
+                    <PAIR_IMPS>14.48</PAIR_IMPS>
                     <PLAYER>
                         <PLAYER_NAME>Zhang Guohui</PLAYER_NAME>
                         <NATIONAL_ID_NUMBER>8749043</NATIONAL_ID_NUMBER>
@@ -965,7 +965,7 @@
                 <PAIR>
                     <PAIR_NUMBER>24:2</PAIR_NUMBER>
                     <BOARDS_PLAYED>20</BOARDS_PLAYED>
-                    <PAIR_IMPS>5.45</PAIR_IMPS>
+                    <PAIR_IMPS>3.39</PAIR_IMPS>
                     <PLAYER>
                         <PLAYER_NAME>Chu Jin</PLAYER_NAME>
                         <NATIONAL_ID_NUMBER></NATIONAL_ID_NUMBER>
@@ -992,7 +992,7 @@
                 <PAIR>
                     <PAIR_NUMBER>25:3</PAIR_NUMBER>
                     <BOARDS_PLAYED>20</BOARDS_PLAYED>
-                    <PAIR_IMPS>11.61</PAIR_IMPS>
+                    <PAIR_IMPS>13.55</PAIR_IMPS>
                     <PLAYER>
                         <PLAYER_NAME>Jinm Liao</PLAYER_NAME>
                         <NATIONAL_ID_NUMBER></NATIONAL_ID_NUMBER>
@@ -1005,7 +1005,7 @@
                 <PAIR>
                     <PAIR_NUMBER>25:4</PAIR_NUMBER>
                     <BOARDS_PLAYED>20</BOARDS_PLAYED>
-                    <PAIR_IMPS>-8.94</PAIR_IMPS>
+                    <PAIR_IMPS>-10.87</PAIR_IMPS>
                     <PLAYER>
                         <PLAYER_NAME>John Gu</PLAYER_NAME>
                         <NATIONAL_ID_NUMBER></NATIONAL_ID_NUMBER>
@@ -1025,14 +1025,14 @@
                 </LABEL>
             </TEAM>
             <TEAM TEAM_ID="26" TEAM_NAME="巷里林泉">
-                <TOTAL_SCORE>13.41</TOTAL_SCORE>
+                <TOTAL_SCORE>14.39</TOTAL_SCORE>
                 <CARRY_FORWARD>39.60</CARRY_FORWARD>
                 <ADJUSTMENT>0.00</ADJUSTMENT>
                 <PLACE>21</PLACE>
                 <PAIR>
                     <PAIR_NUMBER>26:2</PAIR_NUMBER>
-                    <BOARDS_PLAYED>18</BOARDS_PLAYED>
-                    <PAIR_IMPS>24.81</PAIR_IMPS>
+                    <BOARDS_PLAYED>20</BOARDS_PLAYED>
+                    <PAIR_IMPS>25.68</PAIR_IMPS>
                     <PLAYER>
                         <PLAYER_NAME>Qing Wang</PLAYER_NAME>
                         <NATIONAL_ID_NUMBER></NATIONAL_ID_NUMBER>
@@ -1045,7 +1045,7 @@
                 <PAIR>
                     <PAIR_NUMBER>26:4</PAIR_NUMBER>
                     <BOARDS_PLAYED>20</BOARDS_PLAYED>
-                    <PAIR_IMPS>-7.19</PAIR_IMPS>
+                    <PAIR_IMPS>-7.32</PAIR_IMPS>
                     <PLAYER>
                         <PLAYER_NAME>Mary Ma</PLAYER_NAME>
                         <NATIONAL_ID_NUMBER></NATIONAL_ID_NUMBER>
@@ -1072,7 +1072,7 @@
                 <PAIR>
                     <PAIR_NUMBER>27:2</PAIR_NUMBER>
                     <BOARDS_PLAYED>20</BOARDS_PLAYED>
-                    <PAIR_IMPS>1.35</PAIR_IMPS>
+                    <PAIR_IMPS>1.06</PAIR_IMPS>
                     <PLAYER>
                         <PLAYER_NAME>Henry Cao</PLAYER_NAME>
                         <NATIONAL_ID_NUMBER></NATIONAL_ID_NUMBER>
@@ -1085,7 +1085,7 @@
                 <PAIR>
                     <PAIR_NUMBER>27:3</PAIR_NUMBER>
                     <BOARDS_PLAYED>20</BOARDS_PLAYED>
-                    <PAIR_IMPS>-11.29</PAIR_IMPS>
+                    <PAIR_IMPS>-10.71</PAIR_IMPS>
                     <PLAYER>
                         <PLAYER_NAME>Yanjie Chai</PLAYER_NAME>
                         <NATIONAL_ID_NUMBER></NATIONAL_ID_NUMBER>
@@ -1112,7 +1112,7 @@
                 <PAIR>
                     <PAIR_NUMBER>28:7</PAIR_NUMBER>
                     <BOARDS_PLAYED>20</BOARDS_PLAYED>
-                    <PAIR_IMPS>-15.55</PAIR_IMPS>
+                    <PAIR_IMPS>-16.00</PAIR_IMPS>
                     <PLAYER>
                         <PLAYER_NAME>Quan Chen</PLAYER_NAME>
                         <NATIONAL_ID_NUMBER></NATIONAL_ID_NUMBER>
@@ -1125,7 +1125,7 @@
                 <PAIR>
                     <PAIR_NUMBER>28:8</PAIR_NUMBER>
                     <BOARDS_PLAYED>20</BOARDS_PLAYED>
-                    <PAIR_IMPS>-3.00</PAIR_IMPS>
+                    <PAIR_IMPS>-2.94</PAIR_IMPS>
                     <PLAYER>
                         <PLAYER_NAME>David Zhang</PLAYER_NAME>
                         <NATIONAL_ID_NUMBER>7633440</NATIONAL_ID_NUMBER>
@@ -1145,14 +1145,14 @@
                 </LABEL>
             </TEAM>
             <TEAM TEAM_ID="29" TEAM_NAME="上海老克勒">
-                <TOTAL_SCORE>12.76</TOTAL_SCORE>
+                <TOTAL_SCORE>9.72</TOTAL_SCORE>
                 <CARRY_FORWARD>67.16</CARRY_FORWARD>
                 <ADJUSTMENT>0.00</ADJUSTMENT>
                 <PLACE>4</PLACE>
                 <PAIR>
                     <PAIR_NUMBER>29:6</PAIR_NUMBER>
                     <BOARDS_PLAYED>20</BOARDS_PLAYED>
-                    <PAIR_IMPS>-0.58</PAIR_IMPS>
+                    <PAIR_IMPS>-0.23</PAIR_IMPS>
                     <PLAYER>
                         <PLAYER_NAME>Jian Wang</PLAYER_NAME>
                         <NATIONAL_ID_NUMBER></NATIONAL_ID_NUMBER>
@@ -1164,8 +1164,8 @@
                 </PAIR>
                 <PAIR>
                     <PAIR_NUMBER>29:7</PAIR_NUMBER>
-                    <BOARDS_PLAYED>18</BOARDS_PLAYED>
-                    <PAIR_IMPS>15.55</PAIR_IMPS>
+                    <BOARDS_PLAYED>20</BOARDS_PLAYED>
+                    <PAIR_IMPS>2.94</PAIR_IMPS>
                     <PLAYER>
                         <PLAYER_NAME>Frank Feng</PLAYER_NAME>
                         <NATIONAL_ID_NUMBER></NATIONAL_ID_NUMBER>
@@ -1185,14 +1185,14 @@
                 </LABEL>
             </TEAM>
             <TEAM TEAM_ID="30" TEAM_NAME="Skibidi">
-                <TOTAL_SCORE>10.00</TOTAL_SCORE>
+                <TOTAL_SCORE>9.72</TOTAL_SCORE>
                 <CARRY_FORWARD>36.91</CARRY_FORWARD>
                 <ADJUSTMENT>0.00</ADJUSTMENT>
                 <PLACE>27</PLACE>
                 <PAIR>
                     <PAIR_NUMBER>30:6</PAIR_NUMBER>
-                    <BOARDS_PLAYED>17</BOARDS_PLAYED>
-                    <PAIR_IMPS>-6.42</PAIR_IMPS>
+                    <BOARDS_PLAYED>20</BOARDS_PLAYED>
+                    <PAIR_IMPS>-8.35</PAIR_IMPS>
                     <PLAYER>
                         <PLAYER_NAME>Genie Thai May</PLAYER_NAME>
                         <NATIONAL_ID_NUMBER></NATIONAL_ID_NUMBER>
@@ -1205,7 +1205,7 @@
                 <PAIR>
                     <PAIR_NUMBER>30:7</PAIR_NUMBER>
                     <BOARDS_PLAYED>20</BOARDS_PLAYED>
-                    <PAIR_IMPS>8.65</PAIR_IMPS>
+                    <PAIR_IMPS>8.16</PAIR_IMPS>
                     <PLAYER>
                         <PLAYER_NAME>Qinqin Zhang</PLAYER_NAME>
                         <NATIONAL_ID_NUMBER></NATIONAL_ID_NUMBER>
@@ -1232,7 +1232,7 @@
                 <PAIR>
                     <PAIR_NUMBER>31:1</PAIR_NUMBER>
                     <BOARDS_PLAYED>20</BOARDS_PLAYED>
-                    <PAIR_IMPS>11.29</PAIR_IMPS>
+                    <PAIR_IMPS>10.71</PAIR_IMPS>
                     <PLAYER>
                         <PLAYER_NAME>Edward Chi</PLAYER_NAME>
                         <NATIONAL_ID_NUMBER></NATIONAL_ID_NUMBER>
@@ -1245,7 +1245,7 @@
                 <PAIR>
                     <PAIR_NUMBER>31:2</PAIR_NUMBER>
                     <BOARDS_PLAYED>20</BOARDS_PLAYED>
-                    <PAIR_IMPS>-1.35</PAIR_IMPS>
+                    <PAIR_IMPS>-1.06</PAIR_IMPS>
                     <PLAYER>
                         <PLAYER_NAME>Jun Fan</PLAYER_NAME>
                         <NATIONAL_ID_NUMBER></NATIONAL_ID_NUMBER>
@@ -1272,7 +1272,7 @@
                 <PAIR>
                     <PAIR_NUMBER>32:5</PAIR_NUMBER>
                     <BOARDS_PLAYED>20</BOARDS_PLAYED>
-                    <PAIR_IMPS>-18.06</PAIR_IMPS>
+                    <PAIR_IMPS>-18.61</PAIR_IMPS>
                     <PLAYER>
                         <PLAYER_NAME>Dayong Qiu</PLAYER_NAME>
                         <NATIONAL_ID_NUMBER></NATIONAL_ID_NUMBER>
@@ -1285,7 +1285,7 @@
                 <PAIR>
                     <PAIR_NUMBER>32:7</PAIR_NUMBER>
                     <BOARDS_PLAYED>20</BOARDS_PLAYED>
-                    <PAIR_IMPS>18.71</PAIR_IMPS>
+                    <PAIR_IMPS>20.19</PAIR_IMPS>
                     <PLAYER>
                         <PLAYER_NAME>Qun Yang</PLAYER_NAME>
                         <NATIONAL_ID_NUMBER></NATIONAL_ID_NUMBER>
@@ -1835,9 +1835,9 @@
                     <LEAD>SA</LEAD>
                     <TRICKS>7</TRICKS>
                     <SCORE>100</SCORE>
-                    <NS_CROSS_IMP_POINTS>3.69</NS_CROSS_IMP_POINTS>
-                    <EW_CROSS_IMP_POINTS>-3.69</EW_CROSS_IMP_POINTS>
-                    <LIN_DATA>qx||pn|Hualin%20Gao%23%2CRoy%20Shi%23%2CBen%20Zhong%23%2CBin%20Hu%23|st||md|4SAJHJ8DQJT64CQ984%2CSQT62HT96DK875CJT%2CSK8743HK52DA2C762%2C|rh||ah|Board%2018|sv|n|mb|1H|mb|2D|mb|2H|mb|2S|mb|3C|mb|p|mb|3H|mb|p|mb|p|mb|p|pc|SA|pc|S2|pc|S7|pc|S5|pc|SJ|pc|SQ|pc|SK|pc|S9|pc|S4|pc|D3|pc|H8|pc|S6|pc|DQ|pc|D5|pc|D2|pc|D9|pc|DJ|pc|D7|pc|DA|pc|H3|pc|CA|pc|C4|pc|CT|pc|C2|pc|CK|pc|C8|pc|CJ|pc|C6|pc|C3|pc|C9|pc|H6|pc|C7|pc|DK|pc|H5|pc|H7|pc|D4|pc|C5|pc|CQ|pc|HT|pc|HK|pc|S3|pc|HQ|pc|D6|pc|ST|pc|H4|pc|HJ|pc|H9|pc|H2|pc|DT|pc|D8|pc|S8|pc|HA|mc|7|zz|3.69|pg||</LIN_DATA>
+                    <NS_CROSS_IMP_POINTS>3.68</NS_CROSS_IMP_POINTS>
+                    <EW_CROSS_IMP_POINTS>-3.68</EW_CROSS_IMP_POINTS>
+                    <LIN_DATA>qx||pn|Hualin%20Gao%23%2CRoy%20Shi%23%2CBen%20Zhong%23%2CBin%20Hu%23|st||md|4SAJHJ8DQJT64CQ984%2CSQT62HT96DK875CJT%2CSK8743HK52DA2C762%2C|rh||ah|Board%2018|sv|n|mb|1H|mb|2D|mb|2H|mb|2S|mb|3C|mb|p|mb|3H|mb|p|mb|p|mb|p|pc|SA|pc|S2|pc|S7|pc|S5|pc|SJ|pc|SQ|pc|SK|pc|S9|pc|S4|pc|D3|pc|H8|pc|S6|pc|DQ|pc|D5|pc|D2|pc|D9|pc|DJ|pc|D7|pc|DA|pc|H3|pc|CA|pc|C4|pc|CT|pc|C2|pc|CK|pc|C8|pc|CJ|pc|C6|pc|C3|pc|C9|pc|H6|pc|C7|pc|DK|pc|H5|pc|H7|pc|D4|pc|C5|pc|CQ|pc|HT|pc|HK|pc|S3|pc|HQ|pc|D6|pc|ST|pc|H4|pc|HJ|pc|H9|pc|H2|pc|DT|pc|D8|pc|S8|pc|HA|mc|7|zz|3.68|pg||</LIN_DATA>
                 </TRAVELLER_LINE>
                 <TRAVELLER_LINE>
                     <DIRECTION>EW</DIRECTION>
@@ -1848,9 +1848,9 @@
                     <LEAD>SA</LEAD>
                     <TRICKS>10</TRICKS>
                     <SCORE>-170</SCORE>
-                    <NS_CROSS_IMP_POINTS>-3.55</NS_CROSS_IMP_POINTS>
-                    <EW_CROSS_IMP_POINTS>3.55</EW_CROSS_IMP_POINTS>
-                    <LIN_DATA>qx||pn|Bob%20Hou%23%2CZhunan%20Li%23%2CAlvin%20Wang%23%2CWenxin%20Pang%23|st||md|4SAJHJ8DQJT64CQ984%2CSQT62HT96DK875CJT%2CSK8743HK52DA2C762%2C|rh||ah|Board%2018|sv|n|mb|1H|mb|2D|mb|2H|mb|2S|mb|3H|mb|p|mb|p|mb|p|pc|SA|pc|S2|pc|S3|pc|S5|pc|SJ|pc|SQ|pc|SK|pc|S9|pc|S7|pc|D3|pc|H8|pc|S6|pc|C4|pc|CJ|pc|C6|pc|C3|pc|HT|pc|H5|pc|HQ|pc|HJ|pc|CA|pc|C8|pc|CT|pc|C2|pc|C5|pc|C9|pc|H6|pc|C7|pc|ST|pc|S4|pc|D9|pc|D6|pc|H9|pc|H2|pc|H3|pc|D4|pc|D5|pc|D2|pc|H4|pc|DT|pc|HA|pc|DJ|pc|D7|pc|HK|pc|CK|pc|CQ|pc|D8|pc|S8|pc|H7|pc|DQ|pc|DK|pc|DA|mc|10|zz|-3.55|pg||</LIN_DATA>
+                    <NS_CROSS_IMP_POINTS>-3.58</NS_CROSS_IMP_POINTS>
+                    <EW_CROSS_IMP_POINTS>3.58</EW_CROSS_IMP_POINTS>
+                    <LIN_DATA>qx||pn|Bob%20Hou%23%2CZhunan%20Li%23%2CAlvin%20Wang%23%2CWenxin%20Pang%23|st||md|4SAJHJ8DQJT64CQ984%2CSQT62HT96DK875CJT%2CSK8743HK52DA2C762%2C|rh||ah|Board%2018|sv|n|mb|1H|mb|2D|mb|2H|mb|2S|mb|3H|mb|p|mb|p|mb|p|pc|SA|pc|S2|pc|S3|pc|S5|pc|SJ|pc|SQ|pc|SK|pc|S9|pc|S7|pc|D3|pc|H8|pc|S6|pc|C4|pc|CJ|pc|C6|pc|C3|pc|HT|pc|H5|pc|HQ|pc|HJ|pc|CA|pc|C8|pc|CT|pc|C2|pc|C5|pc|C9|pc|H6|pc|C7|pc|ST|pc|S4|pc|D9|pc|D6|pc|H9|pc|H2|pc|H3|pc|D4|pc|D5|pc|D2|pc|H4|pc|DT|pc|HA|pc|DJ|pc|D7|pc|HK|pc|CK|pc|CQ|pc|D8|pc|S8|pc|H7|pc|DQ|pc|DK|pc|DA|mc|10|zz|-3.58|pg||</LIN_DATA>
                 </TRAVELLER_LINE>
             </BOARD>
             <BOARD>
@@ -1865,9 +1865,9 @@
                     <LEAD>DA</LEAD>
                     <TRICKS>7</TRICKS>
                     <SCORE>200</SCORE>
-                    <NS_CROSS_IMP_POINTS>4.96</NS_CROSS_IMP_POINTS>
-                    <EW_CROSS_IMP_POINTS>-4.96</EW_CROSS_IMP_POINTS>
-                    <LIN_DATA>qx||pn|Hualin%20Gao%23%2CRoy%20Shi%23%2CBen%20Zhong%23%2CBin%20Hu%23|st||md|1SK4HT9652DAKCT854%2CSA72HQJ84DQ8CJ963%2CSQJ83HA7D975432CK%2C|rh||ah|Board%2019|sv|e|mb|p|mb|p|mb|2D|mb|p|mb|p|mb|d|mb|p|mb|3S|mb|p|mb|p|mb|p|pc|DA|pc|D8|pc|D2|pc|D6|pc|DK|pc|DQ|pc|D3|pc|DJ|pc|H5|pc|H4|pc|HA|pc|H3|pc|D4|pc|DT|pc|S4|pc|S7|pc|H8|pc|H7|pc|HK|pc|H2|pc|S5|pc|SK|pc|SA|pc|S3|pc|HJ|pc|S8|pc|C2|pc|H6|pc|SQ|pc|S6|pc|H9|pc|S2|pc|D9|pc|ST|pc|HT|pc|C3|pc|CA|pc|C4|pc|C6|pc|CK|pc|C7|pc|C5|pc|CJ|pc|SJ|pc|D7|pc|S9|pc|C8|pc|C9|pc|CQ|pc|CT|pc|HQ|pc|D5|mc|7|zz|4.96|pg||</LIN_DATA>
+                    <NS_CROSS_IMP_POINTS>4.77</NS_CROSS_IMP_POINTS>
+                    <EW_CROSS_IMP_POINTS>-4.77</EW_CROSS_IMP_POINTS>
+                    <LIN_DATA>qx||pn|Hualin%20Gao%23%2CRoy%20Shi%23%2CBen%20Zhong%23%2CBin%20Hu%23|st||md|1SK4HT9652DAKCT854%2CSA72HQJ84DQ8CJ963%2CSQJ83HA7D975432CK%2C|rh||ah|Board%2019|sv|e|mb|p|mb|p|mb|2D|mb|p|mb|p|mb|d|mb|p|mb|3S|mb|p|mb|p|mb|p|pc|DA|pc|D8|pc|D2|pc|D6|pc|DK|pc|DQ|pc|D3|pc|DJ|pc|H5|pc|H4|pc|HA|pc|H3|pc|D4|pc|DT|pc|S4|pc|S7|pc|H8|pc|H7|pc|HK|pc|H2|pc|S5|pc|SK|pc|SA|pc|S3|pc|HJ|pc|S8|pc|C2|pc|H6|pc|SQ|pc|S6|pc|H9|pc|S2|pc|D9|pc|ST|pc|HT|pc|C3|pc|CA|pc|C4|pc|C6|pc|CK|pc|C7|pc|C5|pc|CJ|pc|SJ|pc|D7|pc|S9|pc|C8|pc|C9|pc|CQ|pc|CT|pc|HQ|pc|D5|mc|7|zz|4.77|pg||</LIN_DATA>
                 </TRAVELLER_LINE>
                 <TRAVELLER_LINE>
                     <DIRECTION>EW</DIRECTION>
@@ -1878,9 +1878,9 @@
                     <LEAD>S5</LEAD>
                     <TRICKS>8</TRICKS>
                     <SCORE>90</SCORE>
-                    <NS_CROSS_IMP_POINTS>2.48</NS_CROSS_IMP_POINTS>
-                    <EW_CROSS_IMP_POINTS>-2.48</EW_CROSS_IMP_POINTS>
-                    <LIN_DATA>qx||pn|Bob%20Hou%23%2CZhunan%20Li%23%2CAlvin%20Wang%23%2CWenxin%20Pang%23|st||md|1SK4HT9652DAKCT854%2CSA72HQJ84DQ8CJ963%2CSQJ83HA7D975432CK%2C|rh||ah|Board%2019|sv|e|mb|p|mb|p|mb|2D|mb|p|mb|p|mb|p|pc|S5|pc|SK|pc|SA|pc|S3|pc|S7|pc|SQ|pc|S6|pc|S4|pc|D2|pc|D6|pc|DK|pc|D8|pc|DA|pc|DQ|pc|D3|pc|DT|pc|H2|pc|H8|pc|HA|pc|H3|pc|D9|pc|DJ|pc|C4|pc|C6|pc|ST|pc|H5|pc|S2|pc|SJ|pc|D7|pc|C7|pc|C5|pc|C3|pc|H7|pc|HK|pc|H6|pc|H4|pc|S9|pc|C8|pc|HQ|pc|S8|pc|CA|pc|CT|pc|C9|pc|CK|pc|CQ|mc|8|zz|2.48|pg||</LIN_DATA>
+                    <NS_CROSS_IMP_POINTS>2.19</NS_CROSS_IMP_POINTS>
+                    <EW_CROSS_IMP_POINTS>-2.19</EW_CROSS_IMP_POINTS>
+                    <LIN_DATA>qx||pn|Bob%20Hou%23%2CZhunan%20Li%23%2CAlvin%20Wang%23%2CWenxin%20Pang%23|st||md|1SK4HT9652DAKCT854%2CSA72HQJ84DQ8CJ963%2CSQJ83HA7D975432CK%2C|rh||ah|Board%2019|sv|e|mb|p|mb|p|mb|2D|mb|p|mb|p|mb|p|pc|S5|pc|SK|pc|SA|pc|S3|pc|S7|pc|SQ|pc|S6|pc|S4|pc|D2|pc|D6|pc|DK|pc|D8|pc|DA|pc|DQ|pc|D3|pc|DT|pc|H2|pc|H8|pc|HA|pc|H3|pc|D9|pc|DJ|pc|C4|pc|C6|pc|ST|pc|H5|pc|S2|pc|SJ|pc|D7|pc|C7|pc|C5|pc|C3|pc|H7|pc|HK|pc|H6|pc|H4|pc|S9|pc|C8|pc|HQ|pc|S8|pc|CA|pc|CT|pc|C9|pc|CK|pc|CQ|mc|8|zz|2.19|pg||</LIN_DATA>
                 </TRAVELLER_LINE>
             </BOARD>
             <BOARD>
@@ -1895,9 +1895,9 @@
                     <LEAD>SQ</LEAD>
                     <TRICKS>10</TRICKS>
                     <SCORE>-170</SCORE>
-                    <NS_CROSS_IMP_POINTS>4.92</NS_CROSS_IMP_POINTS>
-                    <EW_CROSS_IMP_POINTS>-4.92</EW_CROSS_IMP_POINTS>
-                    <LIN_DATA>qx||pn|Hualin%20Gao%23%2CRoy%20Shi%23%2CBen%20Zhong%23%2CBin%20Hu%23|st||md|2SJ972HT94DQ73CAT4%2CSKT5HKQ653D94CK76%2CSQHJDAT852CQJ9853%2C|rh||ah|Board%2020|sv|b|mb|p|mb|1C|mb|d|mb|p|mb|2H|mb|3D|mb|3H|mb|p|mb|p|mb|p|pc|SQ|pc|SA|pc|S7|pc|S5|pc|H2|pc|H4|pc|HK|pc|HJ|pc|H3|pc|C3|pc|HA|pc|H9|pc|H7|pc|HT|pc|HQ|pc|C5|pc|D4|pc|DA|pc|D6|pc|D3|pc|D2|pc|DK|pc|D7|pc|D9|pc|S3|pc|S2|pc|ST|pc|C8|pc|SK|pc|D5|pc|S4|pc|S9|pc|C7|pc|C9|pc|C2|pc|CT|pc|DQ|pc|H5|pc|D8|pc|DJ|pc|C6|pc|CJ|pc|H8|pc|C4|pc|S8|pc|SJ|pc|H6|pc|DT|pc|CK|pc|CQ|pc|S6|pc|CA|mc|10|zz|4.92|pg||</LIN_DATA>
+                    <NS_CROSS_IMP_POINTS>5.87</NS_CROSS_IMP_POINTS>
+                    <EW_CROSS_IMP_POINTS>-5.87</EW_CROSS_IMP_POINTS>
+                    <LIN_DATA>qx||pn|Hualin%20Gao%23%2CRoy%20Shi%23%2CBen%20Zhong%23%2CBin%20Hu%23|st||md|2SJ972HT94DQ73CAT4%2CSKT5HKQ653D94CK76%2CSQHJDAT852CQJ9853%2C|rh||ah|Board%2020|sv|b|mb|p|mb|1C|mb|d|mb|p|mb|2H|mb|3D|mb|3H|mb|p|mb|p|mb|p|pc|SQ|pc|SA|pc|S7|pc|S5|pc|H2|pc|H4|pc|HK|pc|HJ|pc|H3|pc|C3|pc|HA|pc|H9|pc|H7|pc|HT|pc|HQ|pc|C5|pc|D4|pc|DA|pc|D6|pc|D3|pc|D2|pc|DK|pc|D7|pc|D9|pc|S3|pc|S2|pc|ST|pc|C8|pc|SK|pc|D5|pc|S4|pc|S9|pc|C7|pc|C9|pc|C2|pc|CT|pc|DQ|pc|H5|pc|D8|pc|DJ|pc|C6|pc|CJ|pc|H8|pc|C4|pc|S8|pc|SJ|pc|H6|pc|DT|pc|CK|pc|CQ|pc|S6|pc|CA|mc|10|zz|5.87|pg||</LIN_DATA>
                 </TRAVELLER_LINE>
                 <TRAVELLER_LINE>
                     <DIRECTION>EW</DIRECTION>
@@ -1908,9 +1908,9 @@
                     <LEAD>D3</LEAD>
                     <TRICKS>10</TRICKS>
                     <SCORE>-170</SCORE>
-                    <NS_CROSS_IMP_POINTS>4.92</NS_CROSS_IMP_POINTS>
-                    <EW_CROSS_IMP_POINTS>-4.92</EW_CROSS_IMP_POINTS>
-                    <LIN_DATA>qx||pn|Bob%20Hou%23%2CZhunan%20Li%23%2CAlvin%20Wang%23%2CWenxin%20Pang%23|st||md|2SJ972HT94DQ73CAT4%2CSKT5HKQ653D94CK76%2CSQHJDAT852CQJ9853%2C|rh||ah|Board%2020|sv|b|mb|p|mb|1D|mb|1S|mb|1N|mb|2S|mb|p|mb|p|mb|p|pc|D3|pc|D4|pc|DA|pc|D6|pc|HJ|pc|HA|pc|H4|pc|H3|pc|SA|pc|S2|pc|S5|pc|SQ|pc|S3|pc|S7|pc|ST|pc|C5|pc|HK|pc|C3|pc|H7|pc|H9|pc|HQ|pc|D2|pc|H8|pc|HT|pc|H6|pc|C8|pc|H2|pc|S9|pc|SJ|pc|SK|pc|D5|pc|S4|pc|H5|pc|D8|pc|C2|pc|C4|pc|D9|pc|DT|pc|DJ|pc|DQ|pc|CA|mc|10|zz|4.92|pg||</LIN_DATA>
+                    <NS_CROSS_IMP_POINTS>5.87</NS_CROSS_IMP_POINTS>
+                    <EW_CROSS_IMP_POINTS>-5.87</EW_CROSS_IMP_POINTS>
+                    <LIN_DATA>qx||pn|Bob%20Hou%23%2CZhunan%20Li%23%2CAlvin%20Wang%23%2CWenxin%20Pang%23|st||md|2SJ972HT94DQ73CAT4%2CSKT5HKQ653D94CK76%2CSQHJDAT852CQJ9853%2C|rh||ah|Board%2020|sv|b|mb|p|mb|1D|mb|1S|mb|1N|mb|2S|mb|p|mb|p|mb|p|pc|D3|pc|D4|pc|DA|pc|D6|pc|HJ|pc|HA|pc|H4|pc|H3|pc|SA|pc|S2|pc|S5|pc|SQ|pc|S3|pc|S7|pc|ST|pc|C5|pc|HK|pc|C3|pc|H7|pc|H9|pc|HQ|pc|D2|pc|H8|pc|HT|pc|H6|pc|C8|pc|H2|pc|S9|pc|SJ|pc|SK|pc|D5|pc|S4|pc|H5|pc|D8|pc|C2|pc|C4|pc|D9|pc|DT|pc|DJ|pc|DQ|pc|CA|mc|10|zz|5.87|pg||</LIN_DATA>
                 </TRAVELLER_LINE>
             </BOARD>
         </MATCH>
@@ -1920,8 +1920,8 @@
             <ROUND_NUMBER>1</ROUND_NUMBER>
             <START_BOARD_NUMBER>1</START_BOARD_NUMBER>
             <END_BOARD_NUMBER>20</END_BOARD_NUMBER>
-            <TEAM_SCORE>7.24</TEAM_SCORE>
-            <OPPOSING_TEAM_SCORE>12.76</OPPOSING_TEAM_SCORE>
+            <TEAM_SCORE>10.28</TEAM_SCORE>
+            <OPPOSING_TEAM_SCORE>9.72</OPPOSING_TEAM_SCORE>
             <BOARD>
                 <BOARD_NUMBER>1</BOARD_NUMBER>
                 <IMPS>6</IMPS>
@@ -2444,9 +2444,9 @@
                     <LEAD>S9</LEAD>
                     <TRICKS>7</TRICKS>
                     <SCORE>-200</SCORE>
-                    <NS_CROSS_IMP_POINTS>-4.10</NS_CROSS_IMP_POINTS>
-                    <EW_CROSS_IMP_POINTS>4.10</EW_CROSS_IMP_POINTS>
-                    <LIN_DATA>qx||pn|Ying%20Wang%23%2CSheng%20Li%23%2CTeresasun%23%2CJian%20Wang%23|st||md|4SAJHJ8DQJT64CQ984%2CSQT62HT96DK875CJT%2CSK8743HK52DA2C762%2C|rh||ah|Board%2018|sv|n|mb|1H|mb|p|mb|2H|mb|p|mb|p|mb|2N|mb|p|mb|3C|mb|p|mb|p|mb|p|pc|S9|pc|SJ|pc|SQ|pc|SK|pc|S4|pc|S5|pc|SA|pc|S6|pc|DQ|pc|D5|pc|D2|pc|D3|pc|D4|pc|D8|pc|DA|pc|D9|pc|S3|pc|H3|pc|C4|pc|S2|pc|DJ|pc|D7|pc|H2|pc|C3|pc|HA|pc|H8|pc|HT|pc|H5|pc|CK|pc|C8|pc|CT|pc|C2|pc|CA|pc|C9|pc|CJ|pc|C6|pc|C5|pc|CQ|pc|H6|pc|C7|pc|HJ|pc|H9|pc|HK|pc|H4|pc|S7|pc|H7|pc|D6|pc|ST|pc|DK|pc|S8|pc|HQ|pc|DT|mc|7|zz|-4.10|pg||</LIN_DATA>
+                    <NS_CROSS_IMP_POINTS>-4.13</NS_CROSS_IMP_POINTS>
+                    <EW_CROSS_IMP_POINTS>4.13</EW_CROSS_IMP_POINTS>
+                    <LIN_DATA>qx||pn|Ying%20Wang%23%2CSheng%20Li%23%2CTeresasun%23%2CJian%20Wang%23|st||md|4SAJHJ8DQJT64CQ984%2CSQT62HT96DK875CJT%2CSK8743HK52DA2C762%2C|rh||ah|Board%2018|sv|n|mb|1H|mb|p|mb|2H|mb|p|mb|p|mb|2N|mb|p|mb|3C|mb|p|mb|p|mb|p|pc|S9|pc|SJ|pc|SQ|pc|SK|pc|S4|pc|S5|pc|SA|pc|S6|pc|DQ|pc|D5|pc|D2|pc|D3|pc|D4|pc|D8|pc|DA|pc|D9|pc|S3|pc|H3|pc|C4|pc|S2|pc|DJ|pc|D7|pc|H2|pc|C3|pc|HA|pc|H8|pc|HT|pc|H5|pc|CK|pc|C8|pc|CT|pc|C2|pc|CA|pc|C9|pc|CJ|pc|C6|pc|C5|pc|CQ|pc|H6|pc|C7|pc|HJ|pc|H9|pc|HK|pc|H4|pc|S7|pc|H7|pc|D6|pc|ST|pc|DK|pc|S8|pc|HQ|pc|DT|mc|7|zz|-4.13|pg||</LIN_DATA>
                 </TRAVELLER_LINE>
                 <TRAVELLER_LINE>
                     <DIRECTION>EW</DIRECTION>
@@ -2457,28 +2457,41 @@
                     <LEAD>DQ</LEAD>
                     <TRICKS>7</TRICKS>
                     <SCORE>50</SCORE>
-                    <NS_CROSS_IMP_POINTS>2.21</NS_CROSS_IMP_POINTS>
-                    <EW_CROSS_IMP_POINTS>-2.21</EW_CROSS_IMP_POINTS>
-                    <LIN_DATA>qx||pn|Jason%20Ji%23%2CKevin%20Xyou%23%2CFrank%20Feng%23%2CXinshan%20Zhao%23|st||md|4SAJHJ8DQJT64CQ984%2CSQT62HT96DK875CJT%2CSK8743HK52DA2C762%2C|rh||ah|Board%2018|sv|n|mb|1H|mb|p|mb|1S|mb|p|mb|2C|mb|p|mb|2H|mb|p|mb|p|mb|p|pc|DQ|pc|D5|pc|D2|pc|D9|pc|DJ|pc|D7|pc|DA|pc|D3|pc|H2|pc|H3|pc|HJ|pc|H6|pc|SA|pc|S2|pc|S3|pc|S5|pc|SJ|pc|S6|pc|SK|pc|S9|pc|S8|pc|C3|pc|H8|pc|ST|pc|D4|pc|D8|pc|HK|pc|HA|pc|HQ|pc|C4|pc|H9|pc|H5|mc|7|zz|2.21|pg||</LIN_DATA>
+                    <NS_CROSS_IMP_POINTS>2.19</NS_CROSS_IMP_POINTS>
+                    <EW_CROSS_IMP_POINTS>-2.19</EW_CROSS_IMP_POINTS>
+                    <LIN_DATA>qx||pn|Jason%20Ji%23%2CKevin%20Xyou%23%2CFrank%20Feng%23%2CXinshan%20Zhao%23|st||md|4SAJHJ8DQJT64CQ984%2CSQT62HT96DK875CJT%2CSK8743HK52DA2C762%2C|rh||ah|Board%2018|sv|n|mb|1H|mb|p|mb|1S|mb|p|mb|2C|mb|p|mb|2H|mb|p|mb|p|mb|p|pc|DQ|pc|D5|pc|D2|pc|D9|pc|DJ|pc|D7|pc|DA|pc|D3|pc|H2|pc|H3|pc|HJ|pc|H6|pc|SA|pc|S2|pc|S3|pc|S5|pc|SJ|pc|S6|pc|SK|pc|S9|pc|S8|pc|C3|pc|H8|pc|ST|pc|D4|pc|D8|pc|HK|pc|HA|pc|HQ|pc|C4|pc|H9|pc|H5|mc|7|zz|2.19|pg||</LIN_DATA>
                 </TRAVELLER_LINE>
             </BOARD>
             <BOARD>
                 <BOARD_NUMBER>19</BOARD_NUMBER>
-                <IMPS>0</IMPS>
+                <IMPS>2</IMPS>
                 <TRAVELLER_LINE>
                     <DIRECTION>NS</DIRECTION>
                     <NS_PAIR_NUMBER>2:1</NS_PAIR_NUMBER>
                     <EW_PAIR_NUMBER>29:6</EW_PAIR_NUMBER>
                     <CONTRACT>PASS</CONTRACT>
                     <SCORE>0</SCORE>
-                    <NS_CROSS_IMP_POINTS>-0.15</NS_CROSS_IMP_POINTS>
-                    <EW_CROSS_IMP_POINTS>0.15</EW_CROSS_IMP_POINTS>
-                    <LIN_DATA>qx||pn|Ying%20Wang%23%2CSheng%20Li%23%2CTeresasun%23%2CJian%20Wang%23|st||md|1SK4HT9652DAKCT854%2CSA72HQJ84DQ8CJ963%2CSQJ83HA7D975432CK%2C|rh||ah|Board%2019|sv|e|mb|p|mb|p|mb|p|mb|p|mc|0|zz|-0.15|pg||</LIN_DATA>
+                    <NS_CROSS_IMP_POINTS>-0.39</NS_CROSS_IMP_POINTS>
+                    <EW_CROSS_IMP_POINTS>0.39</EW_CROSS_IMP_POINTS>
+                    <LIN_DATA>qx||pn|Ying%20Wang%23%2CSheng%20Li%23%2CTeresasun%23%2CJian%20Wang%23|st||md|1SK4HT9652DAKCT854%2CSA72HQJ84DQ8CJ963%2CSQJ83HA7D975432CK%2C|rh||ah|Board%2019|sv|e|mb|p|mb|p|mb|p|mb|p|mc|0|zz|-0.39|pg||</LIN_DATA>
+                </TRAVELLER_LINE>
+                <TRAVELLER_LINE>
+                    <DIRECTION>EW</DIRECTION>
+                    <NS_PAIR_NUMBER>29:7</NS_PAIR_NUMBER>
+                    <EW_PAIR_NUMBER>2:2</EW_PAIR_NUMBER>
+                    <CONTRACT>1N</CONTRACT>
+                    <PLAYED_BY>S</PLAYED_BY>
+                    <LEAD>C3</LEAD>
+                    <TRICKS>6</TRICKS>
+                    <SCORE>-50</SCORE>
+                    <NS_CROSS_IMP_POINTS>-1.84</NS_CROSS_IMP_POINTS>
+                    <EW_CROSS_IMP_POINTS>1.84</EW_CROSS_IMP_POINTS>
+                    <LIN_DATA>qx||pn|Jason%20Ji%23%2CKevin%20Xyou%23%2CFrank%20Feng%23%2CXinshan%20Zhao%23|st||md|1SK4HT9652DAKCT854%2CSA72HQJ84DQ8CJ963%2CSQJ83HA7D975432CK%2C|rh||ah|Board%2019|sv|e|mb|p|mb|p|mb|1D|mb|p|mb|1H|mb|p|mb|1S|mb|p|mb|1N|mb|p|mb|p|mb|p|pc|C3|pc|CK|pc|CA|pc|C4|pc|C2|pc|C8|pc|C9|pc|D2|pc|S2|pc|S3|pc|S9|pc|SK|pc|DA|pc|D8|pc|D3|pc|D6|pc|DK|pc|DQ|pc|D4|pc|DT|pc|S4|pc|SA|pc|S8|pc|S6|pc|HQ|pc|HA|pc|H3|pc|H2|pc|SQ|pc|S5|pc|H5|pc|S7|pc|SJ|pc|ST|pc|H6|pc|H8|pc|D9|pc|DJ|pc|HT|pc|C6|pc|HK|pc|H9|pc|H4|pc|H7|pc|C7|pc|C5|pc|CJ|pc|D5|pc|HJ|pc|D7|pc|CQ|pc|CT|mc|6|zz|-1.84|pg||</LIN_DATA>
                 </TRAVELLER_LINE>
             </BOARD>
             <BOARD>
                 <BOARD_NUMBER>20</BOARD_NUMBER>
-                <IMPS>0</IMPS>
+                <IMPS>10</IMPS>
                 <TRAVELLER_LINE>
                     <DIRECTION>NS</DIRECTION>
                     <NS_PAIR_NUMBER>2:1</NS_PAIR_NUMBER>
@@ -2488,9 +2501,22 @@
                     <LEAD>SQ</LEAD>
                     <TRICKS>11</TRICKS>
                     <SCORE>-650</SCORE>
-                    <NS_CROSS_IMP_POINTS>-4.73</NS_CROSS_IMP_POINTS>
-                    <EW_CROSS_IMP_POINTS>4.73</EW_CROSS_IMP_POINTS>
-                    <LIN_DATA>qx||pn|Ying%20Wang%23%2CSheng%20Li%23%2CTeresasun%23%2CJian%20Wang%23|st||md|2SJ972HT94DQ73CAT4%2CSKT5HKQ653D94CK76%2CSQHJDAT852CQJ9853%2C|rh||ah|Board%2020|sv|b|mb|1H|mb|2N|mb|4C|an|spint|mb|p|mb|4H|mb|p|mb|p|mb|p|pc|SQ|pc|SA|pc|S7|pc|S5|pc|HA|pc|H4|pc|H3|pc|HJ|pc|H2|pc|H9|pc|HK|pc|C8|pc|D4|pc|DA|pc|D6|pc|D3|pc|D5|pc|DK|pc|D7|pc|D9|pc|C2|pc|CA|pc|C6|pc|C3|pc|HT|pc|HQ|pc|D8|pc|H7|pc|C7|pc|C9|pc|H8|pc|C4|pc|S3|pc|S2|pc|ST|pc|DT|mc|11|zz|-4.73|pg||</LIN_DATA>
+                    <NS_CROSS_IMP_POINTS>-3.77</NS_CROSS_IMP_POINTS>
+                    <EW_CROSS_IMP_POINTS>3.77</EW_CROSS_IMP_POINTS>
+                    <LIN_DATA>qx||pn|Ying%20Wang%23%2CSheng%20Li%23%2CTeresasun%23%2CJian%20Wang%23|st||md|2SJ972HT94DQ73CAT4%2CSKT5HKQ653D94CK76%2CSQHJDAT852CQJ9853%2C|rh||ah|Board%2020|sv|b|mb|1H|mb|2N|mb|4C|an|spint|mb|p|mb|4H|mb|p|mb|p|mb|p|pc|SQ|pc|SA|pc|S7|pc|S5|pc|HA|pc|H4|pc|H3|pc|HJ|pc|H2|pc|H9|pc|HK|pc|C8|pc|D4|pc|DA|pc|D6|pc|D3|pc|D5|pc|DK|pc|D7|pc|D9|pc|C2|pc|CA|pc|C6|pc|C3|pc|HT|pc|HQ|pc|D8|pc|H7|pc|C7|pc|C9|pc|H8|pc|C4|pc|S3|pc|S2|pc|ST|pc|DT|mc|11|zz|-3.77|pg||</LIN_DATA>
+                </TRAVELLER_LINE>
+                <TRAVELLER_LINE>
+                    <DIRECTION>EW</DIRECTION>
+                    <NS_PAIR_NUMBER>29:7</NS_PAIR_NUMBER>
+                    <EW_PAIR_NUMBER>2:2</EW_PAIR_NUMBER>
+                    <CONTRACT>5CX</CONTRACT>
+                    <PLAYED_BY>N</PLAYED_BY>
+                    <LEAD>HA</LEAD>
+                    <TRICKS>7</TRICKS>
+                    <SCORE>-1100</SCORE>
+                    <NS_CROSS_IMP_POINTS>-10.90</NS_CROSS_IMP_POINTS>
+                    <EW_CROSS_IMP_POINTS>10.90</EW_CROSS_IMP_POINTS>
+                    <LIN_DATA>qx||pn|Jason%20Ji%23%2CKevin%20Xyou%23%2CFrank%20Feng%23%2CXinshan%20Zhao%23|st||md|2SJ972HT94DQ73CAT4%2CSKT5HKQ653D94CK76%2CSQHJDAT852CQJ9853%2C|rh||ah|Board%2020|sv|b|mb|1H|mb|2N|an|minors|mb|3C|an|limited%20or%20better%20|mb|d|mb|p|mb|p|mb|4H|mb|p|mb|p|mb|5C|mb|p|mb|p|mb|d|mb|p|mb|p|mb|p|pc|HA|pc|H4|pc|H3|pc|HJ|pc|H2|pc|H9|pc|HQ|pc|C5|pc|CQ|pc|C2|pc|CA|pc|C6|pc|D3|pc|D4|pc|DT|pc|DJ|pc|H8|pc|HT|pc|HK|pc|C8|pc|C9|pc|S3|pc|C4|pc|CK|pc|SK|pc|SQ|pc|S4|pc|S2|pc|D9|pc|D2|pc|DK|pc|D7|pc|D6|pc|DQ|pc|C7|pc|D5|mc|7|zz|-10.90|pg||</LIN_DATA>
                 </TRAVELLER_LINE>
             </BOARD>
         </MATCH>
@@ -3024,9 +3050,9 @@
                     <LEAD>DQ</LEAD>
                     <TRICKS>7</TRICKS>
                     <SCORE>50</SCORE>
-                    <NS_CROSS_IMP_POINTS>2.21</NS_CROSS_IMP_POINTS>
-                    <EW_CROSS_IMP_POINTS>-2.21</EW_CROSS_IMP_POINTS>
-                    <LIN_DATA>qx||pn|Xueqian%20Lin%23%2CRichard%20Mei%23%2CMark%20Han%23%2CWei%20Xu%23|st||md|4SAJHJ8DQJT64CQ984%2CSQT62HT96DK875CJT%2CSK8743HK52DA2C762%2C|rh||ah|Board%2018|sv|n|mb|1H|mb|p|mb|2H|mb|p|mb|p|mb|p|pc|DQ|pc|D5|pc|D2|pc|D9|pc|SA|pc|S2|pc|S3|pc|S5|pc|SJ|pc|SQ|pc|SK|pc|S9|pc|DA|pc|D3|pc|DJ|pc|D7|pc|S4|pc|C3|pc|H8|pc|S6|pc|C4|pc|CT|pc|C2|pc|C5|pc|H6|pc|H2|pc|HQ|pc|HJ|pc|HA|pc|D4|pc|H9|pc|H5|pc|H3|pc|C8|pc|HT|pc|HK|pc|C6|mc|7|zz|2.21|pg||</LIN_DATA>
+                    <NS_CROSS_IMP_POINTS>2.19</NS_CROSS_IMP_POINTS>
+                    <EW_CROSS_IMP_POINTS>-2.19</EW_CROSS_IMP_POINTS>
+                    <LIN_DATA>qx||pn|Xueqian%20Lin%23%2CRichard%20Mei%23%2CMark%20Han%23%2CWei%20Xu%23|st||md|4SAJHJ8DQJT64CQ984%2CSQT62HT96DK875CJT%2CSK8743HK52DA2C762%2C|rh||ah|Board%2018|sv|n|mb|1H|mb|p|mb|2H|mb|p|mb|p|mb|p|pc|DQ|pc|D5|pc|D2|pc|D9|pc|SA|pc|S2|pc|S3|pc|S5|pc|SJ|pc|SQ|pc|SK|pc|S9|pc|DA|pc|D3|pc|DJ|pc|D7|pc|S4|pc|C3|pc|H8|pc|S6|pc|C4|pc|CT|pc|C2|pc|C5|pc|H6|pc|H2|pc|HQ|pc|HJ|pc|HA|pc|D4|pc|H9|pc|H5|pc|H3|pc|C8|pc|HT|pc|HK|pc|C6|mc|7|zz|2.19|pg||</LIN_DATA>
                 </TRAVELLER_LINE>
                 <TRAVELLER_LINE>
                     <DIRECTION>EW</DIRECTION>
@@ -3037,9 +3063,9 @@
                     <LEAD>SA</LEAD>
                     <TRICKS>7</TRICKS>
                     <SCORE>100</SCORE>
-                    <NS_CROSS_IMP_POINTS>3.69</NS_CROSS_IMP_POINTS>
-                    <EW_CROSS_IMP_POINTS>-3.69</EW_CROSS_IMP_POINTS>
-                    <LIN_DATA>qx||pn|Mike%20Zhang%23%2CHong%20Sun%239907807%2CHao%20Wu%23%2CChih-Kuang%20Lee%235198755|st||md|4SAJHJ8DQJT64CQ984%2CSQT62HT96DK875CJT%2CSK8743HK52DA2C762%2C|rh||ah|Board%2018|sv|n|mb|1H|mb|2D|mb|2H|mb|2S|mb|3H|mb|p|mb|p|mb|p|pc|SA|pc|S2|pc|S7|pc|S5|pc|SJ|pc|SQ|pc|SK|pc|S9|pc|S3|pc|HQ|pc|D4|pc|S6|pc|D3|pc|DT|pc|DK|pc|DA|pc|S4|pc|D9|pc|H8|pc|ST|pc|DQ|pc|D5|pc|D2|pc|H3|pc|CA|pc|C4|pc|CT|pc|C2|pc|CK|pc|C8|pc|CJ|pc|C6|pc|C5|pc|C9|pc|H6|pc|C7|pc|D7|pc|S8|pc|H4|pc|D6|pc|C3|pc|CQ|pc|HT|pc|HK|pc|H2|pc|H7|pc|HJ|pc|H9|pc|DJ|pc|D8|pc|H5|pc|HA|mc|7|zz|3.69|pg||</LIN_DATA>
+                    <NS_CROSS_IMP_POINTS>3.68</NS_CROSS_IMP_POINTS>
+                    <EW_CROSS_IMP_POINTS>-3.68</EW_CROSS_IMP_POINTS>
+                    <LIN_DATA>qx||pn|Mike%20Zhang%23%2CHong%20Sun%239907807%2CHao%20Wu%23%2CChih-Kuang%20Lee%235198755|st||md|4SAJHJ8DQJT64CQ984%2CSQT62HT96DK875CJT%2CSK8743HK52DA2C762%2C|rh||ah|Board%2018|sv|n|mb|1H|mb|2D|mb|2H|mb|2S|mb|3H|mb|p|mb|p|mb|p|pc|SA|pc|S2|pc|S7|pc|S5|pc|SJ|pc|SQ|pc|SK|pc|S9|pc|S3|pc|HQ|pc|D4|pc|S6|pc|D3|pc|DT|pc|DK|pc|DA|pc|S4|pc|D9|pc|H8|pc|ST|pc|DQ|pc|D5|pc|D2|pc|H3|pc|CA|pc|C4|pc|CT|pc|C2|pc|CK|pc|C8|pc|CJ|pc|C6|pc|C5|pc|C9|pc|H6|pc|C7|pc|D7|pc|S8|pc|H4|pc|D6|pc|C3|pc|CQ|pc|HT|pc|HK|pc|H2|pc|H7|pc|HJ|pc|H9|pc|DJ|pc|D8|pc|H5|pc|HA|mc|7|zz|3.68|pg||</LIN_DATA>
                 </TRAVELLER_LINE>
             </BOARD>
             <BOARD>
@@ -3051,9 +3077,9 @@
                     <EW_PAIR_NUMBER>18:2</EW_PAIR_NUMBER>
                     <CONTRACT>PASS</CONTRACT>
                     <SCORE>0</SCORE>
-                    <NS_CROSS_IMP_POINTS>-0.15</NS_CROSS_IMP_POINTS>
-                    <EW_CROSS_IMP_POINTS>0.15</EW_CROSS_IMP_POINTS>
-                    <LIN_DATA>qx||pn|Xueqian%20Lin%23%2CRichard%20Mei%23%2CMark%20Han%23%2CWei%20Xu%23|st||md|1SK4HT9652DAKCT854%2CSA72HQJ84DQ8CJ963%2CSQJ83HA7D975432CK%2C|rh||ah|Board%2019|sv|e|mb|p|mb|p|mb|p|mb|p|mc|0|zz|-0.15|pg||</LIN_DATA>
+                    <NS_CROSS_IMP_POINTS>-0.39</NS_CROSS_IMP_POINTS>
+                    <EW_CROSS_IMP_POINTS>0.39</EW_CROSS_IMP_POINTS>
+                    <LIN_DATA>qx||pn|Xueqian%20Lin%23%2CRichard%20Mei%23%2CMark%20Han%23%2CWei%20Xu%23|st||md|1SK4HT9652DAKCT854%2CSA72HQJ84DQ8CJ963%2CSQJ83HA7D975432CK%2C|rh||ah|Board%2019|sv|e|mb|p|mb|p|mb|p|mb|p|mc|0|zz|-0.39|pg||</LIN_DATA>
                 </TRAVELLER_LINE>
                 <TRAVELLER_LINE>
                     <DIRECTION>EW</DIRECTION>
@@ -3064,9 +3090,9 @@
                     <LEAD>S9</LEAD>
                     <TRICKS>8</TRICKS>
                     <SCORE>90</SCORE>
-                    <NS_CROSS_IMP_POINTS>2.48</NS_CROSS_IMP_POINTS>
-                    <EW_CROSS_IMP_POINTS>-2.48</EW_CROSS_IMP_POINTS>
-                    <LIN_DATA>qx||pn|Mike%20Zhang%23%2CHong%20Sun%239907807%2CHao%20Wu%23%2CChih-Kuang%20Lee%235198755|st||md|1SK4HT9652DAKCT854%2CSA72HQJ84DQ8CJ963%2CSQJ83HA7D975432CK%2C|rh||ah|Board%2019|sv|e|mb|p|mb|p|mb|2D|mb|p|mb|p|mb|p|pc|S9|pc|SK|pc|SA|pc|S3|pc|C3|pc|CK|pc|CA|pc|C4|pc|C2|pc|C5|pc|C9|pc|D2|pc|D3|pc|D6|pc|DK|pc|D8|pc|DA|pc|DQ|pc|D4|pc|DT|pc|S4|pc|S2|pc|S8|pc|ST|pc|CQ|pc|C8|pc|C6|pc|D5|pc|SQ|pc|S5|pc|CT|pc|S7|pc|SJ|pc|S6|pc|H2|pc|CJ|pc|HA|pc|H3|pc|H5|pc|H4|pc|H7|pc|HK|pc|H6|pc|H8|pc|DJ|pc|H9|pc|HJ|pc|D7|pc|C7|pc|HT|pc|HQ|pc|D9|mc|8|zz|2.48|pg||</LIN_DATA>
+                    <NS_CROSS_IMP_POINTS>2.19</NS_CROSS_IMP_POINTS>
+                    <EW_CROSS_IMP_POINTS>-2.19</EW_CROSS_IMP_POINTS>
+                    <LIN_DATA>qx||pn|Mike%20Zhang%23%2CHong%20Sun%239907807%2CHao%20Wu%23%2CChih-Kuang%20Lee%235198755|st||md|1SK4HT9652DAKCT854%2CSA72HQJ84DQ8CJ963%2CSQJ83HA7D975432CK%2C|rh||ah|Board%2019|sv|e|mb|p|mb|p|mb|2D|mb|p|mb|p|mb|p|pc|S9|pc|SK|pc|SA|pc|S3|pc|C3|pc|CK|pc|CA|pc|C4|pc|C2|pc|C5|pc|C9|pc|D2|pc|D3|pc|D6|pc|DK|pc|D8|pc|DA|pc|DQ|pc|D4|pc|DT|pc|S4|pc|S2|pc|S8|pc|ST|pc|CQ|pc|C8|pc|C6|pc|D5|pc|SQ|pc|S5|pc|CT|pc|S7|pc|SJ|pc|S6|pc|H2|pc|CJ|pc|HA|pc|H3|pc|H5|pc|H4|pc|H7|pc|HK|pc|H6|pc|H8|pc|DJ|pc|H9|pc|HJ|pc|D7|pc|C7|pc|HT|pc|HQ|pc|D9|mc|8|zz|2.19|pg||</LIN_DATA>
                 </TRAVELLER_LINE>
             </BOARD>
             <BOARD>
@@ -3081,9 +3107,22 @@
                     <LEAD>DA</LEAD>
                     <TRICKS>10</TRICKS>
                     <SCORE>-620</SCORE>
-                    <NS_CROSS_IMP_POINTS>-3.85</NS_CROSS_IMP_POINTS>
-                    <EW_CROSS_IMP_POINTS>3.85</EW_CROSS_IMP_POINTS>
-                    <LIN_DATA>qx||pn|Xueqian%20Lin%23%2CRichard%20Mei%23%2CMark%20Han%23%2CWei%20Xu%23|st||md|2SJ972HT94DQ73CAT4%2CSKT5HKQ653D94CK76%2CSQHJDAT852CQJ9853%2C|rh||ah|Board%2020|sv|b|mb|1H|mb|2N|an|%20%2A%20mm%20%5B0%3A10%5D|mb|4C|an|%20%2A%20splinter%20%5B0%3A12%5D|mb|p|mb|4H|mb|p|mb|p|mb|p|pc|DA|pc|D6|pc|D3|pc|D4|pc|SQ|pc|SA|pc|S2|pc|S5|pc|H2|pc|H4|pc|HK|pc|HJ|pc|HQ|pc|C3|pc|H7|pc|H9|pc|H3|pc|C5|pc|HA|pc|HT|pc|S3|pc|S7|pc|SK|pc|D2|pc|ST|pc|C8|pc|S4|pc|SJ|pc|CA|pc|C6|pc|C9|pc|C2|pc|C4|pc|CK|pc|CJ|pc|S6|mc|10|zz|-3.85|pg||</LIN_DATA>
+                    <NS_CROSS_IMP_POINTS>-2.90</NS_CROSS_IMP_POINTS>
+                    <EW_CROSS_IMP_POINTS>2.90</EW_CROSS_IMP_POINTS>
+                    <LIN_DATA>qx||pn|Xueqian%20Lin%23%2CRichard%20Mei%23%2CMark%20Han%23%2CWei%20Xu%23|st||md|2SJ972HT94DQ73CAT4%2CSKT5HKQ653D94CK76%2CSQHJDAT852CQJ9853%2C|rh||ah|Board%2020|sv|b|mb|1H|mb|2N|an|%20%2A%20mm%20%5B0%3A10%5D|mb|4C|an|%20%2A%20splinter%20%5B0%3A12%5D|mb|p|mb|4H|mb|p|mb|p|mb|p|pc|DA|pc|D6|pc|D3|pc|D4|pc|SQ|pc|SA|pc|S2|pc|S5|pc|H2|pc|H4|pc|HK|pc|HJ|pc|HQ|pc|C3|pc|H7|pc|H9|pc|H3|pc|C5|pc|HA|pc|HT|pc|S3|pc|S7|pc|SK|pc|D2|pc|ST|pc|C8|pc|S4|pc|SJ|pc|CA|pc|C6|pc|C9|pc|C2|pc|C4|pc|CK|pc|CJ|pc|S6|mc|10|zz|-2.90|pg||</LIN_DATA>
+                </TRAVELLER_LINE>
+                <TRAVELLER_LINE>
+                    <DIRECTION>EW</DIRECTION>
+                    <NS_PAIR_NUMBER>18:1</NS_PAIR_NUMBER>
+                    <EW_PAIR_NUMBER>3:2</EW_PAIR_NUMBER>
+                    <CONTRACT>4S</CONTRACT>
+                    <PLAYED_BY>E</PLAYED_BY>
+                    <LEAD>H10</LEAD>
+                    <TRICKS>10</TRICKS>
+                    <SCORE>-620</SCORE>
+                    <NS_CROSS_IMP_POINTS>-2.90</NS_CROSS_IMP_POINTS>
+                    <EW_CROSS_IMP_POINTS>2.90</EW_CROSS_IMP_POINTS>
+                    <LIN_DATA>qx||pn|Mike%20Zhang%23%2CHong%20Sun%239907807%2CHao%20Wu%23%2CChih-Kuang%20Lee%235198755|st||md|2SJ972HT94DQ73CAT4%2CSKT5HKQ653D94CK76%2CSQHJDAT852CQJ9853%2C|rh||ah|Board%2020|sv|b|mb|p|mb|p|mb|1S|mb|p|mb|2C|an|%20%2A%20Drury%20%5B0%3A07%5D|mb|p|mb|2D|an|normal%20opening|mb|p|mb|2H|mb|3C|mb|4S|mb|p|mb|p|mb|p|pc|HT|pc|H3|pc|HJ|pc|HA|pc|SA|pc|S2|pc|S5|pc|SQ|pc|S3|pc|S7|pc|ST|pc|D2|pc|HK|pc|C3|pc|H7|pc|H4|pc|HQ|pc|C5|pc|H8|pc|H9|pc|H5|pc|D5|pc|H2|pc|S9|pc|D3|pc|D4|pc|DA|pc|D6|pc|DT|pc|DK|pc|D7|pc|D9|pc|S4|pc|SJ|pc|SK|pc|D8|pc|H6|pc|C8|pc|C2|pc|C4|pc|C7|pc|CQ|pc|S8|pc|CT|pc|S6|pc|CA|pc|C6|pc|C9|pc|DJ|pc|DQ|pc|CK|pc|CJ|mc|10|zz|-2.90|pg||</LIN_DATA>
                 </TRAVELLER_LINE>
             </BOARD>
         </MATCH>
@@ -3093,8 +3132,8 @@
             <ROUND_NUMBER>1</ROUND_NUMBER>
             <START_BOARD_NUMBER>1</START_BOARD_NUMBER>
             <END_BOARD_NUMBER>20</END_BOARD_NUMBER>
-            <TEAM_SCORE>17.06</TEAM_SCORE>
-            <OPPOSING_TEAM_SCORE>2.94</OPPOSING_TEAM_SCORE>
+            <TEAM_SCORE>16.66</TEAM_SCORE>
+            <OPPOSING_TEAM_SCORE>3.34</OPPOSING_TEAM_SCORE>
             <BOARD>
                 <BOARD_NUMBER>1</BOARD_NUMBER>
                 <IMPS>-5</IMPS>
@@ -3617,23 +3656,49 @@
                     <LEAD>DQ</LEAD>
                     <TRICKS>7</TRICKS>
                     <SCORE>50</SCORE>
-                    <NS_CROSS_IMP_POINTS>2.21</NS_CROSS_IMP_POINTS>
-                    <EW_CROSS_IMP_POINTS>-2.21</EW_CROSS_IMP_POINTS>
-                    <LIN_DATA>qx||pn|Michael%20Wang%239496742%2CHai%20Hu%23%2CCandice%20Huang%23%2CXiaofeng%20Xu%23Xiaofeng%20Xu|st||md|4SAJHJ8DQJT64CQ984%2CSQT62HT96DK875CJT%2CSK8743HK52DA2C762%2C|rh||ah|Board%2018|sv|n|mb|1H|mb|p|mb|2H|mb|p|mb|p|mb|p|pc|DQ|pc|D5|pc|D2|pc|D3|pc|DJ|pc|D7|pc|DA|pc|D9|pc|C7|pc|CA|pc|C4|pc|CT|pc|S9|pc|SJ|pc|SQ|pc|SK|pc|C2|pc|CK|pc|C8|pc|CJ|pc|S5|pc|SA|pc|S2|pc|S3|pc|CQ|pc|HT|pc|C6|pc|C3|pc|ST|pc|S4|pc|C5|pc|H8|pc|C9|pc|S6|pc|S7|pc|H3|pc|HA|pc|HJ|pc|H6|pc|H2|pc|H4|pc|D4|pc|H9|pc|HK|pc|S8|mc|7|zz|2.21|pg||</LIN_DATA>
+                    <NS_CROSS_IMP_POINTS>2.19</NS_CROSS_IMP_POINTS>
+                    <EW_CROSS_IMP_POINTS>-2.19</EW_CROSS_IMP_POINTS>
+                    <LIN_DATA>qx||pn|Michael%20Wang%239496742%2CHai%20Hu%23%2CCandice%20Huang%23%2CXiaofeng%20Xu%23Xiaofeng%20Xu|st||md|4SAJHJ8DQJT64CQ984%2CSQT62HT96DK875CJT%2CSK8743HK52DA2C762%2C|rh||ah|Board%2018|sv|n|mb|1H|mb|p|mb|2H|mb|p|mb|p|mb|p|pc|DQ|pc|D5|pc|D2|pc|D3|pc|DJ|pc|D7|pc|DA|pc|D9|pc|C7|pc|CA|pc|C4|pc|CT|pc|S9|pc|SJ|pc|SQ|pc|SK|pc|C2|pc|CK|pc|C8|pc|CJ|pc|S5|pc|SA|pc|S2|pc|S3|pc|CQ|pc|HT|pc|C6|pc|C3|pc|ST|pc|S4|pc|C5|pc|H8|pc|C9|pc|S6|pc|S7|pc|H3|pc|HA|pc|HJ|pc|H6|pc|H2|pc|H4|pc|D4|pc|H9|pc|HK|pc|S8|mc|7|zz|2.19|pg||</LIN_DATA>
+                </TRAVELLER_LINE>
+                <TRAVELLER_LINE>
+                    <DIRECTION>EW</DIRECTION>
+                    <NS_PAIR_NUMBER>10:6</NS_PAIR_NUMBER>
+                    <EW_PAIR_NUMBER>4:2</EW_PAIR_NUMBER>
+                    <CONTRACT>3H</CONTRACT>
+                    <PLAYED_BY>E</PLAYED_BY>
+                    <LEAD>DQ</LEAD>
+                    <TRICKS>8</TRICKS>
+                    <SCORE>50</SCORE>
+                    <NS_CROSS_IMP_POINTS>2.19</NS_CROSS_IMP_POINTS>
+                    <EW_CROSS_IMP_POINTS>-2.19</EW_CROSS_IMP_POINTS>
+                    <LIN_DATA>qx||pn|Wensheng%20Wang%23%2CTiger%20Hu%23%2CDavid%20Dou%23David%2CQian%20Ren%23|st||md|4SAJHJ8DQJT64CQ984%2CSQT62HT96DK875CJT%2CSK8743HK52DA2C762%2C|rh||ah|Board%2018|sv|n|mb|1H|mb|p|mb|2H|mb|p|mb|p|mb|3D|mb|p|mb|p|mb|3H|mb|p|mb|p|mb|p|pc|DQ|pc|D5|pc|D2|pc|D3|pc|DJ|pc|D7|pc|DA|pc|D9|pc|C7|pc|CA|pc|C9|pc|CT|pc|CK|pc|C4|pc|CJ|pc|C2|pc|C3|pc|C8|pc|H6|pc|C6|pc|DK|pc|H2|pc|H3|pc|D4|pc|C5|pc|CQ|pc|H9|pc|HK|pc|H5|pc|HQ|pc|H8|pc|HT|pc|HA|pc|HJ|pc|S2|pc|S3|pc|H7|pc|D6|pc|S6|pc|S4|mc|8|zz|2.19|pg||</LIN_DATA>
                 </TRAVELLER_LINE>
             </BOARD>
             <BOARD>
                 <BOARD_NUMBER>19</BOARD_NUMBER>
-                <IMPS>0</IMPS>
+                <IMPS>-3</IMPS>
                 <TRAVELLER_LINE>
                     <DIRECTION>NS</DIRECTION>
                     <NS_PAIR_NUMBER>4:7</NS_PAIR_NUMBER>
                     <EW_PAIR_NUMBER>10:3</EW_PAIR_NUMBER>
                     <CONTRACT>PASS</CONTRACT>
                     <SCORE>0</SCORE>
-                    <NS_CROSS_IMP_POINTS>-0.15</NS_CROSS_IMP_POINTS>
-                    <EW_CROSS_IMP_POINTS>0.15</EW_CROSS_IMP_POINTS>
-                    <LIN_DATA>qx||pn|Michael%20Wang%239496742%2CHai%20Hu%23%2CCandice%20Huang%23%2CXiaofeng%20Xu%23Xiaofeng%20Xu|st||md|1SK4HT9652DAKCT854%2CSA72HQJ84DQ8CJ963%2CSQJ83HA7D975432CK%2C|rh||ah|Board%2019|sv|e|mb|p|mb|p|mb|p|mb|p|mc|0|zz|-0.15|pg||</LIN_DATA>
+                    <NS_CROSS_IMP_POINTS>-0.39</NS_CROSS_IMP_POINTS>
+                    <EW_CROSS_IMP_POINTS>0.39</EW_CROSS_IMP_POINTS>
+                    <LIN_DATA>qx||pn|Michael%20Wang%239496742%2CHai%20Hu%23%2CCandice%20Huang%23%2CXiaofeng%20Xu%23Xiaofeng%20Xu|st||md|1SK4HT9652DAKCT854%2CSA72HQJ84DQ8CJ963%2CSQJ83HA7D975432CK%2C|rh||ah|Board%2019|sv|e|mb|p|mb|p|mb|p|mb|p|mc|0|zz|-0.39|pg||</LIN_DATA>
+                </TRAVELLER_LINE>
+                <TRAVELLER_LINE>
+                    <DIRECTION>EW</DIRECTION>
+                    <NS_PAIR_NUMBER>10:6</NS_PAIR_NUMBER>
+                    <EW_PAIR_NUMBER>4:2</EW_PAIR_NUMBER>
+                    <CONTRACT>2D</CONTRACT>
+                    <PLAYED_BY>N</PLAYED_BY>
+                    <LEAD>DJ</LEAD>
+                    <TRICKS>8</TRICKS>
+                    <SCORE>90</SCORE>
+                    <NS_CROSS_IMP_POINTS>2.19</NS_CROSS_IMP_POINTS>
+                    <EW_CROSS_IMP_POINTS>-2.19</EW_CROSS_IMP_POINTS>
+                    <LIN_DATA>qx||pn|Wensheng%20Wang%23%2CTiger%20Hu%23%2CDavid%20Dou%23David%2CQian%20Ren%23|st||md|1SK4HT9652DAKCT854%2CSA72HQJ84DQ8CJ963%2CSQJ83HA7D975432CK%2C|rh||ah|Board%2019|sv|e|mb|p|mb|p|mb|1D|mb|p|mb|1H|mb|p|mb|1S|mb|p|mb|1N|mb|p|mb|2D|mb|p|mb|p|mb|p|pc|DJ|pc|DK|pc|D8|pc|D2|pc|DA|pc|DQ|pc|D3|pc|D6|pc|SK|pc|SA|pc|S3|pc|S5|pc|HQ|pc|HA|pc|H3|pc|H2|pc|H7|pc|HK|pc|H5|pc|H4|pc|DT|pc|C4|pc|H8|pc|D7|pc|ST|pc|S4|pc|S2|pc|SQ|pc|D5|pc|C2|pc|H6|pc|C3|pc|D9|pc|C7|pc|H9|pc|C6|pc|CK|pc|CA|pc|C5|pc|C9|pc|CQ|pc|C8|pc|CJ|pc|D4|pc|SJ|pc|S6|pc|HT|pc|S7|pc|S8|pc|S9|pc|CT|pc|HJ|mc|8|zz|2.19|pg||</LIN_DATA>
                 </TRAVELLER_LINE>
             </BOARD>
             <BOARD>
@@ -3648,9 +3713,22 @@
                     <LEAD>CA</LEAD>
                     <TRICKS>10</TRICKS>
                     <SCORE>-620</SCORE>
-                    <NS_CROSS_IMP_POINTS>-3.85</NS_CROSS_IMP_POINTS>
-                    <EW_CROSS_IMP_POINTS>3.85</EW_CROSS_IMP_POINTS>
-                    <LIN_DATA>qx||pn|Michael%20Wang%239496742%2CHai%20Hu%23%2CCandice%20Huang%23%2CXiaofeng%20Xu%23Xiaofeng%20Xu|st||md|2SJ972HT94DQ73CAT4%2CSKT5HKQ653D94CK76%2CSQHJDAT852CQJ9853%2C|rh||ah|Board%2020|sv|b|mb|p|mb|p|mb|1S|mb|p|mb|1N|mb|2C|mb|2H|mb|p|mb|4H|mb|p|mb|p|mb|p|pc|CA|pc|C6|pc|C3|pc|C2|pc|D3|pc|D4|pc|DA|pc|D6|pc|D2|pc|DK|pc|D7|pc|D9|pc|H2|pc|H4|pc|HK|pc|HJ|pc|H3|pc|C5|pc|HA|pc|H9|pc|H7|pc|HT|pc|HQ|pc|C8|pc|CK|pc|C9|pc|S3|pc|C4|pc|C7|pc|CJ|pc|H8|pc|CT|pc|S4|pc|S2|pc|SK|pc|SQ|pc|H5|pc|CQ|pc|S6|pc|S7|pc|H6|pc|D5|pc|DJ|pc|DQ|pc|S5|pc|D8|pc|SA|pc|S9|pc|S8|pc|SJ|pc|ST|pc|DT|mc|10|zz|-3.85|pg||</LIN_DATA>
+                    <NS_CROSS_IMP_POINTS>-2.90</NS_CROSS_IMP_POINTS>
+                    <EW_CROSS_IMP_POINTS>2.90</EW_CROSS_IMP_POINTS>
+                    <LIN_DATA>qx||pn|Michael%20Wang%239496742%2CHai%20Hu%23%2CCandice%20Huang%23%2CXiaofeng%20Xu%23Xiaofeng%20Xu|st||md|2SJ972HT94DQ73CAT4%2CSKT5HKQ653D94CK76%2CSQHJDAT852CQJ9853%2C|rh||ah|Board%2020|sv|b|mb|p|mb|p|mb|1S|mb|p|mb|1N|mb|2C|mb|2H|mb|p|mb|4H|mb|p|mb|p|mb|p|pc|CA|pc|C6|pc|C3|pc|C2|pc|D3|pc|D4|pc|DA|pc|D6|pc|D2|pc|DK|pc|D7|pc|D9|pc|H2|pc|H4|pc|HK|pc|HJ|pc|H3|pc|C5|pc|HA|pc|H9|pc|H7|pc|HT|pc|HQ|pc|C8|pc|CK|pc|C9|pc|S3|pc|C4|pc|C7|pc|CJ|pc|H8|pc|CT|pc|S4|pc|S2|pc|SK|pc|SQ|pc|H5|pc|CQ|pc|S6|pc|S7|pc|H6|pc|D5|pc|DJ|pc|DQ|pc|S5|pc|D8|pc|SA|pc|S9|pc|S8|pc|SJ|pc|ST|pc|DT|mc|10|zz|-2.90|pg||</LIN_DATA>
+                </TRAVELLER_LINE>
+                <TRAVELLER_LINE>
+                    <DIRECTION>EW</DIRECTION>
+                    <NS_PAIR_NUMBER>10:6</NS_PAIR_NUMBER>
+                    <EW_PAIR_NUMBER>4:2</EW_PAIR_NUMBER>
+                    <CONTRACT>4H</CONTRACT>
+                    <PLAYED_BY>E</PLAYED_BY>
+                    <LEAD>H10</LEAD>
+                    <TRICKS>10</TRICKS>
+                    <SCORE>-620</SCORE>
+                    <NS_CROSS_IMP_POINTS>-2.90</NS_CROSS_IMP_POINTS>
+                    <EW_CROSS_IMP_POINTS>2.90</EW_CROSS_IMP_POINTS>
+                    <LIN_DATA>qx||pn|Wensheng%20Wang%23%2CTiger%20Hu%23%2CDavid%20Dou%23David%2CQian%20Ren%23|st||md|2SJ972HT94DQ73CAT4%2CSKT5HKQ653D94CK76%2CSQHJDAT852CQJ9853%2C|rh||ah|Board%2020|sv|b|mb|p|mb|1C|mb|1S|mb|p|mb|2C|mb|2D|mb|2H|mb|p|mb|4H|mb|p|mb|p|mb|p|pc|HT|pc|HQ|pc|HJ|pc|H2|pc|H3|pc|C8|pc|HA|pc|H4|pc|H7|pc|H9|pc|HK|pc|C3|pc|SK|pc|SQ|pc|S3|pc|S2|pc|D4|pc|DA|pc|D6|pc|D3|pc|D2|pc|DK|pc|D7|pc|D9|pc|S4|pc|SJ|pc|S5|pc|D5|pc|C4|pc|C6|pc|CJ|pc|C2|pc|C5|pc|H8|pc|CT|pc|C7|pc|DJ|pc|DQ|pc|H5|pc|D8|pc|H6|pc|C9|pc|S6|pc|S7|pc|ST|pc|CQ|pc|SA|pc|S9|pc|S8|pc|CA|pc|CK|pc|DT|mc|10|zz|-2.90|pg||</LIN_DATA>
                 </TRAVELLER_LINE>
             </BOARD>
         </MATCH>
@@ -3660,8 +3738,8 @@
             <ROUND_NUMBER>1</ROUND_NUMBER>
             <START_BOARD_NUMBER>1</START_BOARD_NUMBER>
             <END_BOARD_NUMBER>20</END_BOARD_NUMBER>
-            <TEAM_SCORE>6.59</TEAM_SCORE>
-            <OPPOSING_TEAM_SCORE>13.41</OPPOSING_TEAM_SCORE>
+            <TEAM_SCORE>5.61</TEAM_SCORE>
+            <OPPOSING_TEAM_SCORE>14.39</OPPOSING_TEAM_SCORE>
             <BOARD>
                 <BOARD_NUMBER>1</BOARD_NUMBER>
                 <IMPS>12</IMPS>
@@ -4184,9 +4262,9 @@
                     <LEAD>SA</LEAD>
                     <TRICKS>7</TRICKS>
                     <SCORE>100</SCORE>
-                    <NS_CROSS_IMP_POINTS>3.69</NS_CROSS_IMP_POINTS>
-                    <EW_CROSS_IMP_POINTS>-3.69</EW_CROSS_IMP_POINTS>
-                    <LIN_DATA>qx||pn|Jia%20Yao%23%2CJenny%20Gong%23%2CFeng%20Liu%23%2CMary%20Ma%23|st||md|4SAJHJ8DQJT64CQ984%2CSQT62HT96DK875CJT%2CSK8743HK52DA2C762%2C|rh||ah|Board%2018|sv|n|mb|1H|mb|p|mb|2H|mb|p|mb|2N|mb|p|mb|3H|mb|p|mb|p|mb|p|pc|SA|pc|S2|pc|S8|pc|S5|pc|DQ|pc|D5|pc|D2|pc|D3|pc|DJ|pc|D7|pc|DA|pc|D9|pc|SK|pc|S9|pc|SJ|pc|S6|pc|S7|pc|H7|pc|H8|pc|ST|pc|C4|pc|CT|pc|C2|pc|C3|pc|H6|pc|H2|pc|HQ|pc|HJ|pc|CA|pc|C8|pc|CJ|pc|C6|pc|C5|pc|C9|pc|H9|pc|C7|pc|DK|pc|H5|pc|HA|pc|D4|pc|CK|pc|CQ|pc|HT|pc|HK|pc|S3|pc|H3|pc|D6|pc|SQ|pc|H4|pc|DT|pc|D8|pc|S4|mc|7|zz|3.69|pg||</LIN_DATA>
+                    <NS_CROSS_IMP_POINTS>3.68</NS_CROSS_IMP_POINTS>
+                    <EW_CROSS_IMP_POINTS>-3.68</EW_CROSS_IMP_POINTS>
+                    <LIN_DATA>qx||pn|Jia%20Yao%23%2CJenny%20Gong%23%2CFeng%20Liu%23%2CMary%20Ma%23|st||md|4SAJHJ8DQJT64CQ984%2CSQT62HT96DK875CJT%2CSK8743HK52DA2C762%2C|rh||ah|Board%2018|sv|n|mb|1H|mb|p|mb|2H|mb|p|mb|2N|mb|p|mb|3H|mb|p|mb|p|mb|p|pc|SA|pc|S2|pc|S8|pc|S5|pc|DQ|pc|D5|pc|D2|pc|D3|pc|DJ|pc|D7|pc|DA|pc|D9|pc|SK|pc|S9|pc|SJ|pc|S6|pc|S7|pc|H7|pc|H8|pc|ST|pc|C4|pc|CT|pc|C2|pc|C3|pc|H6|pc|H2|pc|HQ|pc|HJ|pc|CA|pc|C8|pc|CJ|pc|C6|pc|C5|pc|C9|pc|H9|pc|C7|pc|DK|pc|H5|pc|HA|pc|D4|pc|CK|pc|CQ|pc|HT|pc|HK|pc|S3|pc|H3|pc|D6|pc|SQ|pc|H4|pc|DT|pc|D8|pc|S4|mc|7|zz|3.68|pg||</LIN_DATA>
                 </TRAVELLER_LINE>
                 <TRAVELLER_LINE>
                     <DIRECTION>EW</DIRECTION>
@@ -4197,14 +4275,14 @@
                     <LEAD>DQ</LEAD>
                     <TRICKS>7</TRICKS>
                     <SCORE>100</SCORE>
-                    <NS_CROSS_IMP_POINTS>3.69</NS_CROSS_IMP_POINTS>
-                    <EW_CROSS_IMP_POINTS>-3.69</EW_CROSS_IMP_POINTS>
-                    <LIN_DATA>qx||pn|Frank%20Wang%23%2CShu%20Yang%23%2CQing%20Wang%23%2CZhang%20Xing%20Hua%23|st||md|4SAJHJ8DQJT64CQ984%2CSQT62HT96DK875CJT%2CSK8743HK52DA2C762%2C|rh||ah|Board%2018|sv|n|mb|1H|mb|p|mb|2H|mb|p|mb|p|mb|2N|an||mb|d|mb|3C|mb|3H|mb|p|mb|p|mb|p|pc|DQ|pc|DK|pc|DA|pc|D3|pc|D2|pc|D9|pc|DT|pc|D5|pc|SA|pc|S2|pc|S8|pc|S5|pc|SJ|pc|SQ|pc|SK|pc|S9|pc|S7|pc|C3|pc|H8|pc|S6|pc|C4|pc|CJ|pc|C2|pc|C5|pc|H6|pc|H2|pc|HA|pc|HJ|pc|H3|pc|D4|pc|HT|pc|HK|pc|C7|pc|CA|pc|C9|pc|CT|pc|H4|pc|D6|pc|H9|pc|H5|mc|7|zz|3.69|pg||</LIN_DATA>
+                    <NS_CROSS_IMP_POINTS>3.68</NS_CROSS_IMP_POINTS>
+                    <EW_CROSS_IMP_POINTS>-3.68</EW_CROSS_IMP_POINTS>
+                    <LIN_DATA>qx||pn|Frank%20Wang%23%2CShu%20Yang%23%2CQing%20Wang%23%2CZhang%20Xing%20Hua%23|st||md|4SAJHJ8DQJT64CQ984%2CSQT62HT96DK875CJT%2CSK8743HK52DA2C762%2C|rh||ah|Board%2018|sv|n|mb|1H|mb|p|mb|2H|mb|p|mb|p|mb|2N|an||mb|d|mb|3C|mb|3H|mb|p|mb|p|mb|p|pc|DQ|pc|DK|pc|DA|pc|D3|pc|D2|pc|D9|pc|DT|pc|D5|pc|SA|pc|S2|pc|S8|pc|S5|pc|SJ|pc|SQ|pc|SK|pc|S9|pc|S7|pc|C3|pc|H8|pc|S6|pc|C4|pc|CJ|pc|C2|pc|C5|pc|H6|pc|H2|pc|HA|pc|HJ|pc|H3|pc|D4|pc|HT|pc|HK|pc|C7|pc|CA|pc|C9|pc|CT|pc|H4|pc|D6|pc|H9|pc|H5|mc|7|zz|3.68|pg||</LIN_DATA>
                 </TRAVELLER_LINE>
             </BOARD>
             <BOARD>
                 <BOARD_NUMBER>19</BOARD_NUMBER>
-                <IMPS>0</IMPS>
+                <IMPS>-5</IMPS>
                 <TRAVELLER_LINE>
                     <DIRECTION>NS</DIRECTION>
                     <NS_PAIR_NUMBER>5:1</NS_PAIR_NUMBER>
@@ -4214,9 +4292,22 @@
                     <LEAD>HK</LEAD>
                     <TRICKS>8</TRICKS>
                     <SCORE>-50</SCORE>
-                    <NS_CROSS_IMP_POINTS>-1.63</NS_CROSS_IMP_POINTS>
-                    <EW_CROSS_IMP_POINTS>1.63</EW_CROSS_IMP_POINTS>
-                    <LIN_DATA>qx||pn|Jia%20Yao%23%2CJenny%20Gong%23%2CFeng%20Liu%23%2CMary%20Ma%23|st||md|1SK4HT9652DAKCT854%2CSA72HQJ84DQ8CJ963%2CSQJ83HA7D975432CK%2C|rh||ah|Board%2019|sv|e|mb|p|mb|p|mb|2D|an|%20%2A%206%2BD%2Cweek%20%5B0%3A12%5D|mb|p|mb|p|mb|d|mb|p|mb|2S|mb|3D|mb|p|mb|p|mb|p|pc|HK|pc|H2|pc|H4|pc|HA|pc|D2|pc|D6|pc|DK|pc|D8|pc|DA|pc|DQ|pc|D3|pc|DT|pc|S4|pc|S2|pc|SJ|pc|S5|pc|S3|pc|S6|pc|SK|pc|SA|pc|C6|pc|CK|pc|CA|pc|C4|pc|ST|pc|C5|pc|S7|pc|SQ|pc|H7|pc|H3|pc|HT|pc|HJ|pc|HQ|pc|D4|pc|DJ|pc|H5|pc|S9|mc|8|zz|-1.63|pg||</LIN_DATA>
+                    <NS_CROSS_IMP_POINTS>-1.84</NS_CROSS_IMP_POINTS>
+                    <EW_CROSS_IMP_POINTS>1.84</EW_CROSS_IMP_POINTS>
+                    <LIN_DATA>qx||pn|Jia%20Yao%23%2CJenny%20Gong%23%2CFeng%20Liu%23%2CMary%20Ma%23|st||md|1SK4HT9652DAKCT854%2CSA72HQJ84DQ8CJ963%2CSQJ83HA7D975432CK%2C|rh||ah|Board%2019|sv|e|mb|p|mb|p|mb|2D|an|%20%2A%206%2BD%2Cweek%20%5B0%3A12%5D|mb|p|mb|p|mb|d|mb|p|mb|2S|mb|3D|mb|p|mb|p|mb|p|pc|HK|pc|H2|pc|H4|pc|HA|pc|D2|pc|D6|pc|DK|pc|D8|pc|DA|pc|DQ|pc|D3|pc|DT|pc|S4|pc|S2|pc|SJ|pc|S5|pc|S3|pc|S6|pc|SK|pc|SA|pc|C6|pc|CK|pc|CA|pc|C4|pc|ST|pc|C5|pc|S7|pc|SQ|pc|H7|pc|H3|pc|HT|pc|HJ|pc|HQ|pc|D4|pc|DJ|pc|H5|pc|S9|mc|8|zz|-1.84|pg||</LIN_DATA>
+                </TRAVELLER_LINE>
+                <TRAVELLER_LINE>
+                    <DIRECTION>EW</DIRECTION>
+                    <NS_PAIR_NUMBER>26:2</NS_PAIR_NUMBER>
+                    <EW_PAIR_NUMBER>5:2</EW_PAIR_NUMBER>
+                    <CONTRACT>2S</CONTRACT>
+                    <PLAYED_BY>N</PLAYED_BY>
+                    <LEAD>C2</LEAD>
+                    <TRICKS>9</TRICKS>
+                    <SCORE>140</SCORE>
+                    <NS_CROSS_IMP_POINTS>3.55</NS_CROSS_IMP_POINTS>
+                    <EW_CROSS_IMP_POINTS>-3.55</EW_CROSS_IMP_POINTS>
+                    <LIN_DATA>qx||pn|Frank%20Wang%23%2CShu%20Yang%23%2CQing%20Wang%23%2CZhang%20Xing%20Hua%23|st||md|1SK4HT9652DAKCT854%2CSA72HQJ84DQ8CJ963%2CSQJ83HA7D975432CK%2C|rh||ah|Board%2019|sv|e|mb|p|mb|p|mb|1S|mb|p|mb|1N|mb|p|mb|2D|mb|p|mb|2S|mb|p|mb|p|mb|p|pc|C2|pc|C4|pc|C6|pc|CK|pc|D2|pc|D6|pc|DK|pc|D8|pc|DA|pc|DQ|pc|D3|pc|DT|pc|C5|pc|C3|pc|S3|pc|C7|pc|D4|pc|DJ|pc|SK|pc|SA|pc|C9|pc|S8|pc|CQ|pc|C8|pc|SQ|pc|S5|pc|S4|pc|S2|pc|SJ|pc|S6|pc|H2|pc|S7|pc|D5|pc|H3|pc|H5|pc|H4|pc|D7|pc|S9|pc|CT|pc|CJ|pc|ST|pc|H6|pc|H8|pc|H7|pc|CA|pc|H9|pc|HJ|pc|D9|pc|HK|pc|HT|pc|HQ|pc|HA|mc|9|zz|3.55|pg||</LIN_DATA>
                 </TRAVELLER_LINE>
             </BOARD>
             <BOARD>
@@ -4231,9 +4322,22 @@
                     <LEAD>DA</LEAD>
                     <TRICKS>10</TRICKS>
                     <SCORE>-620</SCORE>
-                    <NS_CROSS_IMP_POINTS>-3.85</NS_CROSS_IMP_POINTS>
-                    <EW_CROSS_IMP_POINTS>3.85</EW_CROSS_IMP_POINTS>
-                    <LIN_DATA>qx||pn|Jia%20Yao%23%2CJenny%20Gong%23%2CFeng%20Liu%23%2CMary%20Ma%23|st||md|2SJ972HT94DQ73CAT4%2CSKT5HKQ653D94CK76%2CSQHJDAT852CQJ9853%2C|rh||ah|Board%2020|sv|b|mb|1H|mb|2C|mb|2N|an|h4%20inv%2B|mb|p|mb|3H|mb|p|mb|4H|mb|p|mb|p|mb|p|pc|DA|pc|D6|pc|D3|pc|D4|pc|SQ|pc|S3|pc|S2|pc|SK|pc|D9|pc|D2|pc|DJ|pc|DQ|pc|D7|pc|S5|pc|D5|pc|DK|pc|C2|pc|CA|pc|C6|pc|C3|pc|CT|pc|C7|pc|C5|pc|H2|pc|HA|pc|H4|pc|H3|pc|HJ|pc|H7|pc|H9|pc|HQ|pc|C8|pc|HK|pc|C9|pc|H8|pc|HT|mc|10|zz|-3.85|pg||</LIN_DATA>
+                    <NS_CROSS_IMP_POINTS>-2.90</NS_CROSS_IMP_POINTS>
+                    <EW_CROSS_IMP_POINTS>2.90</EW_CROSS_IMP_POINTS>
+                    <LIN_DATA>qx||pn|Jia%20Yao%23%2CJenny%20Gong%23%2CFeng%20Liu%23%2CMary%20Ma%23|st||md|2SJ972HT94DQ73CAT4%2CSKT5HKQ653D94CK76%2CSQHJDAT852CQJ9853%2C|rh||ah|Board%2020|sv|b|mb|1H|mb|2C|mb|2N|an|h4%20inv%2B|mb|p|mb|3H|mb|p|mb|4H|mb|p|mb|p|mb|p|pc|DA|pc|D6|pc|D3|pc|D4|pc|SQ|pc|S3|pc|S2|pc|SK|pc|D9|pc|D2|pc|DJ|pc|DQ|pc|D7|pc|S5|pc|D5|pc|DK|pc|C2|pc|CA|pc|C6|pc|C3|pc|CT|pc|C7|pc|C5|pc|H2|pc|HA|pc|H4|pc|H3|pc|HJ|pc|H7|pc|H9|pc|HQ|pc|C8|pc|HK|pc|C9|pc|H8|pc|HT|mc|10|zz|-2.90|pg||</LIN_DATA>
+                </TRAVELLER_LINE>
+                <TRAVELLER_LINE>
+                    <DIRECTION>EW</DIRECTION>
+                    <NS_PAIR_NUMBER>26:2</NS_PAIR_NUMBER>
+                    <EW_PAIR_NUMBER>5:2</EW_PAIR_NUMBER>
+                    <CONTRACT>4H</CONTRACT>
+                    <PLAYED_BY>W</PLAYED_BY>
+                    <LEAD>SQ</LEAD>
+                    <TRICKS>10</TRICKS>
+                    <SCORE>-620</SCORE>
+                    <NS_CROSS_IMP_POINTS>-2.90</NS_CROSS_IMP_POINTS>
+                    <EW_CROSS_IMP_POINTS>2.90</EW_CROSS_IMP_POINTS>
+                    <LIN_DATA>qx||pn|Frank%20Wang%23%2CShu%20Yang%23%2CQing%20Wang%23%2CZhang%20Xing%20Hua%23|st||md|2SJ972HT94DQ73CAT4%2CSKT5HKQ653D94CK76%2CSQHJDAT852CQJ9853%2C|rh||ah|Board%2020|sv|b|mb|1H|mb|2N|mb|4H|mb|p|mb|p|mb|p|pc|SQ|pc|SA|pc|S2|pc|S5|pc|H2|pc|H4|pc|HK|pc|HJ|pc|H3|pc|C8|pc|HA|pc|H9|pc|H7|pc|HT|pc|HQ|pc|C3|pc|D4|pc|D2|pc|DJ|pc|DQ|pc|CA|pc|C6|pc|CQ|pc|C2|pc|C4|pc|C7|pc|C9|pc|H8|pc|S3|pc|S7|pc|ST|pc|D5|pc|SK|pc|D8|pc|S4|pc|S9|pc|CK|pc|C5|pc|D6|pc|CT|pc|H6|pc|DT|pc|S6|pc|D3|pc|H5|pc|CJ|pc|S8|pc|D7|pc|D9|pc|DA|pc|DK|pc|SJ|mc|10|zz|-2.90|pg||</LIN_DATA>
                 </TRAVELLER_LINE>
             </BOARD>
         </MATCH>
@@ -4767,9 +4871,9 @@
                     <LEAD>DQ</LEAD>
                     <TRICKS>6</TRICKS>
                     <SCORE>100</SCORE>
-                    <NS_CROSS_IMP_POINTS>3.69</NS_CROSS_IMP_POINTS>
-                    <EW_CROSS_IMP_POINTS>-3.69</EW_CROSS_IMP_POINTS>
-                    <LIN_DATA>qx||pn|Zhenghui%20Hu%23%2CHemin%20Zhao%23%2CRoger%20Chu%23%2CJianyong%20Yang%23|st||md|4SAJHJ8DQJT64CQ984%2CSQT62HT96DK875CJT%2CSK8743HK52DA2C762%2C|rh||ah|Board%2018|sv|n|mb|1H|mb|p|mb|1S|mb|p|mb|2C|mb|p|mb|2H|mb|p|mb|p|mb|p|pc|DQ|pc|DK|pc|DA|pc|D3|pc|D2|pc|D9|pc|DT|pc|D5|pc|SA|pc|S2|pc|S3|pc|S5|pc|SJ|pc|SQ|pc|SK|pc|S9|pc|S8|pc|C3|pc|H8|pc|S6|pc|D4|pc|D7|pc|C6|pc|C5|pc|HT|pc|H2|pc|H3|pc|HJ|pc|DJ|pc|D8|pc|C7|pc|H4|pc|HA|pc|D6|pc|H6|pc|H5|pc|HQ|pc|C4|pc|H9|pc|HK|pc|C2|mc|6|zz|3.69|pg||</LIN_DATA>
+                    <NS_CROSS_IMP_POINTS>3.68</NS_CROSS_IMP_POINTS>
+                    <EW_CROSS_IMP_POINTS>-3.68</EW_CROSS_IMP_POINTS>
+                    <LIN_DATA>qx||pn|Zhenghui%20Hu%23%2CHemin%20Zhao%23%2CRoger%20Chu%23%2CJianyong%20Yang%23|st||md|4SAJHJ8DQJT64CQ984%2CSQT62HT96DK875CJT%2CSK8743HK52DA2C762%2C|rh||ah|Board%2018|sv|n|mb|1H|mb|p|mb|1S|mb|p|mb|2C|mb|p|mb|2H|mb|p|mb|p|mb|p|pc|DQ|pc|DK|pc|DA|pc|D3|pc|D2|pc|D9|pc|DT|pc|D5|pc|SA|pc|S2|pc|S3|pc|S5|pc|SJ|pc|SQ|pc|SK|pc|S9|pc|S8|pc|C3|pc|H8|pc|S6|pc|D4|pc|D7|pc|C6|pc|C5|pc|HT|pc|H2|pc|H3|pc|HJ|pc|DJ|pc|D8|pc|C7|pc|H4|pc|HA|pc|D6|pc|H6|pc|H5|pc|HQ|pc|C4|pc|H9|pc|HK|pc|C2|mc|6|zz|3.68|pg||</LIN_DATA>
                 </TRAVELLER_LINE>
                 <TRAVELLER_LINE>
                     <DIRECTION>EW</DIRECTION>
@@ -4780,9 +4884,9 @@
                     <LEAD>DQ</LEAD>
                     <TRICKS>8</TRICKS>
                     <SCORE>-110</SCORE>
-                    <NS_CROSS_IMP_POINTS>-1.55</NS_CROSS_IMP_POINTS>
-                    <EW_CROSS_IMP_POINTS>1.55</EW_CROSS_IMP_POINTS>
-                    <LIN_DATA>qx||pn|Fan%20Yang%23%2CBo%20Huang%23worldwar%2CEric%20Yan%23%2CQing%20Jiang%238806055|st||md|4SAJHJ8DQJT64CQ984%2CSQT62HT96DK875CJT%2CSK8743HK52DA2C762%2C|rh||ah|Board%2018|sv|n|mb|1H|mb|p|mb|2H|mb|p|mb|p|mb|p|pc|DQ|pc|DK|pc|DA|pc|D3|pc|D2|pc|D9|pc|DT|pc|D5|pc|D4|pc|D7|pc|H2|pc|H3|pc|S9|pc|SA|pc|S2|pc|S3|pc|SJ|pc|SQ|pc|SK|pc|S5|pc|S8|pc|C3|pc|H8|pc|S6|pc|C4|pc|CT|pc|C7|pc|C5|pc|H6|pc|H5|pc|HQ|pc|HJ|pc|CA|pc|C8|pc|CJ|pc|C2|pc|CK|pc|C9|pc|ST|pc|C6|pc|HA|pc|D6|pc|H9|pc|HK|pc|H4|pc|CQ|pc|HT|pc|S4|pc|D8|pc|S7|pc|H7|pc|DJ|mc|8|zz|-1.55|pg||</LIN_DATA>
+                    <NS_CROSS_IMP_POINTS>-1.58</NS_CROSS_IMP_POINTS>
+                    <EW_CROSS_IMP_POINTS>1.58</EW_CROSS_IMP_POINTS>
+                    <LIN_DATA>qx||pn|Fan%20Yang%23%2CBo%20Huang%23worldwar%2CEric%20Yan%23%2CQing%20Jiang%238806055|st||md|4SAJHJ8DQJT64CQ984%2CSQT62HT96DK875CJT%2CSK8743HK52DA2C762%2C|rh||ah|Board%2018|sv|n|mb|1H|mb|p|mb|2H|mb|p|mb|p|mb|p|pc|DQ|pc|DK|pc|DA|pc|D3|pc|D2|pc|D9|pc|DT|pc|D5|pc|D4|pc|D7|pc|H2|pc|H3|pc|S9|pc|SA|pc|S2|pc|S3|pc|SJ|pc|SQ|pc|SK|pc|S5|pc|S8|pc|C3|pc|H8|pc|S6|pc|C4|pc|CT|pc|C7|pc|C5|pc|H6|pc|H5|pc|HQ|pc|HJ|pc|CA|pc|C8|pc|CJ|pc|C2|pc|CK|pc|C9|pc|ST|pc|C6|pc|HA|pc|D6|pc|H9|pc|HK|pc|H4|pc|CQ|pc|HT|pc|S4|pc|D8|pc|S7|pc|H7|pc|DJ|mc|8|zz|-1.58|pg||</LIN_DATA>
                 </TRAVELLER_LINE>
             </BOARD>
             <BOARD>
@@ -4794,9 +4898,9 @@
                     <EW_PAIR_NUMBER>7:5</EW_PAIR_NUMBER>
                     <CONTRACT>PASS</CONTRACT>
                     <SCORE>0</SCORE>
-                    <NS_CROSS_IMP_POINTS>-0.15</NS_CROSS_IMP_POINTS>
-                    <EW_CROSS_IMP_POINTS>0.15</EW_CROSS_IMP_POINTS>
-                    <LIN_DATA>qx||pn|Zhenghui%20Hu%23%2CHemin%20Zhao%23%2CRoger%20Chu%23%2CJianyong%20Yang%23|st||md|1SK4HT9652DAKCT854%2CSA72HQJ84DQ8CJ963%2CSQJ83HA7D975432CK%2C|rh||ah|Board%2019|sv|e|mb|p|mb|p|mb|p|mb|p|mc|0|zz|-0.15|pg||</LIN_DATA>
+                    <NS_CROSS_IMP_POINTS>-0.39</NS_CROSS_IMP_POINTS>
+                    <EW_CROSS_IMP_POINTS>0.39</EW_CROSS_IMP_POINTS>
+                    <LIN_DATA>qx||pn|Zhenghui%20Hu%23%2CHemin%20Zhao%23%2CRoger%20Chu%23%2CJianyong%20Yang%23|st||md|1SK4HT9652DAKCT854%2CSA72HQJ84DQ8CJ963%2CSQJ83HA7D975432CK%2C|rh||ah|Board%2019|sv|e|mb|p|mb|p|mb|p|mb|p|mc|0|zz|-0.39|pg||</LIN_DATA>
                 </TRAVELLER_LINE>
                 <TRAVELLER_LINE>
                     <DIRECTION>EW</DIRECTION>
@@ -4807,9 +4911,9 @@
                     <LEAD>D6</LEAD>
                     <TRICKS>8</TRICKS>
                     <SCORE>-50</SCORE>
-                    <NS_CROSS_IMP_POINTS>-1.63</NS_CROSS_IMP_POINTS>
-                    <EW_CROSS_IMP_POINTS>1.63</EW_CROSS_IMP_POINTS>
-                    <LIN_DATA>qx||pn|Fan%20Yang%23%2CBo%20Huang%23worldwar%2CEric%20Yan%23%2CQing%20Jiang%238806055|st||md|1SK4HT9652DAKCT854%2CSA72HQJ84DQ8CJ963%2CSQJ83HA7D975432CK%2C|rh||ah|Board%2019|sv|e|mb|p|mb|p|mb|2D|mb|p|mb|p|mb|d|mb|p|mb|2S|mb|3D|mb|p|mb|p|mb|p|pc|D6|pc|DA|pc|D8|pc|D2|pc|DK|pc|DQ|pc|D3|pc|DT|pc|C4|pc|C6|pc|CK|pc|CA|pc|ST|pc|S4|pc|S2|pc|SJ|pc|D9|pc|DJ|pc|C5|pc|C3|pc|S5|pc|SK|pc|SA|pc|S3|pc|S7|pc|SQ|pc|S6|pc|H2|pc|D7|pc|C2|pc|H5|pc|H4|pc|D5|pc|C7|pc|H6|pc|H8|pc|D4|pc|H3|pc|H9|pc|HJ|pc|HA|pc|HK|pc|HT|pc|HQ|pc|S8|pc|S9|pc|C8|pc|C9|pc|CQ|pc|CT|pc|CJ|pc|H7|mc|8|zz|-1.63|pg||</LIN_DATA>
+                    <NS_CROSS_IMP_POINTS>-1.84</NS_CROSS_IMP_POINTS>
+                    <EW_CROSS_IMP_POINTS>1.84</EW_CROSS_IMP_POINTS>
+                    <LIN_DATA>qx||pn|Fan%20Yang%23%2CBo%20Huang%23worldwar%2CEric%20Yan%23%2CQing%20Jiang%238806055|st||md|1SK4HT9652DAKCT854%2CSA72HQJ84DQ8CJ963%2CSQJ83HA7D975432CK%2C|rh||ah|Board%2019|sv|e|mb|p|mb|p|mb|2D|mb|p|mb|p|mb|d|mb|p|mb|2S|mb|3D|mb|p|mb|p|mb|p|pc|D6|pc|DA|pc|D8|pc|D2|pc|DK|pc|DQ|pc|D3|pc|DT|pc|C4|pc|C6|pc|CK|pc|CA|pc|ST|pc|S4|pc|S2|pc|SJ|pc|D9|pc|DJ|pc|C5|pc|C3|pc|S5|pc|SK|pc|SA|pc|S3|pc|S7|pc|SQ|pc|S6|pc|H2|pc|D7|pc|C2|pc|H5|pc|H4|pc|D5|pc|C7|pc|H6|pc|H8|pc|D4|pc|H3|pc|H9|pc|HJ|pc|HA|pc|HK|pc|HT|pc|HQ|pc|S8|pc|S9|pc|C8|pc|C9|pc|CQ|pc|CT|pc|CJ|pc|H7|mc|8|zz|-1.84|pg||</LIN_DATA>
                 </TRAVELLER_LINE>
             </BOARD>
             <BOARD>
@@ -4824,9 +4928,9 @@
                     <LEAD>D3</LEAD>
                     <TRICKS>9</TRICKS>
                     <SCORE>100</SCORE>
-                    <NS_CROSS_IMP_POINTS>9.12</NS_CROSS_IMP_POINTS>
-                    <EW_CROSS_IMP_POINTS>-9.12</EW_CROSS_IMP_POINTS>
-                    <LIN_DATA>qx||pn|Zhenghui%20Hu%23%2CHemin%20Zhao%23%2CRoger%20Chu%23%2CJianyong%20Yang%23|st||md|2SJ972HT94DQ73CAT4%2CSKT5HKQ653D94CK76%2CSQHJDAT852CQJ9853%2C|rh||ah|Board%2020|sv|b|mb|p|mb|p|mb|1S|mb|p|mb|2H|mb|2N|mb|3H|mb|p|mb|4S|mb|p|mb|p|mb|p|pc|D3|pc|D4|pc|DA|pc|D6|pc|DT|pc|DK|pc|D7|pc|D9|pc|DJ|pc|DQ|pc|S5|pc|D2|pc|SK|pc|SQ|pc|S3|pc|S2|pc|ST|pc|C5|pc|SA|pc|S7|pc|HA|pc|H9|pc|H3|pc|HJ|pc|H8|pc|H4|pc|HQ|pc|D5|pc|HK|pc|C8|pc|H7|pc|HT|pc|H6|pc|C3|pc|H2|pc|S9|pc|CA|pc|C6|pc|C9|pc|C2|pc|SJ|pc|H5|pc|D8|pc|S4|pc|C4|pc|C7|pc|CJ|pc|S6|pc|S8|pc|CT|pc|CK|pc|CQ|mc|9|zz|9.12|pg||</LIN_DATA>
+                    <NS_CROSS_IMP_POINTS>9.68</NS_CROSS_IMP_POINTS>
+                    <EW_CROSS_IMP_POINTS>-9.68</EW_CROSS_IMP_POINTS>
+                    <LIN_DATA>qx||pn|Zhenghui%20Hu%23%2CHemin%20Zhao%23%2CRoger%20Chu%23%2CJianyong%20Yang%23|st||md|2SJ972HT94DQ73CAT4%2CSKT5HKQ653D94CK76%2CSQHJDAT852CQJ9853%2C|rh||ah|Board%2020|sv|b|mb|p|mb|p|mb|1S|mb|p|mb|2H|mb|2N|mb|3H|mb|p|mb|4S|mb|p|mb|p|mb|p|pc|D3|pc|D4|pc|DA|pc|D6|pc|DT|pc|DK|pc|D7|pc|D9|pc|DJ|pc|DQ|pc|S5|pc|D2|pc|SK|pc|SQ|pc|S3|pc|S2|pc|ST|pc|C5|pc|SA|pc|S7|pc|HA|pc|H9|pc|H3|pc|HJ|pc|H8|pc|H4|pc|HQ|pc|D5|pc|HK|pc|C8|pc|H7|pc|HT|pc|H6|pc|C3|pc|H2|pc|S9|pc|CA|pc|C6|pc|C9|pc|C2|pc|SJ|pc|H5|pc|D8|pc|S4|pc|C4|pc|C7|pc|CJ|pc|S6|pc|S8|pc|CT|pc|CK|pc|CQ|mc|9|zz|9.68|pg||</LIN_DATA>
                 </TRAVELLER_LINE>
                 <TRAVELLER_LINE>
                     <DIRECTION>EW</DIRECTION>
@@ -4837,9 +4941,9 @@
                     <LEAD>SQ</LEAD>
                     <TRICKS>11</TRICKS>
                     <SCORE>-650</SCORE>
-                    <NS_CROSS_IMP_POINTS>-4.73</NS_CROSS_IMP_POINTS>
-                    <EW_CROSS_IMP_POINTS>4.73</EW_CROSS_IMP_POINTS>
-                    <LIN_DATA>qx||pn|Fan%20Yang%23%2CBo%20Huang%23worldwar%2CEric%20Yan%23%2CQing%20Jiang%238806055|st||md|2SJ972HT94DQ73CAT4%2CSKT5HKQ653D94CK76%2CSQHJDAT852CQJ9853%2C|rh||ah|Board%2020|sv|b|mb|1H|mb|2N|an|%20%2A%20mm%20%5B0%3A05%5D|mb|3C|an|%20%2A%20H%20limit%20raise%20%5B0%3A13%5D|mb|d|mb|3H|mb|4C|mb|4H|mb|p|mb|p|mb|p|pc|SQ|pc|SA|pc|S2|pc|S5|pc|H2|pc|H4|pc|HQ|pc|HJ|pc|HK|pc|C8|pc|H7|pc|H9|pc|H3|pc|C3|pc|HA|pc|HT|pc|S3|pc|S7|pc|ST|pc|D2|pc|SK|pc|C5|pc|S4|pc|S9|pc|D4|pc|D5|pc|DK|pc|D3|pc|S6|pc|SJ|pc|H5|pc|D8|mc|11|zz|-4.73|pg||</LIN_DATA>
+                    <NS_CROSS_IMP_POINTS>-3.77</NS_CROSS_IMP_POINTS>
+                    <EW_CROSS_IMP_POINTS>3.77</EW_CROSS_IMP_POINTS>
+                    <LIN_DATA>qx||pn|Fan%20Yang%23%2CBo%20Huang%23worldwar%2CEric%20Yan%23%2CQing%20Jiang%238806055|st||md|2SJ972HT94DQ73CAT4%2CSKT5HKQ653D94CK76%2CSQHJDAT852CQJ9853%2C|rh||ah|Board%2020|sv|b|mb|1H|mb|2N|an|%20%2A%20mm%20%5B0%3A05%5D|mb|3C|an|%20%2A%20H%20limit%20raise%20%5B0%3A13%5D|mb|d|mb|3H|mb|4C|mb|4H|mb|p|mb|p|mb|p|pc|SQ|pc|SA|pc|S2|pc|S5|pc|H2|pc|H4|pc|HQ|pc|HJ|pc|HK|pc|C8|pc|H7|pc|H9|pc|H3|pc|C3|pc|HA|pc|HT|pc|S3|pc|S7|pc|ST|pc|D2|pc|SK|pc|C5|pc|S4|pc|S9|pc|D4|pc|D5|pc|DK|pc|D3|pc|S6|pc|SJ|pc|H5|pc|D8|mc|11|zz|-3.77|pg||</LIN_DATA>
                 </TRAVELLER_LINE>
             </BOARD>
         </MATCH>
@@ -4849,8 +4953,8 @@
             <ROUND_NUMBER>1</ROUND_NUMBER>
             <START_BOARD_NUMBER>1</START_BOARD_NUMBER>
             <END_BOARD_NUMBER>20</END_BOARD_NUMBER>
-            <TEAM_SCORE>10.00</TEAM_SCORE>
-            <OPPOSING_TEAM_SCORE>10.00</OPPOSING_TEAM_SCORE>
+            <TEAM_SCORE>10.28</TEAM_SCORE>
+            <OPPOSING_TEAM_SCORE>9.72</OPPOSING_TEAM_SCORE>
             <BOARD>
                 <BOARD_NUMBER>1</BOARD_NUMBER>
                 <IMPS>7</IMPS>
@@ -5370,14 +5474,27 @@
                     <LEAD>DQ</LEAD>
                     <TRICKS>8</TRICKS>
                     <SCORE>-110</SCORE>
-                    <NS_CROSS_IMP_POINTS>-1.55</NS_CROSS_IMP_POINTS>
-                    <EW_CROSS_IMP_POINTS>1.55</EW_CROSS_IMP_POINTS>
-                    <LIN_DATA>qx||pn|John%20Liang%23%2CDanning%20Lu%23%2CKitty%20Wang%23%2CQinqin%20Zhang%23|st||md|4SAJHJ8DQJT64CQ984%2CSQT62HT96DK875CJT%2CSK8743HK52DA2C762%2C|rh||ah|Board%2018|sv|n|mb|1H|mb|p|mb|2H|mb|p|mb|p|mb|p|pc|DQ|pc|D5|pc|D2|pc|D9|pc|DJ|pc|D7|pc|DA|pc|D3|pc|C6|pc|CA|pc|C4|pc|CT|pc|CK|pc|C8|pc|CJ|pc|C7|pc|C3|pc|C9|pc|H6|pc|C2|pc|DK|pc|H2|pc|H3|pc|D4|pc|C5|pc|CQ|pc|HT|pc|HK|pc|H5|pc|HQ|pc|H8|pc|H9|pc|HA|pc|HJ|pc|D8|pc|S3|mc|8|zz|-1.55|pg||</LIN_DATA>
+                    <NS_CROSS_IMP_POINTS>-1.58</NS_CROSS_IMP_POINTS>
+                    <EW_CROSS_IMP_POINTS>1.58</EW_CROSS_IMP_POINTS>
+                    <LIN_DATA>qx||pn|John%20Liang%23%2CDanning%20Lu%23%2CKitty%20Wang%23%2CQinqin%20Zhang%23|st||md|4SAJHJ8DQJT64CQ984%2CSQT62HT96DK875CJT%2CSK8743HK52DA2C762%2C|rh||ah|Board%2018|sv|n|mb|1H|mb|p|mb|2H|mb|p|mb|p|mb|p|pc|DQ|pc|D5|pc|D2|pc|D9|pc|DJ|pc|D7|pc|DA|pc|D3|pc|C6|pc|CA|pc|C4|pc|CT|pc|CK|pc|C8|pc|CJ|pc|C7|pc|C3|pc|C9|pc|H6|pc|C2|pc|DK|pc|H2|pc|H3|pc|D4|pc|C5|pc|CQ|pc|HT|pc|HK|pc|H5|pc|HQ|pc|H8|pc|H9|pc|HA|pc|HJ|pc|D8|pc|S3|mc|8|zz|-1.58|pg||</LIN_DATA>
+                </TRAVELLER_LINE>
+                <TRAVELLER_LINE>
+                    <DIRECTION>EW</DIRECTION>
+                    <NS_PAIR_NUMBER>30:6</NS_PAIR_NUMBER>
+                    <EW_PAIR_NUMBER>8:2</EW_PAIR_NUMBER>
+                    <CONTRACT>2H</CONTRACT>
+                    <PLAYED_BY>E</PLAYED_BY>
+                    <LEAD>DQ</LEAD>
+                    <TRICKS>8</TRICKS>
+                    <SCORE>-110</SCORE>
+                    <NS_CROSS_IMP_POINTS>-1.58</NS_CROSS_IMP_POINTS>
+                    <EW_CROSS_IMP_POINTS>1.58</EW_CROSS_IMP_POINTS>
+                    <LIN_DATA>qx||pn|Leyi%20Chen%2334303386%2CDavid%20Deng%23%2CGenie%20Thai%20May%23%2CHan%20Yi%23|st||md|4SAJHJ8DQJT64CQ984%2CSQT62HT96DK875CJT%2CSK8743HK52DA2C762%2C|rh||ah|Board%2018|sv|n|mb|1H|mb|p|mb|1S|mb|p|mb|2C|mb|p|mb|2H|mb|p|mb|p|mb|p|pc|DQ|pc|D5|pc|D2|pc|D3|pc|DJ|pc|D7|pc|DA|pc|D9|pc|H2|pc|H3|pc|HJ|pc|H6|pc|SA|pc|S2|pc|S3|pc|S9|pc|SJ|pc|S6|pc|S4|pc|S5|pc|DT|pc|DK|pc|H5|pc|H7|pc|CA|pc|C4|pc|CT|pc|C2|pc|CK|pc|C8|pc|CJ|pc|C6|pc|C3|pc|C9|pc|H9|pc|C7|pc|SQ|pc|S7|pc|C5|pc|D4|pc|HT|pc|HK|pc|HA|pc|H8|pc|HQ|pc|D6|pc|D8|pc|S8|pc|H4|pc|CQ|pc|ST|pc|SK|mc|8|zz|-1.58|pg||</LIN_DATA>
                 </TRAVELLER_LINE>
             </BOARD>
             <BOARD>
                 <BOARD_NUMBER>19</BOARD_NUMBER>
-                <IMPS>0</IMPS>
+                <IMPS>-7</IMPS>
                 <TRAVELLER_LINE>
                     <DIRECTION>NS</DIRECTION>
                     <NS_PAIR_NUMBER>8:6</NS_PAIR_NUMBER>
@@ -5387,14 +5504,27 @@
                     <LEAD>S7</LEAD>
                     <TRICKS>4</TRICKS>
                     <SCORE>-200</SCORE>
-                    <NS_CROSS_IMP_POINTS>-5.26</NS_CROSS_IMP_POINTS>
-                    <EW_CROSS_IMP_POINTS>5.26</EW_CROSS_IMP_POINTS>
-                    <LIN_DATA>qx||pn|John%20Liang%23%2CDanning%20Lu%23%2CKitty%20Wang%23%2CQinqin%20Zhang%23|st||md|1SK4HT9652DAKCT854%2CSA72HQJ84DQ8CJ963%2CSQJ83HA7D975432CK%2C|rh||ah|Board%2019|sv|e|mb|p|mb|p|mb|1D|mb|p|mb|1H|mb|p|mb|1S|mb|p|mb|2C|mb|p|mb|2D|mb|p|mb|2N|mb|p|mb|p|mb|p|pc|S7|pc|S3|pc|S5|pc|SK|pc|DK|pc|D8|pc|D2|pc|D6|pc|DA|pc|DQ|pc|D3|pc|DJ|pc|S4|pc|SA|pc|S8|pc|ST|pc|H4|pc|H7|pc|HK|pc|H2|pc|CA|pc|C4|pc|C3|pc|CK|pc|H3|pc|H5|pc|H8|pc|HA|pc|D9|pc|DT|pc|H6|pc|S2|pc|CQ|pc|C5|pc|C6|pc|D4|pc|C2|pc|C8|mc|4|zz|-5.26|pg||</LIN_DATA>
+                    <NS_CROSS_IMP_POINTS>-5.42</NS_CROSS_IMP_POINTS>
+                    <EW_CROSS_IMP_POINTS>5.42</EW_CROSS_IMP_POINTS>
+                    <LIN_DATA>qx||pn|John%20Liang%23%2CDanning%20Lu%23%2CKitty%20Wang%23%2CQinqin%20Zhang%23|st||md|1SK4HT9652DAKCT854%2CSA72HQJ84DQ8CJ963%2CSQJ83HA7D975432CK%2C|rh||ah|Board%2019|sv|e|mb|p|mb|p|mb|1D|mb|p|mb|1H|mb|p|mb|1S|mb|p|mb|2C|mb|p|mb|2D|mb|p|mb|2N|mb|p|mb|p|mb|p|pc|S7|pc|S3|pc|S5|pc|SK|pc|DK|pc|D8|pc|D2|pc|D6|pc|DA|pc|DQ|pc|D3|pc|DJ|pc|S4|pc|SA|pc|S8|pc|ST|pc|H4|pc|H7|pc|HK|pc|H2|pc|CA|pc|C4|pc|C3|pc|CK|pc|H3|pc|H5|pc|H8|pc|HA|pc|D9|pc|DT|pc|H6|pc|S2|pc|CQ|pc|C5|pc|C6|pc|D4|pc|C2|pc|C8|mc|4|zz|-5.42|pg||</LIN_DATA>
+                </TRAVELLER_LINE>
+                <TRAVELLER_LINE>
+                    <DIRECTION>EW</DIRECTION>
+                    <NS_PAIR_NUMBER>30:6</NS_PAIR_NUMBER>
+                    <EW_PAIR_NUMBER>8:2</EW_PAIR_NUMBER>
+                    <CONTRACT>2D</CONTRACT>
+                    <PLAYED_BY>N</PLAYED_BY>
+                    <LEAD>H3</LEAD>
+                    <TRICKS>9</TRICKS>
+                    <SCORE>110</SCORE>
+                    <NS_CROSS_IMP_POINTS>2.55</NS_CROSS_IMP_POINTS>
+                    <EW_CROSS_IMP_POINTS>-2.55</EW_CROSS_IMP_POINTS>
+                    <LIN_DATA>qx||pn|Leyi%20Chen%2334303386%2CDavid%20Deng%23%2CGenie%20Thai%20May%23%2CHan%20Yi%23|st||md|1SK4HT9652DAKCT854%2CSA72HQJ84DQ8CJ963%2CSQJ83HA7D975432CK%2C|rh||ah|Board%2019|sv|e|mb|p|mb|p|mb|1D|mb|p|mb|1H|mb|p|mb|1S|mb|p|mb|1N|mb|p|mb|2D|mb|p|mb|p|mb|p|pc|H3|pc|H2|pc|H8|pc|HA|pc|H7|pc|HK|pc|H5|pc|H4|pc|S5|pc|S4|pc|SA|pc|S8|pc|HJ|pc|CK|pc|C2|pc|H6|pc|HQ|pc|D9|pc|DT|pc|H9|pc|S6|pc|SK|pc|S2|pc|S3|pc|DK|pc|D8|pc|D2|pc|D6|pc|DA|pc|DQ|pc|D3|pc|DJ|mc|9|zz|2.55|pg||</LIN_DATA>
                 </TRAVELLER_LINE>
             </BOARD>
             <BOARD>
                 <BOARD_NUMBER>20</BOARD_NUMBER>
-                <IMPS>0</IMPS>
+                <IMPS>8</IMPS>
                 <TRAVELLER_LINE>
                     <DIRECTION>NS</DIRECTION>
                     <NS_PAIR_NUMBER>8:6</NS_PAIR_NUMBER>
@@ -5404,9 +5534,22 @@
                     <LEAD>S4</LEAD>
                     <TRICKS>5</TRICKS>
                     <SCORE>-300</SCORE>
-                    <NS_CROSS_IMP_POINTS>2.58</NS_CROSS_IMP_POINTS>
-                    <EW_CROSS_IMP_POINTS>-2.58</EW_CROSS_IMP_POINTS>
-                    <LIN_DATA>qx||pn|John%20Liang%23%2CDanning%20Lu%23%2CKitty%20Wang%23%2CQinqin%20Zhang%23|st||md|2SJ972HT94DQ73CAT4%2CSKT5HKQ653D94CK76%2CSQHJDAT852CQJ9853%2C|rh||ah|Board%2020|sv|b|mb|p|mb|p|mb|1S|mb|p|mb|2C|an|drury|mb|2N|mb|p|mb|p|mb|p|pc|S4|pc|S2|pc|ST|pc|SQ|pc|CQ|pc|C2|pc|C4|pc|CK|pc|H5|pc|HJ|pc|HA|pc|H4|pc|H2|pc|H9|pc|HQ|pc|D2|pc|HK|pc|D5|pc|H7|pc|HT|pc|H6|pc|D8|pc|H8|pc|D3|pc|S3|pc|S9|pc|SK|pc|DT|pc|H3|pc|C3|pc|D6|pc|D7|pc|S5|pc|C5|pc|SA|pc|S7|pc|DK|pc|DQ|pc|D4|pc|DA|mc|5|zz|2.58|pg||</LIN_DATA>
+                    <NS_CROSS_IMP_POINTS>3.61</NS_CROSS_IMP_POINTS>
+                    <EW_CROSS_IMP_POINTS>-3.61</EW_CROSS_IMP_POINTS>
+                    <LIN_DATA>qx||pn|John%20Liang%23%2CDanning%20Lu%23%2CKitty%20Wang%23%2CQinqin%20Zhang%23|st||md|2SJ972HT94DQ73CAT4%2CSKT5HKQ653D94CK76%2CSQHJDAT852CQJ9853%2C|rh||ah|Board%2020|sv|b|mb|p|mb|p|mb|1S|mb|p|mb|2C|an|drury|mb|2N|mb|p|mb|p|mb|p|pc|S4|pc|S2|pc|ST|pc|SQ|pc|CQ|pc|C2|pc|C4|pc|CK|pc|H5|pc|HJ|pc|HA|pc|H4|pc|H2|pc|H9|pc|HQ|pc|D2|pc|HK|pc|D5|pc|H7|pc|HT|pc|H6|pc|D8|pc|H8|pc|D3|pc|S3|pc|S9|pc|SK|pc|DT|pc|H3|pc|C3|pc|D6|pc|D7|pc|S5|pc|C5|pc|SA|pc|S7|pc|DK|pc|DQ|pc|D4|pc|DA|mc|5|zz|3.61|pg||</LIN_DATA>
+                </TRAVELLER_LINE>
+                <TRAVELLER_LINE>
+                    <DIRECTION>EW</DIRECTION>
+                    <NS_PAIR_NUMBER>30:6</NS_PAIR_NUMBER>
+                    <EW_PAIR_NUMBER>8:2</EW_PAIR_NUMBER>
+                    <CONTRACT>4H</CONTRACT>
+                    <PLAYED_BY>W</PLAYED_BY>
+                    <LEAD>SQ</LEAD>
+                    <TRICKS>10</TRICKS>
+                    <SCORE>-620</SCORE>
+                    <NS_CROSS_IMP_POINTS>-2.90</NS_CROSS_IMP_POINTS>
+                    <EW_CROSS_IMP_POINTS>2.90</EW_CROSS_IMP_POINTS>
+                    <LIN_DATA>qx||pn|Leyi%20Chen%2334303386%2CDavid%20Deng%23%2CGenie%20Thai%20May%23%2CHan%20Yi%23|st||md|2SJ972HT94DQ73CAT4%2CSKT5HKQ653D94CK76%2CSQHJDAT852CQJ9853%2C|rh||ah|Board%2020|sv|b|mb|p|mb|1C|mb|d|mb|p|mb|2H|mb|3D|mb|4H|mb|p|mb|p|mb|p|pc|SQ|pc|SA|pc|S7|pc|S5|pc|H2|pc|H9|pc|HK|pc|HJ|pc|H5|pc|C3|pc|HA|pc|H4|pc|C2|pc|CA|pc|C6|pc|C5|pc|HT|pc|HQ|pc|D2|pc|H7|pc|CK|pc|C8|pc|D6|pc|C4|pc|D4|pc|DA|pc|DJ|pc|D3|pc|D5|pc|DK|pc|D7|pc|D9|pc|S3|pc|S9|pc|SK|pc|C9|pc|ST|pc|D8|pc|S4|pc|SJ|mc|10|zz|-2.90|pg||</LIN_DATA>
                 </TRAVELLER_LINE>
             </BOARD>
         </MATCH>
@@ -5940,9 +6083,9 @@
                     <LEAD>SA</LEAD>
                     <TRICKS>6</TRICKS>
                     <SCORE>150</SCORE>
-                    <NS_CROSS_IMP_POINTS>4.97</NS_CROSS_IMP_POINTS>
-                    <EW_CROSS_IMP_POINTS>-4.97</EW_CROSS_IMP_POINTS>
-                    <LIN_DATA>qx||pn|Richard%20Xing%23%2CJordan%20Lampe%23%2CJeff%20Wang%23%2CChu%20Jin%23|st||md|4SAJHJ8DQJT64CQ984%2CSQT62HT96DK875CJT%2CSK8743HK52DA2C762%2C|rh||ah|Board%2018|sv|n|mb|1H|mb|2D|mb|2H|mb|2S|mb|3H|mb|p|mb|p|mb|p|pc|SA|pc|S2|pc|S3|pc|S5|pc|SJ|pc|SQ|pc|SK|pc|S9|pc|S8|pc|H7|pc|H8|pc|S6|pc|DQ|pc|DK|pc|DA|pc|D3|pc|D2|pc|D9|pc|DJ|pc|D5|pc|DT|pc|D7|pc|C2|pc|H3|pc|CA|pc|C4|pc|CT|pc|C6|pc|CK|pc|C8|pc|CJ|pc|C7|pc|C3|pc|C9|pc|H9|pc|HK|pc|S4|pc|HQ|pc|D4|pc|ST|pc|C5|pc|CQ|pc|HT|pc|S7|pc|H6|pc|H2|pc|HA|pc|HJ|pc|H4|pc|D6|pc|D8|pc|H5|mc|6|zz|4.97|pg||</LIN_DATA>
+                    <NS_CROSS_IMP_POINTS>4.94</NS_CROSS_IMP_POINTS>
+                    <EW_CROSS_IMP_POINTS>-4.94</EW_CROSS_IMP_POINTS>
+                    <LIN_DATA>qx||pn|Richard%20Xing%23%2CJordan%20Lampe%23%2CJeff%20Wang%23%2CChu%20Jin%23|st||md|4SAJHJ8DQJT64CQ984%2CSQT62HT96DK875CJT%2CSK8743HK52DA2C762%2C|rh||ah|Board%2018|sv|n|mb|1H|mb|2D|mb|2H|mb|2S|mb|3H|mb|p|mb|p|mb|p|pc|SA|pc|S2|pc|S3|pc|S5|pc|SJ|pc|SQ|pc|SK|pc|S9|pc|S8|pc|H7|pc|H8|pc|S6|pc|DQ|pc|DK|pc|DA|pc|D3|pc|D2|pc|D9|pc|DJ|pc|D5|pc|DT|pc|D7|pc|C2|pc|H3|pc|CA|pc|C4|pc|CT|pc|C6|pc|CK|pc|C8|pc|CJ|pc|C7|pc|C3|pc|C9|pc|H9|pc|HK|pc|S4|pc|HQ|pc|D4|pc|ST|pc|C5|pc|CQ|pc|HT|pc|S7|pc|H6|pc|H2|pc|HA|pc|HJ|pc|H4|pc|D6|pc|D8|pc|H5|mc|6|zz|4.94|pg||</LIN_DATA>
                 </TRAVELLER_LINE>
                 <TRAVELLER_LINE>
                     <DIRECTION>EW</DIRECTION>
@@ -5953,9 +6096,9 @@
                     <LEAD>DQ</LEAD>
                     <TRICKS>8</TRICKS>
                     <SCORE>-110</SCORE>
-                    <NS_CROSS_IMP_POINTS>-1.55</NS_CROSS_IMP_POINTS>
-                    <EW_CROSS_IMP_POINTS>1.55</EW_CROSS_IMP_POINTS>
-                    <LIN_DATA>qx||pn|Michael%20Weir%237450060%2CDarwin%20Qiu%23%2CZhang%20Guohui%238749043%2CYun%20Liu%23|st||md|4SAJHJ8DQJT64CQ984%2CSQT62HT96DK875CJT%2CSK8743HK52DA2C762%2C|rh||ah|Board%2018|sv|n|mb|1H|mb|p|mb|2H|mb|p|mb|p|mb|p|pc|DQ|pc|D5|pc|D2|pc|D3|pc|DJ|pc|D7|pc|DA|pc|D9|pc|C7|pc|CA|pc|C4|pc|CT|pc|CK|pc|C8|pc|CJ|pc|C6|pc|C3|pc|C9|pc|H6|pc|C2|pc|DK|pc|H5|pc|H7|pc|D4|pc|C5|pc|CQ|pc|H9|pc|HK|pc|H2|pc|HQ|pc|H8|pc|HT|pc|HA|pc|HJ|pc|D8|pc|S3|pc|S9|pc|SJ|pc|SQ|pc|SK|pc|S8|pc|S5|pc|SA|pc|S2|pc|DT|pc|S6|pc|S4|pc|H3|pc|H4|pc|D6|pc|ST|pc|S7|mc|8|zz|-1.55|pg||</LIN_DATA>
+                    <NS_CROSS_IMP_POINTS>-1.58</NS_CROSS_IMP_POINTS>
+                    <EW_CROSS_IMP_POINTS>1.58</EW_CROSS_IMP_POINTS>
+                    <LIN_DATA>qx||pn|Michael%20Weir%237450060%2CDarwin%20Qiu%23%2CZhang%20Guohui%238749043%2CYun%20Liu%23|st||md|4SAJHJ8DQJT64CQ984%2CSQT62HT96DK875CJT%2CSK8743HK52DA2C762%2C|rh||ah|Board%2018|sv|n|mb|1H|mb|p|mb|2H|mb|p|mb|p|mb|p|pc|DQ|pc|D5|pc|D2|pc|D3|pc|DJ|pc|D7|pc|DA|pc|D9|pc|C7|pc|CA|pc|C4|pc|CT|pc|CK|pc|C8|pc|CJ|pc|C6|pc|C3|pc|C9|pc|H6|pc|C2|pc|DK|pc|H5|pc|H7|pc|D4|pc|C5|pc|CQ|pc|H9|pc|HK|pc|H2|pc|HQ|pc|H8|pc|HT|pc|HA|pc|HJ|pc|D8|pc|S3|pc|S9|pc|SJ|pc|SQ|pc|SK|pc|S8|pc|S5|pc|SA|pc|S2|pc|DT|pc|S6|pc|S4|pc|H3|pc|H4|pc|D6|pc|ST|pc|S7|mc|8|zz|-1.58|pg||</LIN_DATA>
                 </TRAVELLER_LINE>
             </BOARD>
             <BOARD>
@@ -5967,9 +6110,9 @@
                     <EW_PAIR_NUMBER>24:2</EW_PAIR_NUMBER>
                     <CONTRACT>PASS</CONTRACT>
                     <SCORE>0</SCORE>
-                    <NS_CROSS_IMP_POINTS>-0.15</NS_CROSS_IMP_POINTS>
-                    <EW_CROSS_IMP_POINTS>0.15</EW_CROSS_IMP_POINTS>
-                    <LIN_DATA>qx||pn|Richard%20Xing%23%2CJordan%20Lampe%23%2CJeff%20Wang%23%2CChu%20Jin%23|st||md|1SK4HT9652DAKCT854%2CSA72HQJ84DQ8CJ963%2CSQJ83HA7D975432CK%2C|rh||ah|Board%2019|sv|e|mb|p|mb|p|mb|p|mb|p|mc|0|zz|-0.15|pg||</LIN_DATA>
+                    <NS_CROSS_IMP_POINTS>-0.39</NS_CROSS_IMP_POINTS>
+                    <EW_CROSS_IMP_POINTS>0.39</EW_CROSS_IMP_POINTS>
+                    <LIN_DATA>qx||pn|Richard%20Xing%23%2CJordan%20Lampe%23%2CJeff%20Wang%23%2CChu%20Jin%23|st||md|1SK4HT9652DAKCT854%2CSA72HQJ84DQ8CJ963%2CSQJ83HA7D975432CK%2C|rh||ah|Board%2019|sv|e|mb|p|mb|p|mb|p|mb|p|mc|0|zz|-0.39|pg||</LIN_DATA>
                 </TRAVELLER_LINE>
                 <TRAVELLER_LINE>
                     <DIRECTION>EW</DIRECTION>
@@ -5980,9 +6123,9 @@
                     <LEAD>D6</LEAD>
                     <TRICKS>8</TRICKS>
                     <SCORE>-150</SCORE>
-                    <NS_CROSS_IMP_POINTS>-4.11</NS_CROSS_IMP_POINTS>
-                    <EW_CROSS_IMP_POINTS>4.11</EW_CROSS_IMP_POINTS>
-                    <LIN_DATA>qx||pn|Michael%20Weir%237450060%2CDarwin%20Qiu%23%2CZhang%20Guohui%238749043%2CYun%20Liu%23|st||md|1SK4HT9652DAKCT854%2CSA72HQJ84DQ8CJ963%2CSQJ83HA7D975432CK%2C|rh||ah|Board%2019|sv|e|mb|p|mb|p|mb|1D|mb|p|mb|1H|mb|p|mb|1S|mb|p|mb|1N|mb|p|mb|2C|an|relay%20to%202D|mb|p|mb|3C|mb|p|mb|3D|mb|p|mb|5D|mb|p|mb|p|mb|p|pc|D6|pc|DK|pc|D8|pc|D3|pc|C8|pc|C3|pc|CK|pc|CA|pc|CQ|pc|C4|pc|C6|pc|D4|pc|D2|pc|DT|pc|DA|pc|DQ|pc|HT|pc|HJ|pc|HA|pc|H3|pc|H7|pc|HK|pc|H2|pc|H4|pc|DJ|pc|H5|pc|S7|pc|D7|pc|C7|pc|CT|pc|CJ|pc|D5|pc|S3|pc|S6|pc|SK|pc|SA|pc|C9|pc|D9|pc|C2|pc|C5|pc|SQ|pc|S5|pc|S4|pc|S2|pc|SJ|pc|S9|pc|H6|pc|H8|pc|S8|pc|ST|pc|H9|pc|HQ|mc|8|zz|-4.11|pg||</LIN_DATA>
+                    <NS_CROSS_IMP_POINTS>-4.29</NS_CROSS_IMP_POINTS>
+                    <EW_CROSS_IMP_POINTS>4.29</EW_CROSS_IMP_POINTS>
+                    <LIN_DATA>qx||pn|Michael%20Weir%237450060%2CDarwin%20Qiu%23%2CZhang%20Guohui%238749043%2CYun%20Liu%23|st||md|1SK4HT9652DAKCT854%2CSA72HQJ84DQ8CJ963%2CSQJ83HA7D975432CK%2C|rh||ah|Board%2019|sv|e|mb|p|mb|p|mb|1D|mb|p|mb|1H|mb|p|mb|1S|mb|p|mb|1N|mb|p|mb|2C|an|relay%20to%202D|mb|p|mb|3C|mb|p|mb|3D|mb|p|mb|5D|mb|p|mb|p|mb|p|pc|D6|pc|DK|pc|D8|pc|D3|pc|C8|pc|C3|pc|CK|pc|CA|pc|CQ|pc|C4|pc|C6|pc|D4|pc|D2|pc|DT|pc|DA|pc|DQ|pc|HT|pc|HJ|pc|HA|pc|H3|pc|H7|pc|HK|pc|H2|pc|H4|pc|DJ|pc|H5|pc|S7|pc|D7|pc|C7|pc|CT|pc|CJ|pc|D5|pc|S3|pc|S6|pc|SK|pc|SA|pc|C9|pc|D9|pc|C2|pc|C5|pc|SQ|pc|S5|pc|S4|pc|S2|pc|SJ|pc|S9|pc|H6|pc|H8|pc|S8|pc|ST|pc|H9|pc|HQ|mc|8|zz|-4.29|pg||</LIN_DATA>
                 </TRAVELLER_LINE>
             </BOARD>
             <BOARD>
@@ -5997,9 +6140,9 @@
                     <LEAD>S7</LEAD>
                     <TRICKS>9</TRICKS>
                     <SCORE>100</SCORE>
-                    <NS_CROSS_IMP_POINTS>9.12</NS_CROSS_IMP_POINTS>
-                    <EW_CROSS_IMP_POINTS>-9.12</EW_CROSS_IMP_POINTS>
-                    <LIN_DATA>qx||pn|Richard%20Xing%23%2CJordan%20Lampe%23%2CJeff%20Wang%23%2CChu%20Jin%23|st||md|2SJ972HT94DQ73CAT4%2CSKT5HKQ653D94CK76%2CSQHJDAT852CQJ9853%2C|rh||ah|Board%2020|sv|b|mb|p|mb|p|mb|1S|mb|p|mb|2C|an|drury%20%28inv%20spade%20raise%29|mb|p|mb|2H|mb|p|mb|4H|mb|p|mb|p|mb|p|pc|S7|pc|S5|pc|SQ|pc|SA|pc|H2|pc|H4|pc|HQ|pc|HJ|pc|H3|pc|D5|pc|HA|pc|H9|pc|S3|pc|S2|pc|SK|pc|C3|pc|D4|pc|D2|pc|DJ|pc|DQ|pc|HT|pc|HK|pc|C5|pc|H7|pc|ST|pc|C8|pc|S4|pc|SJ|pc|CA|pc|C6|pc|C9|pc|C2|pc|D3|pc|D9|pc|DA|pc|D6|pc|CQ|mc|9|zz|9.12|pg||</LIN_DATA>
+                    <NS_CROSS_IMP_POINTS>9.68</NS_CROSS_IMP_POINTS>
+                    <EW_CROSS_IMP_POINTS>-9.68</EW_CROSS_IMP_POINTS>
+                    <LIN_DATA>qx||pn|Richard%20Xing%23%2CJordan%20Lampe%23%2CJeff%20Wang%23%2CChu%20Jin%23|st||md|2SJ972HT94DQ73CAT4%2CSKT5HKQ653D94CK76%2CSQHJDAT852CQJ9853%2C|rh||ah|Board%2020|sv|b|mb|p|mb|p|mb|1S|mb|p|mb|2C|an|drury%20%28inv%20spade%20raise%29|mb|p|mb|2H|mb|p|mb|4H|mb|p|mb|p|mb|p|pc|S7|pc|S5|pc|SQ|pc|SA|pc|H2|pc|H4|pc|HQ|pc|HJ|pc|H3|pc|D5|pc|HA|pc|H9|pc|S3|pc|S2|pc|SK|pc|C3|pc|D4|pc|D2|pc|DJ|pc|DQ|pc|HT|pc|HK|pc|C5|pc|H7|pc|ST|pc|C8|pc|S4|pc|SJ|pc|CA|pc|C6|pc|C9|pc|C2|pc|D3|pc|D9|pc|DA|pc|D6|pc|CQ|mc|9|zz|9.68|pg||</LIN_DATA>
                 </TRAVELLER_LINE>
                 <TRAVELLER_LINE>
                     <DIRECTION>EW</DIRECTION>
@@ -6010,9 +6153,9 @@
                     <LEAD>CQ</LEAD>
                     <TRICKS>10</TRICKS>
                     <SCORE>-620</SCORE>
-                    <NS_CROSS_IMP_POINTS>-3.85</NS_CROSS_IMP_POINTS>
-                    <EW_CROSS_IMP_POINTS>3.85</EW_CROSS_IMP_POINTS>
-                    <LIN_DATA>qx||pn|Michael%20Weir%237450060%2CDarwin%20Qiu%23%2CZhang%20Guohui%238749043%2CYun%20Liu%23|st||md|2SJ972HT94DQ73CAT4%2CSKT5HKQ653D94CK76%2CSQHJDAT852CQJ9853%2C|rh||ah|Board%2020|sv|b|mb|1H|mb|2N|mb|4H|mb|p|mb|p|mb|p|pc|CQ|pc|C2|pc|CA|pc|C6|pc|H4|pc|H3|pc|HJ|pc|HA|pc|H2|pc|H9|pc|HK|pc|C3|pc|HQ|pc|C5|pc|H7|pc|HT|pc|SK|pc|SQ|pc|S3|pc|S2|pc|ST|pc|C8|pc|S4|pc|SJ|pc|CT|pc|CK|pc|CJ|pc|D6|pc|S5|pc|D5|pc|SA|pc|S7|pc|S6|pc|S9|pc|H5|pc|D2|pc|C7|pc|C9|pc|H8|pc|C4|pc|S8|pc|D3|pc|D4|pc|D8|pc|DK|pc|D7|pc|D9|pc|DA|pc|DT|pc|DJ|pc|DQ|pc|H6|mc|10|zz|-3.85|pg||</LIN_DATA>
+                    <NS_CROSS_IMP_POINTS>-2.90</NS_CROSS_IMP_POINTS>
+                    <EW_CROSS_IMP_POINTS>2.90</EW_CROSS_IMP_POINTS>
+                    <LIN_DATA>qx||pn|Michael%20Weir%237450060%2CDarwin%20Qiu%23%2CZhang%20Guohui%238749043%2CYun%20Liu%23|st||md|2SJ972HT94DQ73CAT4%2CSKT5HKQ653D94CK76%2CSQHJDAT852CQJ9853%2C|rh||ah|Board%2020|sv|b|mb|1H|mb|2N|mb|4H|mb|p|mb|p|mb|p|pc|CQ|pc|C2|pc|CA|pc|C6|pc|H4|pc|H3|pc|HJ|pc|HA|pc|H2|pc|H9|pc|HK|pc|C3|pc|HQ|pc|C5|pc|H7|pc|HT|pc|SK|pc|SQ|pc|S3|pc|S2|pc|ST|pc|C8|pc|S4|pc|SJ|pc|CT|pc|CK|pc|CJ|pc|D6|pc|S5|pc|D5|pc|SA|pc|S7|pc|S6|pc|S9|pc|H5|pc|D2|pc|C7|pc|C9|pc|H8|pc|C4|pc|S8|pc|D3|pc|D4|pc|D8|pc|DK|pc|D7|pc|D9|pc|DA|pc|DT|pc|DJ|pc|DQ|pc|H6|mc|10|zz|-2.90|pg||</LIN_DATA>
                 </TRAVELLER_LINE>
             </BOARD>
         </MATCH>
@@ -6546,9 +6689,9 @@
                     <LEAD>SA</LEAD>
                     <TRICKS>7</TRICKS>
                     <SCORE>100</SCORE>
-                    <NS_CROSS_IMP_POINTS>3.69</NS_CROSS_IMP_POINTS>
-                    <EW_CROSS_IMP_POINTS>-3.69</EW_CROSS_IMP_POINTS>
-                    <LIN_DATA>qx||pn|Qiao%20Xie%23%2CDayong%20Qiu%23%2CQi%20Li%23%2CJeff%20Yau%23|st||md|4SAJHJ8DQJT64CQ984%2CSQT62HT96DK875CJT%2CSK8743HK52DA2C762%2C|rh||ah|Board%2018|sv|n|mb|1H|mb|2D|mb|2H|mb|2S|mb|3C|mb|p|mb|3H|mb|p|mb|p|mb|p|pc|SA|pc|S2|pc|S3|pc|S5|pc|SJ|pc|SQ|pc|SK|pc|S9|pc|S8|pc|C3|pc|H8|pc|S6|pc|DQ|pc|DK|pc|DA|pc|D3|pc|S7|pc|D9|pc|HJ|pc|ST|pc|DJ|pc|D5|pc|D2|pc|H3|pc|HA|pc|C4|pc|H6|pc|H2|pc|CA|pc|C8|pc|CT|pc|C2|pc|CK|pc|C9|pc|CJ|pc|C6|pc|C5|pc|CQ|pc|H9|pc|C7|pc|HT|pc|HK|pc|H4|pc|D4|pc|S4|pc|H7|pc|D6|pc|D7|pc|HQ|pc|DT|pc|D8|pc|H5|mc|7|zz|3.69|pg||</LIN_DATA>
+                    <NS_CROSS_IMP_POINTS>3.68</NS_CROSS_IMP_POINTS>
+                    <EW_CROSS_IMP_POINTS>-3.68</EW_CROSS_IMP_POINTS>
+                    <LIN_DATA>qx||pn|Qiao%20Xie%23%2CDayong%20Qiu%23%2CQi%20Li%23%2CJeff%20Yau%23|st||md|4SAJHJ8DQJT64CQ984%2CSQT62HT96DK875CJT%2CSK8743HK52DA2C762%2C|rh||ah|Board%2018|sv|n|mb|1H|mb|2D|mb|2H|mb|2S|mb|3C|mb|p|mb|3H|mb|p|mb|p|mb|p|pc|SA|pc|S2|pc|S3|pc|S5|pc|SJ|pc|SQ|pc|SK|pc|S9|pc|S8|pc|C3|pc|H8|pc|S6|pc|DQ|pc|DK|pc|DA|pc|D3|pc|S7|pc|D9|pc|HJ|pc|ST|pc|DJ|pc|D5|pc|D2|pc|H3|pc|HA|pc|C4|pc|H6|pc|H2|pc|CA|pc|C8|pc|CT|pc|C2|pc|CK|pc|C9|pc|CJ|pc|C6|pc|C5|pc|CQ|pc|H9|pc|C7|pc|HT|pc|HK|pc|H4|pc|D4|pc|S4|pc|H7|pc|D6|pc|D7|pc|HQ|pc|DT|pc|D8|pc|H5|mc|7|zz|3.68|pg||</LIN_DATA>
                 </TRAVELLER_LINE>
                 <TRAVELLER_LINE>
                     <DIRECTION>EW</DIRECTION>
@@ -6559,9 +6702,9 @@
                     <LEAD>H10</LEAD>
                     <TRICKS>6</TRICKS>
                     <SCORE>-200</SCORE>
-                    <NS_CROSS_IMP_POINTS>-4.10</NS_CROSS_IMP_POINTS>
-                    <EW_CROSS_IMP_POINTS>4.10</EW_CROSS_IMP_POINTS>
-                    <LIN_DATA>qx||pn|Xuhua%20Lin%238262721%2CTao%20Zhou%23%2CQun%20Yang%23%2CQi%20Jiang%23|st||md|4SAJHJ8DQJT64CQ984%2CSQT62HT96DK875CJT%2CSK8743HK52DA2C762%2C|rh||ah|Board%2018|sv|n|mb|1H|mb|p|mb|2H|mb|p|mb|p|mb|2N|an|%20%2A%20minors%20%5B0%3A06%5D|mb|p|mb|p|mb|p|pc|HT|pc|H2|pc|HQ|pc|H8|pc|HA|pc|HJ|pc|H6|pc|H5|pc|H3|pc|C4|pc|H9|pc|HK|pc|S3|pc|S5|pc|SJ|pc|SQ|pc|CJ|pc|C2|pc|CK|pc|C8|pc|H7|pc|D4|pc|D5|pc|S4|pc|H4|pc|D6|pc|CT|pc|C6|pc|CA|pc|C9|pc|D7|pc|C7|pc|D9|pc|DT|pc|DK|pc|DA|mc|6|zz|-4.10|pg||</LIN_DATA>
+                    <NS_CROSS_IMP_POINTS>-4.13</NS_CROSS_IMP_POINTS>
+                    <EW_CROSS_IMP_POINTS>4.13</EW_CROSS_IMP_POINTS>
+                    <LIN_DATA>qx||pn|Xuhua%20Lin%238262721%2CTao%20Zhou%23%2CQun%20Yang%23%2CQi%20Jiang%23|st||md|4SAJHJ8DQJT64CQ984%2CSQT62HT96DK875CJT%2CSK8743HK52DA2C762%2C|rh||ah|Board%2018|sv|n|mb|1H|mb|p|mb|2H|mb|p|mb|p|mb|2N|an|%20%2A%20minors%20%5B0%3A06%5D|mb|p|mb|p|mb|p|pc|HT|pc|H2|pc|HQ|pc|H8|pc|HA|pc|HJ|pc|H6|pc|H5|pc|H3|pc|C4|pc|H9|pc|HK|pc|S3|pc|S5|pc|SJ|pc|SQ|pc|CJ|pc|C2|pc|CK|pc|C8|pc|H7|pc|D4|pc|D5|pc|S4|pc|H4|pc|D6|pc|CT|pc|C6|pc|CA|pc|C9|pc|D7|pc|C7|pc|D9|pc|DT|pc|DK|pc|DA|mc|6|zz|-4.13|pg||</LIN_DATA>
                 </TRAVELLER_LINE>
             </BOARD>
             <BOARD>
@@ -6576,9 +6719,9 @@
                     <LEAD>S10</LEAD>
                     <TRICKS>9</TRICKS>
                     <SCORE>110</SCORE>
-                    <NS_CROSS_IMP_POINTS>2.78</NS_CROSS_IMP_POINTS>
-                    <EW_CROSS_IMP_POINTS>-2.78</EW_CROSS_IMP_POINTS>
-                    <LIN_DATA>qx||pn|Qiao%20Xie%23%2CDayong%20Qiu%23%2CQi%20Li%23%2CJeff%20Yau%23|st||md|1SK4HT9652DAKCT854%2CSA72HQJ84DQ8CJ963%2CSQJ83HA7D975432CK%2C|rh||ah|Board%2019|sv|e|mb|p|mb|p|mb|2D|an|%20%2A%206%2B%20%5B0%3A09%5D|mb|p|mb|p|mb|d|mb|p|mb|2S|mb|3D|mb|p|mb|p|mb|p|pc|ST|pc|SK|pc|SA|pc|S3|pc|S7|pc|SJ|pc|S5|pc|S4|pc|D2|pc|D6|pc|DK|pc|D8|pc|CT|pc|CJ|pc|CK|pc|CA|pc|S6|pc|C4|pc|S2|pc|S8|pc|D3|pc|DT|pc|DA|pc|DQ|pc|C5|pc|C6|pc|D4|pc|C2|pc|D9|pc|DJ|pc|H2|pc|C3|pc|CQ|pc|C8|pc|C9|pc|D7|mc|9|zz|2.78|pg||</LIN_DATA>
+                    <NS_CROSS_IMP_POINTS>2.55</NS_CROSS_IMP_POINTS>
+                    <EW_CROSS_IMP_POINTS>-2.55</EW_CROSS_IMP_POINTS>
+                    <LIN_DATA>qx||pn|Qiao%20Xie%23%2CDayong%20Qiu%23%2CQi%20Li%23%2CJeff%20Yau%23|st||md|1SK4HT9652DAKCT854%2CSA72HQJ84DQ8CJ963%2CSQJ83HA7D975432CK%2C|rh||ah|Board%2019|sv|e|mb|p|mb|p|mb|2D|an|%20%2A%206%2B%20%5B0%3A09%5D|mb|p|mb|p|mb|d|mb|p|mb|2S|mb|3D|mb|p|mb|p|mb|p|pc|ST|pc|SK|pc|SA|pc|S3|pc|S7|pc|SJ|pc|S5|pc|S4|pc|D2|pc|D6|pc|DK|pc|D8|pc|CT|pc|CJ|pc|CK|pc|CA|pc|S6|pc|C4|pc|S2|pc|S8|pc|D3|pc|DT|pc|DA|pc|DQ|pc|C5|pc|C6|pc|D4|pc|C2|pc|D9|pc|DJ|pc|H2|pc|C3|pc|CQ|pc|C8|pc|C9|pc|D7|mc|9|zz|2.55|pg||</LIN_DATA>
                 </TRAVELLER_LINE>
                 <TRAVELLER_LINE>
                     <DIRECTION>EW</DIRECTION>
@@ -6586,9 +6729,9 @@
                     <EW_PAIR_NUMBER>11:8</EW_PAIR_NUMBER>
                     <CONTRACT>PASS</CONTRACT>
                     <SCORE>0</SCORE>
-                    <NS_CROSS_IMP_POINTS>-0.15</NS_CROSS_IMP_POINTS>
-                    <EW_CROSS_IMP_POINTS>0.15</EW_CROSS_IMP_POINTS>
-                    <LIN_DATA>qx||pn|Xuhua%20Lin%238262721%2CTao%20Zhou%23%2CQun%20Yang%23%2CQi%20Jiang%23|st||md|1SK4HT9652DAKCT854%2CSA72HQJ84DQ8CJ963%2CSQJ83HA7D975432CK%2C|rh||ah|Board%2019|sv|e|mb|p|mb|p|mb|p|mb|p|mc|0|zz|-0.15|pg||</LIN_DATA>
+                    <NS_CROSS_IMP_POINTS>-0.39</NS_CROSS_IMP_POINTS>
+                    <EW_CROSS_IMP_POINTS>0.39</EW_CROSS_IMP_POINTS>
+                    <LIN_DATA>qx||pn|Xuhua%20Lin%238262721%2CTao%20Zhou%23%2CQun%20Yang%23%2CQi%20Jiang%23|st||md|1SK4HT9652DAKCT854%2CSA72HQJ84DQ8CJ963%2CSQJ83HA7D975432CK%2C|rh||ah|Board%2019|sv|e|mb|p|mb|p|mb|p|mb|p|mc|0|zz|-0.39|pg||</LIN_DATA>
                 </TRAVELLER_LINE>
             </BOARD>
             <BOARD>
@@ -6603,9 +6746,9 @@
                     <LEAD>SQ</LEAD>
                     <TRICKS>11</TRICKS>
                     <SCORE>-650</SCORE>
-                    <NS_CROSS_IMP_POINTS>-4.73</NS_CROSS_IMP_POINTS>
-                    <EW_CROSS_IMP_POINTS>4.73</EW_CROSS_IMP_POINTS>
-                    <LIN_DATA>qx||pn|Qiao%20Xie%23%2CDayong%20Qiu%23%2CQi%20Li%23%2CJeff%20Yau%23|st||md|2SJ972HT94DQ73CAT4%2CSKT5HKQ653D94CK76%2CSQHJDAT852CQJ9853%2C|rh||ah|Board%2020|sv|b|mb|1H|mb|2N|an|%20%2A%20D%2FC%20%5B0%3A17%5D|mb|4C|an|%20%2A%20splinter%20i%20think%20%5B0%3A10%5D|mb|d|mb|p|mb|p|mb|4H|mb|p|mb|p|mb|p|pc|SQ|pc|SA|pc|S2|pc|S5|pc|H2|pc|H4|pc|HQ|pc|HJ|pc|HK|pc|C5|pc|H7|pc|H9|pc|H3|pc|C8|pc|HA|pc|HT|pc|S3|pc|S7|pc|ST|pc|D2|pc|SK|pc|D5|pc|S4|pc|S9|pc|D4|pc|D8|pc|DK|pc|D3|pc|S6|pc|SJ|pc|H5|pc|C3|pc|D9|pc|DT|pc|DJ|pc|DQ|pc|CA|pc|C6|pc|C9|pc|C2|pc|D7|pc|H6|pc|DA|pc|D6|mc|11|zz|-4.73|pg||</LIN_DATA>
+                    <NS_CROSS_IMP_POINTS>-3.77</NS_CROSS_IMP_POINTS>
+                    <EW_CROSS_IMP_POINTS>3.77</EW_CROSS_IMP_POINTS>
+                    <LIN_DATA>qx||pn|Qiao%20Xie%23%2CDayong%20Qiu%23%2CQi%20Li%23%2CJeff%20Yau%23|st||md|2SJ972HT94DQ73CAT4%2CSKT5HKQ653D94CK76%2CSQHJDAT852CQJ9853%2C|rh||ah|Board%2020|sv|b|mb|1H|mb|2N|an|%20%2A%20D%2FC%20%5B0%3A17%5D|mb|4C|an|%20%2A%20splinter%20i%20think%20%5B0%3A10%5D|mb|d|mb|p|mb|p|mb|4H|mb|p|mb|p|mb|p|pc|SQ|pc|SA|pc|S2|pc|S5|pc|H2|pc|H4|pc|HQ|pc|HJ|pc|HK|pc|C5|pc|H7|pc|H9|pc|H3|pc|C8|pc|HA|pc|HT|pc|S3|pc|S7|pc|ST|pc|D2|pc|SK|pc|D5|pc|S4|pc|S9|pc|D4|pc|D8|pc|DK|pc|D3|pc|S6|pc|SJ|pc|H5|pc|C3|pc|D9|pc|DT|pc|DJ|pc|DQ|pc|CA|pc|C6|pc|C9|pc|C2|pc|D7|pc|H6|pc|DA|pc|D6|mc|11|zz|-3.77|pg||</LIN_DATA>
                 </TRAVELLER_LINE>
                 <TRAVELLER_LINE>
                     <DIRECTION>EW</DIRECTION>
@@ -6616,9 +6759,9 @@
                     <LEAD>CA</LEAD>
                     <TRICKS>9</TRICKS>
                     <SCORE>100</SCORE>
-                    <NS_CROSS_IMP_POINTS>9.12</NS_CROSS_IMP_POINTS>
-                    <EW_CROSS_IMP_POINTS>-9.12</EW_CROSS_IMP_POINTS>
-                    <LIN_DATA>qx||pn|Xuhua%20Lin%238262721%2CTao%20Zhou%23%2CQun%20Yang%23%2CQi%20Jiang%23|st||md|2SJ972HT94DQ73CAT4%2CSKT5HKQ653D94CK76%2CSQHJDAT852CQJ9853%2C|rh||ah|Board%2020|sv|b|mb|p|mb|p|mb|1S|mb|p|mb|2C|an|drury|mb|d|mb|2H|mb|p|mb|4S|mb|p|mb|p|mb|p|pc|CA|pc|C6|pc|C3|pc|C2|pc|C4|pc|CK|pc|C5|pc|D6|pc|S5|pc|SQ|pc|SA|pc|S2|pc|S3|pc|S7|pc|SK|pc|D5|pc|ST|pc|D2|pc|S4|pc|SJ|pc|D3|pc|D4|pc|DA|pc|DJ|pc|DT|pc|DK|pc|D7|pc|D9|pc|S6|pc|S9|pc|C7|pc|C8|pc|DQ|pc|H3|pc|D8|pc|S8|pc|H2|pc|H4|pc|HQ|pc|HJ|pc|H5|pc|C9|pc|HA|pc|H9|pc|H8|pc|HT|pc|HK|pc|CJ|pc|H6|pc|CQ|pc|H7|pc|CT|mc|9|zz|9.12|pg||</LIN_DATA>
+                    <NS_CROSS_IMP_POINTS>9.68</NS_CROSS_IMP_POINTS>
+                    <EW_CROSS_IMP_POINTS>-9.68</EW_CROSS_IMP_POINTS>
+                    <LIN_DATA>qx||pn|Xuhua%20Lin%238262721%2CTao%20Zhou%23%2CQun%20Yang%23%2CQi%20Jiang%23|st||md|2SJ972HT94DQ73CAT4%2CSKT5HKQ653D94CK76%2CSQHJDAT852CQJ9853%2C|rh||ah|Board%2020|sv|b|mb|p|mb|p|mb|1S|mb|p|mb|2C|an|drury|mb|d|mb|2H|mb|p|mb|4S|mb|p|mb|p|mb|p|pc|CA|pc|C6|pc|C3|pc|C2|pc|C4|pc|CK|pc|C5|pc|D6|pc|S5|pc|SQ|pc|SA|pc|S2|pc|S3|pc|S7|pc|SK|pc|D5|pc|ST|pc|D2|pc|S4|pc|SJ|pc|D3|pc|D4|pc|DA|pc|DJ|pc|DT|pc|DK|pc|D7|pc|D9|pc|S6|pc|S9|pc|C7|pc|C8|pc|DQ|pc|H3|pc|D8|pc|S8|pc|H2|pc|H4|pc|HQ|pc|HJ|pc|H5|pc|C9|pc|HA|pc|H9|pc|H8|pc|HT|pc|HK|pc|CJ|pc|H6|pc|CQ|pc|H7|pc|CT|mc|9|zz|9.68|pg||</LIN_DATA>
                 </TRAVELLER_LINE>
             </BOARD>
         </MATCH>
@@ -7152,9 +7295,9 @@
                     <LEAD>DQ</LEAD>
                     <TRICKS>7</TRICKS>
                     <SCORE>50</SCORE>
-                    <NS_CROSS_IMP_POINTS>2.21</NS_CROSS_IMP_POINTS>
-                    <EW_CROSS_IMP_POINTS>-2.21</EW_CROSS_IMP_POINTS>
-                    <LIN_DATA>qx||pn|Vinay%20Sarin%23%2CMartin%20Yu%23%2CRingo%20Chung%23%2CZhitao%20Chen%23|st||md|4SAJHJ8DQJT64CQ984%2CSQT62HT96DK875CJT%2CSK8743HK52DA2C762%2C|rh||ah|Board%2018|sv|n|mb|1H|mb|p|mb|1N|an|%20%2A%20f%20%5B0%3A05%5D|mb|p|mb|2C|mb|p|mb|2H|mb|p|mb|p|mb|p|pc|DQ|pc|D5|pc|D2|pc|D3|pc|DJ|pc|DK|pc|DA|pc|D9|pc|C7|pc|CK|pc|CQ|pc|CT|pc|C3|pc|C4|pc|CJ|pc|C2|pc|H9|pc|H2|pc|H3|pc|HJ|pc|C9|pc|S2|pc|C6|pc|CA|pc|C5|pc|C8|pc|HT|pc|HK|pc|H5|pc|HQ|pc|H8|pc|H6|pc|HA|pc|D4|pc|D7|pc|S4|pc|S5|pc|SA|pc|S6|pc|S3|pc|SJ|pc|SQ|pc|SK|pc|S9|pc|S8|mc|7|zz|2.21|pg||</LIN_DATA>
+                    <NS_CROSS_IMP_POINTS>2.19</NS_CROSS_IMP_POINTS>
+                    <EW_CROSS_IMP_POINTS>-2.19</EW_CROSS_IMP_POINTS>
+                    <LIN_DATA>qx||pn|Vinay%20Sarin%23%2CMartin%20Yu%23%2CRingo%20Chung%23%2CZhitao%20Chen%23|st||md|4SAJHJ8DQJT64CQ984%2CSQT62HT96DK875CJT%2CSK8743HK52DA2C762%2C|rh||ah|Board%2018|sv|n|mb|1H|mb|p|mb|1N|an|%20%2A%20f%20%5B0%3A05%5D|mb|p|mb|2C|mb|p|mb|2H|mb|p|mb|p|mb|p|pc|DQ|pc|D5|pc|D2|pc|D3|pc|DJ|pc|DK|pc|DA|pc|D9|pc|C7|pc|CK|pc|CQ|pc|CT|pc|C3|pc|C4|pc|CJ|pc|C2|pc|H9|pc|H2|pc|H3|pc|HJ|pc|C9|pc|S2|pc|C6|pc|CA|pc|C5|pc|C8|pc|HT|pc|HK|pc|H5|pc|HQ|pc|H8|pc|H6|pc|HA|pc|D4|pc|D7|pc|S4|pc|S5|pc|SA|pc|S6|pc|S3|pc|SJ|pc|SQ|pc|SK|pc|S9|pc|S8|mc|7|zz|2.19|pg||</LIN_DATA>
                 </TRAVELLER_LINE>
                 <TRAVELLER_LINE>
                     <DIRECTION>EW</DIRECTION>
@@ -7165,9 +7308,9 @@
                     <LEAD>D9</LEAD>
                     <TRICKS>6</TRICKS>
                     <SCORE>-300</SCORE>
-                    <NS_CROSS_IMP_POINTS>-6.34</NS_CROSS_IMP_POINTS>
-                    <EW_CROSS_IMP_POINTS>6.34</EW_CROSS_IMP_POINTS>
-                    <LIN_DATA>qx||pn|Jin%20Su%23%2CAna%20Kovacevic%236176496%2CPeter%20Qu%23%2CMiroslav%20kovacevic%236176534|st||md|4SAJHJ8DQJT64CQ984%2CSQT62HT96DK875CJT%2CSK8743HK52DA2C762%2C|rh||ah|Board%2018|sv|n|mb|1H|mb|p|mb|2H|mb|p|mb|p|mb|2N|an|%20%2A%20mm%20%5B0%3A14%5D|mb|p|mb|3C|an|i%20guess%20it%20is%20unsual%202nt|mb|p|mb|p|mb|p|pc|D9|pc|DQ|pc|DK|pc|DA|pc|C2|pc|C3|pc|C9|pc|CT|pc|D8|pc|D2|pc|D3|pc|DJ|pc|SJ|pc|SQ|pc|SK|pc|S5|pc|C7|pc|CK|pc|C4|pc|CJ|pc|H4|pc|H8|pc|H9|pc|HK|pc|S3|pc|S9|pc|SA|pc|S2|pc|DT|pc|D5|pc|H2|pc|C5|pc|CA|pc|C8|pc|H6|pc|C6|pc|HA|pc|HJ|pc|HT|pc|H5|pc|HQ|pc|CQ|pc|S6|pc|S4|pc|D6|pc|D7|pc|S7|pc|H3|pc|ST|pc|S8|pc|H7|pc|D4|mc|6|zz|-6.34|pg||</LIN_DATA>
+                    <NS_CROSS_IMP_POINTS>-6.35</NS_CROSS_IMP_POINTS>
+                    <EW_CROSS_IMP_POINTS>6.35</EW_CROSS_IMP_POINTS>
+                    <LIN_DATA>qx||pn|Jin%20Su%23%2CAna%20Kovacevic%236176496%2CPeter%20Qu%23%2CMiroslav%20kovacevic%236176534|st||md|4SAJHJ8DQJT64CQ984%2CSQT62HT96DK875CJT%2CSK8743HK52DA2C762%2C|rh||ah|Board%2018|sv|n|mb|1H|mb|p|mb|2H|mb|p|mb|p|mb|2N|an|%20%2A%20mm%20%5B0%3A14%5D|mb|p|mb|3C|an|i%20guess%20it%20is%20unsual%202nt|mb|p|mb|p|mb|p|pc|D9|pc|DQ|pc|DK|pc|DA|pc|C2|pc|C3|pc|C9|pc|CT|pc|D8|pc|D2|pc|D3|pc|DJ|pc|SJ|pc|SQ|pc|SK|pc|S5|pc|C7|pc|CK|pc|C4|pc|CJ|pc|H4|pc|H8|pc|H9|pc|HK|pc|S3|pc|S9|pc|SA|pc|S2|pc|DT|pc|D5|pc|H2|pc|C5|pc|CA|pc|C8|pc|H6|pc|C6|pc|HA|pc|HJ|pc|HT|pc|H5|pc|HQ|pc|CQ|pc|S6|pc|S4|pc|D6|pc|D7|pc|S7|pc|H3|pc|ST|pc|S8|pc|H7|pc|D4|mc|6|zz|-6.35|pg||</LIN_DATA>
                 </TRAVELLER_LINE>
             </BOARD>
             <BOARD>
@@ -7182,9 +7325,9 @@
                     <LEAD>C3</LEAD>
                     <TRICKS>5</TRICKS>
                     <SCORE>-100</SCORE>
-                    <NS_CROSS_IMP_POINTS>-2.85</NS_CROSS_IMP_POINTS>
-                    <EW_CROSS_IMP_POINTS>2.85</EW_CROSS_IMP_POINTS>
-                    <LIN_DATA>qx||pn|Vinay%20Sarin%23%2CMartin%20Yu%23%2CRingo%20Chung%23%2CZhitao%20Chen%23|st||md|1SK4HT9652DAKCT854%2CSA72HQJ84DQ8CJ963%2CSQJ83HA7D975432CK%2C|rh||ah|Board%2019|sv|e|mb|p|mb|p|mb|1D|mb|p|mb|1H|mb|p|mb|1S|mb|p|mb|1N|mb|p|mb|p|mb|p|pc|C3|pc|CK|pc|CA|pc|C4|pc|CQ|pc|C5|pc|C6|pc|D2|pc|C7|pc|C8|pc|C9|pc|D3|pc|CJ|pc|D4|pc|C2|pc|CT|pc|DQ|pc|D5|pc|D6|pc|DA|pc|SK|pc|SA|pc|S3|pc|S5|pc|HQ|pc|HA|pc|H3|pc|H2|pc|H7|pc|HK|pc|H5|pc|H4|pc|DT|pc|DK|pc|D8|pc|D7|pc|S4|pc|S2|pc|SQ|pc|S6|pc|SJ|pc|ST|pc|H6|pc|S7|pc|S8|pc|S9|pc|H9|pc|H8|pc|DJ|pc|HT|pc|HJ|pc|D9|mc|5|zz|-2.85|pg||</LIN_DATA>
+                    <NS_CROSS_IMP_POINTS>-3.06</NS_CROSS_IMP_POINTS>
+                    <EW_CROSS_IMP_POINTS>3.06</EW_CROSS_IMP_POINTS>
+                    <LIN_DATA>qx||pn|Vinay%20Sarin%23%2CMartin%20Yu%23%2CRingo%20Chung%23%2CZhitao%20Chen%23|st||md|1SK4HT9652DAKCT854%2CSA72HQJ84DQ8CJ963%2CSQJ83HA7D975432CK%2C|rh||ah|Board%2019|sv|e|mb|p|mb|p|mb|1D|mb|p|mb|1H|mb|p|mb|1S|mb|p|mb|1N|mb|p|mb|p|mb|p|pc|C3|pc|CK|pc|CA|pc|C4|pc|CQ|pc|C5|pc|C6|pc|D2|pc|C7|pc|C8|pc|C9|pc|D3|pc|CJ|pc|D4|pc|C2|pc|CT|pc|DQ|pc|D5|pc|D6|pc|DA|pc|SK|pc|SA|pc|S3|pc|S5|pc|HQ|pc|HA|pc|H3|pc|H2|pc|H7|pc|HK|pc|H5|pc|H4|pc|DT|pc|DK|pc|D8|pc|D7|pc|S4|pc|S2|pc|SQ|pc|S6|pc|SJ|pc|ST|pc|H6|pc|S7|pc|S8|pc|S9|pc|H9|pc|H8|pc|DJ|pc|HT|pc|HJ|pc|D9|mc|5|zz|-3.06|pg||</LIN_DATA>
                 </TRAVELLER_LINE>
                 <TRAVELLER_LINE>
                     <DIRECTION>EW</DIRECTION>
@@ -7192,9 +7335,9 @@
                     <EW_PAIR_NUMBER>13:7</EW_PAIR_NUMBER>
                     <CONTRACT>PASS</CONTRACT>
                     <SCORE>0</SCORE>
-                    <NS_CROSS_IMP_POINTS>-0.15</NS_CROSS_IMP_POINTS>
-                    <EW_CROSS_IMP_POINTS>0.15</EW_CROSS_IMP_POINTS>
-                    <LIN_DATA>qx||pn|Jin%20Su%23%2CAna%20Kovacevic%236176496%2CPeter%20Qu%23%2CMiroslav%20kovacevic%236176534|st||md|1SK4HT9652DAKCT854%2CSA72HQJ84DQ8CJ963%2CSQJ83HA7D975432CK%2C|rh||ah|Board%2019|sv|e|mb|p|mb|p|mb|p|mb|p|mc|0|zz|-0.15|pg||</LIN_DATA>
+                    <NS_CROSS_IMP_POINTS>-0.39</NS_CROSS_IMP_POINTS>
+                    <EW_CROSS_IMP_POINTS>0.39</EW_CROSS_IMP_POINTS>
+                    <LIN_DATA>qx||pn|Jin%20Su%23%2CAna%20Kovacevic%236176496%2CPeter%20Qu%23%2CMiroslav%20kovacevic%236176534|st||md|1SK4HT9652DAKCT854%2CSA72HQJ84DQ8CJ963%2CSQJ83HA7D975432CK%2C|rh||ah|Board%2019|sv|e|mb|p|mb|p|mb|p|mb|p|mc|0|zz|-0.39|pg||</LIN_DATA>
                 </TRAVELLER_LINE>
             </BOARD>
             <BOARD>
@@ -7209,9 +7352,9 @@
                     <LEAD>D3</LEAD>
                     <TRICKS>10</TRICKS>
                     <SCORE>-620</SCORE>
-                    <NS_CROSS_IMP_POINTS>-3.85</NS_CROSS_IMP_POINTS>
-                    <EW_CROSS_IMP_POINTS>3.85</EW_CROSS_IMP_POINTS>
-                    <LIN_DATA>qx||pn|Vinay%20Sarin%23%2CMartin%20Yu%23%2CRingo%20Chung%23%2CZhitao%20Chen%23|st||md|2SJ972HT94DQ73CAT4%2CSKT5HKQ653D94CK76%2CSQHJDAT852CQJ9853%2C|rh||ah|Board%2020|sv|b|mb|p|mb|p|mb|1S|mb|p|mb|2D|an|%20%2A%209-11%2C%203s%20%5B0%3A11%5D|mb|p|mb|2H|mb|p|mb|4H|mb|p|mb|p|mb|p|pc|D3|pc|D4|pc|DA|pc|D6|pc|DT|pc|DK|pc|D7|pc|D9|pc|H2|pc|H4|pc|HK|pc|HJ|pc|H3|pc|C3|pc|HA|pc|H9|pc|H7|pc|HT|pc|HQ|pc|C5|pc|SK|pc|SQ|pc|S4|pc|S2|pc|S5|pc|C8|pc|S3|pc|S7|pc|CA|pc|C6|pc|CQ|pc|C2|pc|C4|mc|10|zz|-3.85|pg||</LIN_DATA>
+                    <NS_CROSS_IMP_POINTS>-2.90</NS_CROSS_IMP_POINTS>
+                    <EW_CROSS_IMP_POINTS>2.90</EW_CROSS_IMP_POINTS>
+                    <LIN_DATA>qx||pn|Vinay%20Sarin%23%2CMartin%20Yu%23%2CRingo%20Chung%23%2CZhitao%20Chen%23|st||md|2SJ972HT94DQ73CAT4%2CSKT5HKQ653D94CK76%2CSQHJDAT852CQJ9853%2C|rh||ah|Board%2020|sv|b|mb|p|mb|p|mb|1S|mb|p|mb|2D|an|%20%2A%209-11%2C%203s%20%5B0%3A11%5D|mb|p|mb|2H|mb|p|mb|4H|mb|p|mb|p|mb|p|pc|D3|pc|D4|pc|DA|pc|D6|pc|DT|pc|DK|pc|D7|pc|D9|pc|H2|pc|H4|pc|HK|pc|HJ|pc|H3|pc|C3|pc|HA|pc|H9|pc|H7|pc|HT|pc|HQ|pc|C5|pc|SK|pc|SQ|pc|S4|pc|S2|pc|S5|pc|C8|pc|S3|pc|S7|pc|CA|pc|C6|pc|CQ|pc|C2|pc|C4|mc|10|zz|-2.90|pg||</LIN_DATA>
                 </TRAVELLER_LINE>
                 <TRAVELLER_LINE>
                     <DIRECTION>EW</DIRECTION>
@@ -7222,9 +7365,9 @@
                     <LEAD>H10</LEAD>
                     <TRICKS>9</TRICKS>
                     <SCORE>100</SCORE>
-                    <NS_CROSS_IMP_POINTS>9.12</NS_CROSS_IMP_POINTS>
-                    <EW_CROSS_IMP_POINTS>-9.12</EW_CROSS_IMP_POINTS>
-                    <LIN_DATA>qx||pn|Jin%20Su%23%2CAna%20Kovacevic%236176496%2CPeter%20Qu%23%2CMiroslav%20kovacevic%236176534|st||md|2SJ972HT94DQ73CAT4%2CSKT5HKQ653D94CK76%2CSQHJDAT852CQJ9853%2C|rh||ah|Board%2020|sv|b|mb|p|mb|p|mb|1S|mb|p|mb|2C|an|drury|mb|p|mb|2S|mb|p|mb|3S|mb|p|mb|4S|mb|p|mb|p|mb|p|pc|HT|pc|H3|pc|HJ|pc|HA|pc|SA|pc|S2|pc|S5|pc|SQ|pc|S3|pc|S7|pc|SK|pc|C5|pc|D4|pc|DA|pc|D6|pc|D3|pc|C8|pc|C2|pc|CA|pc|C6|pc|CT|pc|CK|pc|C3|pc|DJ|pc|HK|pc|C9|pc|H8|pc|H4|pc|HQ|pc|CJ|pc|H7|pc|H9|pc|H6|pc|D5|pc|H2|pc|S9|pc|SJ|pc|ST|pc|D2|pc|S4|pc|C4|mc|9|zz|9.12|pg||</LIN_DATA>
+                    <NS_CROSS_IMP_POINTS>9.68</NS_CROSS_IMP_POINTS>
+                    <EW_CROSS_IMP_POINTS>-9.68</EW_CROSS_IMP_POINTS>
+                    <LIN_DATA>qx||pn|Jin%20Su%23%2CAna%20Kovacevic%236176496%2CPeter%20Qu%23%2CMiroslav%20kovacevic%236176534|st||md|2SJ972HT94DQ73CAT4%2CSKT5HKQ653D94CK76%2CSQHJDAT852CQJ9853%2C|rh||ah|Board%2020|sv|b|mb|p|mb|p|mb|1S|mb|p|mb|2C|an|drury|mb|p|mb|2S|mb|p|mb|3S|mb|p|mb|4S|mb|p|mb|p|mb|p|pc|HT|pc|H3|pc|HJ|pc|HA|pc|SA|pc|S2|pc|S5|pc|SQ|pc|S3|pc|S7|pc|SK|pc|C5|pc|D4|pc|DA|pc|D6|pc|D3|pc|C8|pc|C2|pc|CA|pc|C6|pc|CT|pc|CK|pc|C3|pc|DJ|pc|HK|pc|C9|pc|H8|pc|H4|pc|HQ|pc|CJ|pc|H7|pc|H9|pc|H6|pc|D5|pc|H2|pc|S9|pc|SJ|pc|ST|pc|D2|pc|S4|pc|C4|mc|9|zz|9.68|pg||</LIN_DATA>
                 </TRAVELLER_LINE>
             </BOARD>
         </MATCH>
@@ -7758,9 +7901,9 @@
                     <LEAD>DQ</LEAD>
                     <TRICKS>8</TRICKS>
                     <SCORE>-110</SCORE>
-                    <NS_CROSS_IMP_POINTS>-1.55</NS_CROSS_IMP_POINTS>
-                    <EW_CROSS_IMP_POINTS>1.55</EW_CROSS_IMP_POINTS>
-                    <LIN_DATA>qx||pn|Yimei%20Cao%232890038%2CJohn%20Gu%23%2CSondra%20Blank%234863267%2CBo%20Gao%23|st||md|4SAJHJ8DQJT64CQ984%2CSQT62HT96DK875CJT%2CSK8743HK52DA2C762%2C|rh||ah|Board%2018|sv|n|mb|1H|mb|p|mb|2H|mb|p|mb|p|mb|p|pc|DQ|pc|D5|pc|D2|pc|D3|pc|DJ|pc|D7|pc|DA|pc|D9|pc|C7|pc|CA|pc|C4|pc|CT|pc|CK|pc|C8|pc|CJ|pc|C2|pc|C3|pc|C9|pc|H6|pc|C6|pc|D8|pc|S3|pc|H3|pc|D4|pc|C5|pc|CQ|pc|HT|pc|HK|pc|H2|pc|HQ|pc|H8|pc|H9|pc|HA|pc|HJ|pc|S2|pc|H5|pc|S9|pc|SJ|pc|SQ|pc|SK|pc|S4|pc|S5|pc|SA|pc|S6|pc|D6|pc|DK|pc|S7|pc|H4|pc|H7|pc|DT|pc|ST|pc|S8|mc|8|zz|-1.55|pg||</LIN_DATA>
+                    <NS_CROSS_IMP_POINTS>-1.58</NS_CROSS_IMP_POINTS>
+                    <EW_CROSS_IMP_POINTS>1.58</EW_CROSS_IMP_POINTS>
+                    <LIN_DATA>qx||pn|Yimei%20Cao%232890038%2CJohn%20Gu%23%2CSondra%20Blank%234863267%2CBo%20Gao%23|st||md|4SAJHJ8DQJT64CQ984%2CSQT62HT96DK875CJT%2CSK8743HK52DA2C762%2C|rh||ah|Board%2018|sv|n|mb|1H|mb|p|mb|2H|mb|p|mb|p|mb|p|pc|DQ|pc|D5|pc|D2|pc|D3|pc|DJ|pc|D7|pc|DA|pc|D9|pc|C7|pc|CA|pc|C4|pc|CT|pc|CK|pc|C8|pc|CJ|pc|C2|pc|C3|pc|C9|pc|H6|pc|C6|pc|D8|pc|S3|pc|H3|pc|D4|pc|C5|pc|CQ|pc|HT|pc|HK|pc|H2|pc|HQ|pc|H8|pc|H9|pc|HA|pc|HJ|pc|S2|pc|H5|pc|S9|pc|SJ|pc|SQ|pc|SK|pc|S4|pc|S5|pc|SA|pc|S6|pc|D6|pc|DK|pc|S7|pc|H4|pc|H7|pc|DT|pc|ST|pc|S8|mc|8|zz|-1.58|pg||</LIN_DATA>
                 </TRAVELLER_LINE>
                 <TRAVELLER_LINE>
                     <DIRECTION>EW</DIRECTION>
@@ -7771,9 +7914,9 @@
                     <LEAD>DQ</LEAD>
                     <TRICKS>8</TRICKS>
                     <SCORE>-110</SCORE>
-                    <NS_CROSS_IMP_POINTS>-1.55</NS_CROSS_IMP_POINTS>
-                    <EW_CROSS_IMP_POINTS>1.55</EW_CROSS_IMP_POINTS>
-                    <LIN_DATA>qx||pn|Shangsan%20Qian%23%2CZhijun%20Zhong%23%2CJinm%20Liao%23%2CFumin%20Yang%23|st||md|4SAJHJ8DQJT64CQ984%2CSQT62HT96DK875CJT%2CSK8743HK52DA2C762%2C|rh||ah|Board%2018|sv|n|mb|1H|mb|p|mb|2H|mb|p|mb|p|mb|p|pc|DQ|pc|D5|pc|D2|pc|D3|pc|DJ|pc|D7|pc|DA|pc|D9|pc|C2|pc|CK|pc|C4|pc|CT|pc|CA|pc|C8|pc|CJ|pc|C6|pc|C3|pc|C9|pc|H6|pc|C7|pc|DK|pc|H5|pc|H7|pc|D4|pc|C5|pc|CQ|pc|H9|pc|HK|pc|S3|pc|S5|pc|SA|pc|S2|pc|DT|pc|D8|pc|S8|pc|H3|pc|HA|pc|H8|pc|HT|pc|H2|pc|HQ|pc|HJ|pc|S6|pc|S4|pc|S9|pc|SJ|pc|SQ|pc|SK|pc|S7|pc|H4|pc|D6|pc|ST|mc|8|zz|-1.55|pg||</LIN_DATA>
+                    <NS_CROSS_IMP_POINTS>-1.58</NS_CROSS_IMP_POINTS>
+                    <EW_CROSS_IMP_POINTS>1.58</EW_CROSS_IMP_POINTS>
+                    <LIN_DATA>qx||pn|Shangsan%20Qian%23%2CZhijun%20Zhong%23%2CJinm%20Liao%23%2CFumin%20Yang%23|st||md|4SAJHJ8DQJT64CQ984%2CSQT62HT96DK875CJT%2CSK8743HK52DA2C762%2C|rh||ah|Board%2018|sv|n|mb|1H|mb|p|mb|2H|mb|p|mb|p|mb|p|pc|DQ|pc|D5|pc|D2|pc|D3|pc|DJ|pc|D7|pc|DA|pc|D9|pc|C2|pc|CK|pc|C4|pc|CT|pc|CA|pc|C8|pc|CJ|pc|C6|pc|C3|pc|C9|pc|H6|pc|C7|pc|DK|pc|H5|pc|H7|pc|D4|pc|C5|pc|CQ|pc|H9|pc|HK|pc|S3|pc|S5|pc|SA|pc|S2|pc|DT|pc|D8|pc|S8|pc|H3|pc|HA|pc|H8|pc|HT|pc|H2|pc|HQ|pc|HJ|pc|S6|pc|S4|pc|S9|pc|SJ|pc|SQ|pc|SK|pc|S7|pc|H4|pc|D6|pc|ST|mc|8|zz|-1.58|pg||</LIN_DATA>
                 </TRAVELLER_LINE>
             </BOARD>
             <BOARD>
@@ -7788,9 +7931,9 @@
                     <LEAD>S10</LEAD>
                     <TRICKS>8</TRICKS>
                     <SCORE>90</SCORE>
-                    <NS_CROSS_IMP_POINTS>2.48</NS_CROSS_IMP_POINTS>
-                    <EW_CROSS_IMP_POINTS>-2.48</EW_CROSS_IMP_POINTS>
-                    <LIN_DATA>qx||pn|Yimei%20Cao%232890038%2CJohn%20Gu%23%2CSondra%20Blank%234863267%2CBo%20Gao%23|st||md|1SK4HT9652DAKCT854%2CSA72HQJ84DQ8CJ963%2CSQJ83HA7D975432CK%2C|rh||ah|Board%2019|sv|e|mb|p|mb|p|mb|2D|mb|p|mb|p|mb|p|pc|ST|pc|S4|pc|S2|pc|SJ|pc|D2|pc|D6|pc|DK|pc|D8|pc|DA|pc|DQ|pc|D3|pc|DT|pc|C4|pc|C3|pc|CK|pc|CA|pc|S5|pc|SK|pc|SA|pc|S3|pc|S7|pc|S8|pc|S9|pc|H2|pc|CQ|mc|8|zz|2.48|pg||</LIN_DATA>
+                    <NS_CROSS_IMP_POINTS>2.19</NS_CROSS_IMP_POINTS>
+                    <EW_CROSS_IMP_POINTS>-2.19</EW_CROSS_IMP_POINTS>
+                    <LIN_DATA>qx||pn|Yimei%20Cao%232890038%2CJohn%20Gu%23%2CSondra%20Blank%234863267%2CBo%20Gao%23|st||md|1SK4HT9652DAKCT854%2CSA72HQJ84DQ8CJ963%2CSQJ83HA7D975432CK%2C|rh||ah|Board%2019|sv|e|mb|p|mb|p|mb|2D|mb|p|mb|p|mb|p|pc|ST|pc|S4|pc|S2|pc|SJ|pc|D2|pc|D6|pc|DK|pc|D8|pc|DA|pc|DQ|pc|D3|pc|DT|pc|C4|pc|C3|pc|CK|pc|CA|pc|S5|pc|SK|pc|SA|pc|S3|pc|S7|pc|S8|pc|S9|pc|H2|pc|CQ|mc|8|zz|2.19|pg||</LIN_DATA>
                 </TRAVELLER_LINE>
                 <TRAVELLER_LINE>
                     <DIRECTION>EW</DIRECTION>
@@ -7801,9 +7944,9 @@
                     <LEAD>DJ</LEAD>
                     <TRICKS>8</TRICKS>
                     <SCORE>90</SCORE>
-                    <NS_CROSS_IMP_POINTS>2.48</NS_CROSS_IMP_POINTS>
-                    <EW_CROSS_IMP_POINTS>-2.48</EW_CROSS_IMP_POINTS>
-                    <LIN_DATA>qx||pn|Shangsan%20Qian%23%2CZhijun%20Zhong%23%2CJinm%20Liao%23%2CFumin%20Yang%23|st||md|1SK4HT9652DAKCT854%2CSA72HQJ84DQ8CJ963%2CSQJ83HA7D975432CK%2C|rh||ah|Board%2019|sv|e|mb|p|mb|p|mb|1D|mb|p|mb|1H|mb|p|mb|1S|mb|p|mb|1N|mb|p|mb|2D|mb|p|mb|p|mb|p|pc|DJ|pc|DK|pc|D8|pc|D2|pc|DA|pc|DQ|pc|D3|pc|D6|pc|CT|pc|CJ|pc|CK|pc|CA|pc|DT|pc|H2|pc|H8|pc|D4|pc|CQ|pc|C4|pc|C3|pc|D5|pc|S3|pc|S5|pc|SK|pc|SA|pc|HQ|pc|HA|pc|H3|pc|H5|pc|D9|pc|C2|pc|S4|pc|C6|pc|D7|pc|C7|pc|C5|pc|C9|pc|SQ|pc|S6|pc|H6|pc|S2|pc|SJ|pc|S9|pc|H9|pc|S7|pc|S8|pc|ST|pc|HT|pc|H4|pc|HK|pc|C8|pc|HJ|pc|H7|mc|8|zz|2.48|pg||</LIN_DATA>
+                    <NS_CROSS_IMP_POINTS>2.19</NS_CROSS_IMP_POINTS>
+                    <EW_CROSS_IMP_POINTS>-2.19</EW_CROSS_IMP_POINTS>
+                    <LIN_DATA>qx||pn|Shangsan%20Qian%23%2CZhijun%20Zhong%23%2CJinm%20Liao%23%2CFumin%20Yang%23|st||md|1SK4HT9652DAKCT854%2CSA72HQJ84DQ8CJ963%2CSQJ83HA7D975432CK%2C|rh||ah|Board%2019|sv|e|mb|p|mb|p|mb|1D|mb|p|mb|1H|mb|p|mb|1S|mb|p|mb|1N|mb|p|mb|2D|mb|p|mb|p|mb|p|pc|DJ|pc|DK|pc|D8|pc|D2|pc|DA|pc|DQ|pc|D3|pc|D6|pc|CT|pc|CJ|pc|CK|pc|CA|pc|DT|pc|H2|pc|H8|pc|D4|pc|CQ|pc|C4|pc|C3|pc|D5|pc|S3|pc|S5|pc|SK|pc|SA|pc|HQ|pc|HA|pc|H3|pc|H5|pc|D9|pc|C2|pc|S4|pc|C6|pc|D7|pc|C7|pc|C5|pc|C9|pc|SQ|pc|S6|pc|H6|pc|S2|pc|SJ|pc|S9|pc|H9|pc|S7|pc|S8|pc|ST|pc|HT|pc|H4|pc|HK|pc|C8|pc|HJ|pc|H7|mc|8|zz|2.19|pg||</LIN_DATA>
                 </TRAVELLER_LINE>
             </BOARD>
             <BOARD>
@@ -7818,9 +7961,9 @@
                     <LEAD>H10</LEAD>
                     <TRICKS>9</TRICKS>
                     <SCORE>100</SCORE>
-                    <NS_CROSS_IMP_POINTS>9.12</NS_CROSS_IMP_POINTS>
-                    <EW_CROSS_IMP_POINTS>-9.12</EW_CROSS_IMP_POINTS>
-                    <LIN_DATA>qx||pn|Yimei%20Cao%232890038%2CJohn%20Gu%23%2CSondra%20Blank%234863267%2CBo%20Gao%23|st||md|2SJ972HT94DQ73CAT4%2CSKT5HKQ653D94CK76%2CSQHJDAT852CQJ9853%2C|rh||ah|Board%2020|sv|b|mb|p|mb|p|mb|1S|mb|p|mb|4S|mb|p|mb|p|mb|p|pc|HT|pc|HK|pc|HJ|pc|H8|pc|SK|pc|SQ|pc|S4|pc|S2|pc|S5|pc|C8|pc|SA|pc|S7|pc|HA|pc|H4|pc|H3|pc|D2|pc|H7|pc|H9|pc|HQ|pc|C5|pc|D9|pc|DA|pc|D6|pc|D3|pc|C3|pc|C2|pc|CA|pc|C6|pc|CT|pc|CK|pc|C9|pc|DJ|pc|H6|pc|CJ|pc|H2|pc|S9|pc|SJ|pc|ST|mc|9|zz|9.12|pg||</LIN_DATA>
+                    <NS_CROSS_IMP_POINTS>9.68</NS_CROSS_IMP_POINTS>
+                    <EW_CROSS_IMP_POINTS>-9.68</EW_CROSS_IMP_POINTS>
+                    <LIN_DATA>qx||pn|Yimei%20Cao%232890038%2CJohn%20Gu%23%2CSondra%20Blank%234863267%2CBo%20Gao%23|st||md|2SJ972HT94DQ73CAT4%2CSKT5HKQ653D94CK76%2CSQHJDAT852CQJ9853%2C|rh||ah|Board%2020|sv|b|mb|p|mb|p|mb|1S|mb|p|mb|4S|mb|p|mb|p|mb|p|pc|HT|pc|HK|pc|HJ|pc|H8|pc|SK|pc|SQ|pc|S4|pc|S2|pc|S5|pc|C8|pc|SA|pc|S7|pc|HA|pc|H4|pc|H3|pc|D2|pc|H7|pc|H9|pc|HQ|pc|C5|pc|D9|pc|DA|pc|D6|pc|D3|pc|C3|pc|C2|pc|CA|pc|C6|pc|CT|pc|CK|pc|C9|pc|DJ|pc|H6|pc|CJ|pc|H2|pc|S9|pc|SJ|pc|ST|mc|9|zz|9.68|pg||</LIN_DATA>
                 </TRAVELLER_LINE>
                 <TRAVELLER_LINE>
                     <DIRECTION>EW</DIRECTION>
@@ -7831,9 +7974,9 @@
                     <LEAD>H10</LEAD>
                     <TRICKS>9</TRICKS>
                     <SCORE>100</SCORE>
-                    <NS_CROSS_IMP_POINTS>9.12</NS_CROSS_IMP_POINTS>
-                    <EW_CROSS_IMP_POINTS>-9.12</EW_CROSS_IMP_POINTS>
-                    <LIN_DATA>qx||pn|Shangsan%20Qian%23%2CZhijun%20Zhong%23%2CJinm%20Liao%23%2CFumin%20Yang%23|st||md|2SJ972HT94DQ73CAT4%2CSKT5HKQ653D94CK76%2CSQHJDAT852CQJ9853%2C|rh||ah|Board%2020|sv|b|mb|p|mb|p|mb|1S|mb|p|mb|2D|an|3%20S%2010%2B|mb|3C|mb|3H|mb|p|mb|4H|mb|p|mb|p|mb|p|pc|HT|pc|H5|pc|HJ|pc|HA|pc|H2|pc|H4|pc|HK|pc|C9|pc|HQ|pc|D2|pc|H7|pc|H9|pc|SK|pc|SQ|pc|S3|pc|S2|pc|D4|pc|D5|pc|DK|pc|D3|pc|S4|pc|SJ|pc|S5|pc|C3|pc|CT|pc|C6|pc|CJ|pc|C2|pc|DA|pc|D6|pc|D7|pc|D9|pc|C5|pc|DJ|pc|CA|pc|C7|pc|S7|pc|ST|pc|C8|pc|S6|mc|9|zz|9.12|pg||</LIN_DATA>
+                    <NS_CROSS_IMP_POINTS>9.68</NS_CROSS_IMP_POINTS>
+                    <EW_CROSS_IMP_POINTS>-9.68</EW_CROSS_IMP_POINTS>
+                    <LIN_DATA>qx||pn|Shangsan%20Qian%23%2CZhijun%20Zhong%23%2CJinm%20Liao%23%2CFumin%20Yang%23|st||md|2SJ972HT94DQ73CAT4%2CSKT5HKQ653D94CK76%2CSQHJDAT852CQJ9853%2C|rh||ah|Board%2020|sv|b|mb|p|mb|p|mb|1S|mb|p|mb|2D|an|3%20S%2010%2B|mb|3C|mb|3H|mb|p|mb|4H|mb|p|mb|p|mb|p|pc|HT|pc|H5|pc|HJ|pc|HA|pc|H2|pc|H4|pc|HK|pc|C9|pc|HQ|pc|D2|pc|H7|pc|H9|pc|SK|pc|SQ|pc|S3|pc|S2|pc|D4|pc|D5|pc|DK|pc|D3|pc|S4|pc|SJ|pc|S5|pc|C3|pc|CT|pc|C6|pc|CJ|pc|C2|pc|DA|pc|D6|pc|D7|pc|D9|pc|C5|pc|DJ|pc|CA|pc|C7|pc|S7|pc|ST|pc|C8|pc|S6|mc|9|zz|9.68|pg||</LIN_DATA>
                 </TRAVELLER_LINE>
             </BOARD>
         </MATCH>
@@ -8367,9 +8510,9 @@
                     <LEAD>DQ</LEAD>
                     <TRICKS>8</TRICKS>
                     <SCORE>-110</SCORE>
-                    <NS_CROSS_IMP_POINTS>-1.55</NS_CROSS_IMP_POINTS>
-                    <EW_CROSS_IMP_POINTS>1.55</EW_CROSS_IMP_POINTS>
-                    <LIN_DATA>qx||pn|Mike%20Xue%23%2CJay%20Tang%23%2CXiaodong%20Zhang%231620606%2CJianqiao%20Gu%23|st||md|4SAJHJ8DQJT64CQ984%2CSQT62HT96DK875CJT%2CSK8743HK52DA2C762%2C|rh||ah|Board%2018|sv|n|mb|1H|mb|p|mb|2H|mb|p|mb|p|mb|p|pc|DQ|pc|D5|pc|D2|pc|D3|pc|DT|pc|D7|pc|DA|pc|D9|pc|C7|pc|CK|pc|C4|pc|CT|pc|CA|pc|C8|pc|CJ|pc|C2|pc|C3|pc|C9|pc|H6|pc|C6|pc|DK|pc|H2|pc|S5|pc|D6|pc|S3|pc|S9|pc|SA|pc|S2|pc|DJ|pc|D8|pc|S4|pc|H3|pc|C5|pc|CQ|pc|H9|pc|HK|pc|SK|pc|H7|pc|SJ|pc|S6|pc|HA|pc|H8|pc|HT|pc|H5|pc|HQ|pc|HJ|pc|ST|pc|S7|pc|H4|pc|D4|pc|SQ|pc|S8|mc|8|zz|-1.55|pg||</LIN_DATA>
+                    <NS_CROSS_IMP_POINTS>-1.58</NS_CROSS_IMP_POINTS>
+                    <EW_CROSS_IMP_POINTS>1.58</EW_CROSS_IMP_POINTS>
+                    <LIN_DATA>qx||pn|Mike%20Xue%23%2CJay%20Tang%23%2CXiaodong%20Zhang%231620606%2CJianqiao%20Gu%23|st||md|4SAJHJ8DQJT64CQ984%2CSQT62HT96DK875CJT%2CSK8743HK52DA2C762%2C|rh||ah|Board%2018|sv|n|mb|1H|mb|p|mb|2H|mb|p|mb|p|mb|p|pc|DQ|pc|D5|pc|D2|pc|D3|pc|DT|pc|D7|pc|DA|pc|D9|pc|C7|pc|CK|pc|C4|pc|CT|pc|CA|pc|C8|pc|CJ|pc|C2|pc|C3|pc|C9|pc|H6|pc|C6|pc|DK|pc|H2|pc|S5|pc|D6|pc|S3|pc|S9|pc|SA|pc|S2|pc|DJ|pc|D8|pc|S4|pc|H3|pc|C5|pc|CQ|pc|H9|pc|HK|pc|SK|pc|H7|pc|SJ|pc|S6|pc|HA|pc|H8|pc|HT|pc|H5|pc|HQ|pc|HJ|pc|ST|pc|S7|pc|H4|pc|D4|pc|SQ|pc|S8|mc|8|zz|-1.58|pg||</LIN_DATA>
                 </TRAVELLER_LINE>
                 <TRAVELLER_LINE>
                     <DIRECTION>EW</DIRECTION>
@@ -8380,9 +8523,9 @@
                     <LEAD>DQ</LEAD>
                     <TRICKS>8</TRICKS>
                     <SCORE>-110</SCORE>
-                    <NS_CROSS_IMP_POINTS>-1.55</NS_CROSS_IMP_POINTS>
-                    <EW_CROSS_IMP_POINTS>1.55</EW_CROSS_IMP_POINTS>
-                    <LIN_DATA>qx||pn|Suyan%20Liu%23%2CEdward%20Xu%236793738%2CXi%20Xing%23%2CZheng%20Zhang%23|st||md|4SAJHJ8DQJT64CQ984%2CSQT62HT96DK875CJT%2CSK8743HK52DA2C762%2C|rh||ah|Board%2018|sv|n|mb|1H|mb|p|mb|1S|mb|p|mb|2C|mb|p|mb|2H|mb|p|mb|p|mb|p|pc|DQ|pc|D5|pc|D2|pc|D3|pc|DJ|pc|D7|pc|DA|pc|D9|pc|C6|pc|CA|pc|C4|pc|CT|pc|CK|pc|C8|pc|CJ|pc|C2|pc|C3|pc|C9|pc|H6|pc|C7|pc|DK|pc|H5|pc|H7|pc|D6|pc|C5|pc|CQ|pc|H9|pc|HK|pc|H2|pc|HA|pc|H8|pc|HT|pc|HQ|pc|HJ|pc|S2|pc|S3|mc|8|zz|-1.55|pg||</LIN_DATA>
+                    <NS_CROSS_IMP_POINTS>-1.58</NS_CROSS_IMP_POINTS>
+                    <EW_CROSS_IMP_POINTS>1.58</EW_CROSS_IMP_POINTS>
+                    <LIN_DATA>qx||pn|Suyan%20Liu%23%2CEdward%20Xu%236793738%2CXi%20Xing%23%2CZheng%20Zhang%23|st||md|4SAJHJ8DQJT64CQ984%2CSQT62HT96DK875CJT%2CSK8743HK52DA2C762%2C|rh||ah|Board%2018|sv|n|mb|1H|mb|p|mb|1S|mb|p|mb|2C|mb|p|mb|2H|mb|p|mb|p|mb|p|pc|DQ|pc|D5|pc|D2|pc|D3|pc|DJ|pc|D7|pc|DA|pc|D9|pc|C6|pc|CA|pc|C4|pc|CT|pc|CK|pc|C8|pc|CJ|pc|C2|pc|C3|pc|C9|pc|H6|pc|C7|pc|DK|pc|H5|pc|H7|pc|D6|pc|C5|pc|CQ|pc|H9|pc|HK|pc|H2|pc|HA|pc|H8|pc|HT|pc|HQ|pc|HJ|pc|S2|pc|S3|mc|8|zz|-1.58|pg||</LIN_DATA>
                 </TRAVELLER_LINE>
             </BOARD>
             <BOARD>
@@ -8394,9 +8537,9 @@
                     <EW_PAIR_NUMBER>22:4</EW_PAIR_NUMBER>
                     <CONTRACT>PASS</CONTRACT>
                     <SCORE>0</SCORE>
-                    <NS_CROSS_IMP_POINTS>-0.15</NS_CROSS_IMP_POINTS>
-                    <EW_CROSS_IMP_POINTS>0.15</EW_CROSS_IMP_POINTS>
-                    <LIN_DATA>qx||pn|Mike%20Xue%23%2CJay%20Tang%23%2CXiaodong%20Zhang%231620606%2CJianqiao%20Gu%23|st||md|1SK4HT9652DAKCT854%2CSA72HQJ84DQ8CJ963%2CSQJ83HA7D975432CK%2C|rh||ah|Board%2019|sv|e|mb|p|mb|p|mb|p|mb|p|mc|0|zz|-0.15|pg||</LIN_DATA>
+                    <NS_CROSS_IMP_POINTS>-0.39</NS_CROSS_IMP_POINTS>
+                    <EW_CROSS_IMP_POINTS>0.39</EW_CROSS_IMP_POINTS>
+                    <LIN_DATA>qx||pn|Mike%20Xue%23%2CJay%20Tang%23%2CXiaodong%20Zhang%231620606%2CJianqiao%20Gu%23|st||md|1SK4HT9652DAKCT854%2CSA72HQJ84DQ8CJ963%2CSQJ83HA7D975432CK%2C|rh||ah|Board%2019|sv|e|mb|p|mb|p|mb|p|mb|p|mc|0|zz|-0.39|pg||</LIN_DATA>
                 </TRAVELLER_LINE>
                 <TRAVELLER_LINE>
                     <DIRECTION>EW</DIRECTION>
@@ -8407,9 +8550,9 @@
                     <LEAD>C3</LEAD>
                     <TRICKS>5</TRICKS>
                     <SCORE>-150</SCORE>
-                    <NS_CROSS_IMP_POINTS>-4.11</NS_CROSS_IMP_POINTS>
-                    <EW_CROSS_IMP_POINTS>4.11</EW_CROSS_IMP_POINTS>
-                    <LIN_DATA>qx||pn|Suyan%20Liu%23%2CEdward%20Xu%236793738%2CXi%20Xing%23%2CZheng%20Zhang%23|st||md|1SK4HT9652DAKCT854%2CSA72HQJ84DQ8CJ963%2CSQJ83HA7D975432CK%2C|rh||ah|Board%2019|sv|e|mb|p|mb|p|mb|1D|an|%20%2A%204%2B%20%5B0%3A06%5D|mb|p|mb|1H|mb|p|mb|1S|mb|p|mb|2N|mb|p|mb|p|mb|p|pc|C3|pc|CK|pc|CA|pc|C4|pc|C2|pc|C8|pc|C9|pc|S3|pc|S2|pc|S8|pc|S9|pc|SK|pc|DK|pc|D8|pc|D2|pc|D6|pc|DA|pc|DQ|pc|D3|pc|DT|pc|S4|pc|SA|pc|SJ|pc|S5|pc|H4|pc|H7|pc|HK|pc|H2|pc|S6|pc|H5|pc|S7|pc|SQ|pc|D4|pc|DJ|pc|HT|pc|HQ|pc|ST|pc|H9|pc|H8|pc|D5|pc|CQ|pc|C5|pc|C6|pc|D7|pc|C7|pc|CT|pc|CJ|pc|D9|pc|HJ|pc|HA|pc|H3|pc|H6|mc|5|zz|-4.11|pg||</LIN_DATA>
+                    <NS_CROSS_IMP_POINTS>-4.29</NS_CROSS_IMP_POINTS>
+                    <EW_CROSS_IMP_POINTS>4.29</EW_CROSS_IMP_POINTS>
+                    <LIN_DATA>qx||pn|Suyan%20Liu%23%2CEdward%20Xu%236793738%2CXi%20Xing%23%2CZheng%20Zhang%23|st||md|1SK4HT9652DAKCT854%2CSA72HQJ84DQ8CJ963%2CSQJ83HA7D975432CK%2C|rh||ah|Board%2019|sv|e|mb|p|mb|p|mb|1D|an|%20%2A%204%2B%20%5B0%3A06%5D|mb|p|mb|1H|mb|p|mb|1S|mb|p|mb|2N|mb|p|mb|p|mb|p|pc|C3|pc|CK|pc|CA|pc|C4|pc|C2|pc|C8|pc|C9|pc|S3|pc|S2|pc|S8|pc|S9|pc|SK|pc|DK|pc|D8|pc|D2|pc|D6|pc|DA|pc|DQ|pc|D3|pc|DT|pc|S4|pc|SA|pc|SJ|pc|S5|pc|H4|pc|H7|pc|HK|pc|H2|pc|S6|pc|H5|pc|S7|pc|SQ|pc|D4|pc|DJ|pc|HT|pc|HQ|pc|ST|pc|H9|pc|H8|pc|D5|pc|CQ|pc|C5|pc|C6|pc|D7|pc|C7|pc|CT|pc|CJ|pc|D9|pc|HJ|pc|HA|pc|H3|pc|H6|mc|5|zz|-4.29|pg||</LIN_DATA>
                 </TRAVELLER_LINE>
             </BOARD>
             <BOARD>
@@ -8424,9 +8567,9 @@
                     <LEAD>HA</LEAD>
                     <TRICKS>9</TRICKS>
                     <SCORE>110</SCORE>
-                    <NS_CROSS_IMP_POINTS>9.12</NS_CROSS_IMP_POINTS>
-                    <EW_CROSS_IMP_POINTS>-9.12</EW_CROSS_IMP_POINTS>
-                    <LIN_DATA>qx||pn|Mike%20Xue%23%2CJay%20Tang%23%2CXiaodong%20Zhang%231620606%2CJianqiao%20Gu%23|st||md|2SJ972HT94DQ73CAT4%2CSKT5HKQ653D94CK76%2CSQHJDAT852CQJ9853%2C|rh||ah|Board%2020|sv|b|mb|p|mb|1D|an|4%2Bd%20unbal|mb|1S|mb|1N|mb|2S|mb|3C|mb|p|mb|p|mb|p|pc|HA|pc|H4|pc|H3|pc|HJ|pc|H2|pc|H9|pc|HQ|pc|C3|pc|CQ|pc|C2|pc|C4|pc|CK|pc|HK|pc|C8|pc|H7|pc|HT|pc|D2|pc|DK|pc|D3|pc|D4|pc|SA|pc|S2|pc|S5|pc|SQ|pc|S3|pc|S9|pc|ST|pc|C5|pc|C9|pc|H8|pc|CA|pc|C6|pc|CT|pc|C7|pc|CJ|pc|S4|pc|D5|pc|D6|pc|DQ|pc|D9|mc|9|zz|9.12|pg||</LIN_DATA>
+                    <NS_CROSS_IMP_POINTS>9.68</NS_CROSS_IMP_POINTS>
+                    <EW_CROSS_IMP_POINTS>-9.68</EW_CROSS_IMP_POINTS>
+                    <LIN_DATA>qx||pn|Mike%20Xue%23%2CJay%20Tang%23%2CXiaodong%20Zhang%231620606%2CJianqiao%20Gu%23|st||md|2SJ972HT94DQ73CAT4%2CSKT5HKQ653D94CK76%2CSQHJDAT852CQJ9853%2C|rh||ah|Board%2020|sv|b|mb|p|mb|1D|an|4%2Bd%20unbal|mb|1S|mb|1N|mb|2S|mb|3C|mb|p|mb|p|mb|p|pc|HA|pc|H4|pc|H3|pc|HJ|pc|H2|pc|H9|pc|HQ|pc|C3|pc|CQ|pc|C2|pc|C4|pc|CK|pc|HK|pc|C8|pc|H7|pc|HT|pc|D2|pc|DK|pc|D3|pc|D4|pc|SA|pc|S2|pc|S5|pc|SQ|pc|S3|pc|S9|pc|ST|pc|C5|pc|C9|pc|H8|pc|CA|pc|C6|pc|CT|pc|C7|pc|CJ|pc|S4|pc|D5|pc|D6|pc|DQ|pc|D9|mc|9|zz|9.68|pg||</LIN_DATA>
                 </TRAVELLER_LINE>
                 <TRAVELLER_LINE>
                     <DIRECTION>EW</DIRECTION>
@@ -8437,9 +8580,9 @@
                     <LEAD>D3</LEAD>
                     <TRICKS>11</TRICKS>
                     <SCORE>-650</SCORE>
-                    <NS_CROSS_IMP_POINTS>-4.73</NS_CROSS_IMP_POINTS>
-                    <EW_CROSS_IMP_POINTS>4.73</EW_CROSS_IMP_POINTS>
-                    <LIN_DATA>qx||pn|Suyan%20Liu%23%2CEdward%20Xu%236793738%2CXi%20Xing%23%2CZheng%20Zhang%23|st||md|2SJ972HT94DQ73CAT4%2CSKT5HKQ653D94CK76%2CSQHJDAT852CQJ9853%2C|rh||ah|Board%2020|sv|b|mb|p|mb|p|mb|1S|mb|p|mb|2D|an|3S%2Climit%20raise|mb|2N|mb|3H|mb|p|mb|4H|mb|p|mb|p|mb|p|pc|D3|pc|D4|pc|DA|pc|D6|pc|SQ|pc|SA|pc|S7|pc|S5|pc|H7|pc|H4|pc|HK|pc|HJ|pc|HQ|pc|C3|pc|H2|pc|H9|pc|H3|pc|C5|pc|HA|pc|HT|pc|S3|pc|S2|pc|ST|pc|C8|pc|SK|pc|D2|pc|S4|pc|S9|pc|D9|pc|D5|pc|DK|pc|D7|pc|S8|pc|SJ|pc|H5|pc|D8|mc|11|zz|-4.73|pg||</LIN_DATA>
+                    <NS_CROSS_IMP_POINTS>-3.77</NS_CROSS_IMP_POINTS>
+                    <EW_CROSS_IMP_POINTS>3.77</EW_CROSS_IMP_POINTS>
+                    <LIN_DATA>qx||pn|Suyan%20Liu%23%2CEdward%20Xu%236793738%2CXi%20Xing%23%2CZheng%20Zhang%23|st||md|2SJ972HT94DQ73CAT4%2CSKT5HKQ653D94CK76%2CSQHJDAT852CQJ9853%2C|rh||ah|Board%2020|sv|b|mb|p|mb|p|mb|1S|mb|p|mb|2D|an|3S%2Climit%20raise|mb|2N|mb|3H|mb|p|mb|4H|mb|p|mb|p|mb|p|pc|D3|pc|D4|pc|DA|pc|D6|pc|SQ|pc|SA|pc|S7|pc|S5|pc|H7|pc|H4|pc|HK|pc|HJ|pc|HQ|pc|C3|pc|H2|pc|H9|pc|H3|pc|C5|pc|HA|pc|HT|pc|S3|pc|S2|pc|ST|pc|C8|pc|SK|pc|D2|pc|S4|pc|S9|pc|D9|pc|D5|pc|DK|pc|D7|pc|S8|pc|SJ|pc|H5|pc|D8|mc|11|zz|-3.77|pg||</LIN_DATA>
                 </TRAVELLER_LINE>
             </BOARD>
         </MATCH>
@@ -8973,9 +9116,9 @@
                     <LEAD>CK</LEAD>
                     <TRICKS>7</TRICKS>
                     <SCORE>-100</SCORE>
-                    <NS_CROSS_IMP_POINTS>-1.55</NS_CROSS_IMP_POINTS>
-                    <EW_CROSS_IMP_POINTS>1.55</EW_CROSS_IMP_POINTS>
-                    <LIN_DATA>qx||pn|Kelvin%20Shu%23%2CWei%20Xia%23%2CJerry%20Lan%23%2CXiaqing%20Dai%23|st||md|4SAJHJ8DQJT64CQ984%2CSQT62HT96DK875CJT%2CSK8743HK52DA2C762%2C|rh||ah|Board%2018|sv|n|mb|1H|mb|2D|mb|p|mb|2S|mb|p|mb|p|mb|p|pc|CK|pc|C4|pc|CJ|pc|C6|pc|CA|pc|C8|pc|CT|pc|C2|pc|C5|pc|C9|pc|S2|pc|C7|pc|H6|pc|H2|pc|HQ|pc|H8|pc|HA|pc|HJ|pc|H9|pc|H5|pc|C3|pc|CQ|pc|HT|pc|D2|pc|SA|pc|S6|pc|S3|pc|S5|pc|SJ|pc|SQ|pc|SK|pc|S9|pc|S8|pc|D3|pc|D4|pc|ST|pc|D5|pc|DA|pc|D9|pc|D6|pc|S7|pc|H3|pc|DT|pc|D7|mc|7|zz|-1.55|pg||</LIN_DATA>
+                    <NS_CROSS_IMP_POINTS>-1.58</NS_CROSS_IMP_POINTS>
+                    <EW_CROSS_IMP_POINTS>1.58</EW_CROSS_IMP_POINTS>
+                    <LIN_DATA>qx||pn|Kelvin%20Shu%23%2CWei%20Xia%23%2CJerry%20Lan%23%2CXiaqing%20Dai%23|st||md|4SAJHJ8DQJT64CQ984%2CSQT62HT96DK875CJT%2CSK8743HK52DA2C762%2C|rh||ah|Board%2018|sv|n|mb|1H|mb|2D|mb|p|mb|2S|mb|p|mb|p|mb|p|pc|CK|pc|C4|pc|CJ|pc|C6|pc|CA|pc|C8|pc|CT|pc|C2|pc|C5|pc|C9|pc|S2|pc|C7|pc|H6|pc|H2|pc|HQ|pc|H8|pc|HA|pc|HJ|pc|H9|pc|H5|pc|C3|pc|CQ|pc|HT|pc|D2|pc|SA|pc|S6|pc|S3|pc|S5|pc|SJ|pc|SQ|pc|SK|pc|S9|pc|S8|pc|D3|pc|D4|pc|ST|pc|D5|pc|DA|pc|D9|pc|D6|pc|S7|pc|H3|pc|DT|pc|D7|mc|7|zz|-1.58|pg||</LIN_DATA>
                 </TRAVELLER_LINE>
                 <TRAVELLER_LINE>
                     <DIRECTION>EW</DIRECTION>
@@ -8986,9 +9129,9 @@
                     <LEAD>DQ</LEAD>
                     <TRICKS>8</TRICKS>
                     <SCORE>-110</SCORE>
-                    <NS_CROSS_IMP_POINTS>-1.55</NS_CROSS_IMP_POINTS>
-                    <EW_CROSS_IMP_POINTS>1.55</EW_CROSS_IMP_POINTS>
-                    <LIN_DATA>qx||pn|Ling%20Fang%23%2CKaiyu%20Qian%23%2CTeresa%20Xie%23%2CYuan%20Chen%23|st||md|4SAJHJ8DQJT64CQ984%2CSQT62HT96DK875CJT%2CSK8743HK52DA2C762%2C|rh||ah|Board%2018|sv|n|mb|1H|mb|p|mb|2H|mb|p|mb|p|mb|p|pc|DQ|pc|D5|pc|D2|pc|D3|pc|DJ|pc|D7|pc|DA|pc|D9|pc|C6|pc|CA|pc|C4|pc|CT|pc|CK|pc|C8|pc|CJ|pc|C2|pc|C3|pc|C9|pc|H9|pc|C7|pc|DK|pc|H2|pc|H3|pc|D4|pc|C5|pc|CQ|pc|HT|pc|HK|pc|S3|pc|S5|pc|SA|pc|S2|pc|DT|pc|D8|pc|S4|pc|H4|pc|HA|pc|H8|pc|H6|pc|H5|pc|HQ|pc|HJ|pc|S6|pc|S7|pc|S9|pc|SJ|pc|SQ|pc|SK|pc|S8|pc|H7|pc|D6|pc|ST|mc|8|zz|-1.55|pg||</LIN_DATA>
+                    <NS_CROSS_IMP_POINTS>-1.58</NS_CROSS_IMP_POINTS>
+                    <EW_CROSS_IMP_POINTS>1.58</EW_CROSS_IMP_POINTS>
+                    <LIN_DATA>qx||pn|Ling%20Fang%23%2CKaiyu%20Qian%23%2CTeresa%20Xie%23%2CYuan%20Chen%23|st||md|4SAJHJ8DQJT64CQ984%2CSQT62HT96DK875CJT%2CSK8743HK52DA2C762%2C|rh||ah|Board%2018|sv|n|mb|1H|mb|p|mb|2H|mb|p|mb|p|mb|p|pc|DQ|pc|D5|pc|D2|pc|D3|pc|DJ|pc|D7|pc|DA|pc|D9|pc|C6|pc|CA|pc|C4|pc|CT|pc|CK|pc|C8|pc|CJ|pc|C2|pc|C3|pc|C9|pc|H9|pc|C7|pc|DK|pc|H2|pc|H3|pc|D4|pc|C5|pc|CQ|pc|HT|pc|HK|pc|S3|pc|S5|pc|SA|pc|S2|pc|DT|pc|D8|pc|S4|pc|H4|pc|HA|pc|H8|pc|H6|pc|H5|pc|HQ|pc|HJ|pc|S6|pc|S7|pc|S9|pc|SJ|pc|SQ|pc|SK|pc|S8|pc|H7|pc|D6|pc|ST|mc|8|zz|-1.58|pg||</LIN_DATA>
                 </TRAVELLER_LINE>
             </BOARD>
             <BOARD>
@@ -9003,9 +9146,9 @@
                     <LEAD>DQ</LEAD>
                     <TRICKS>6</TRICKS>
                     <SCORE>-100</SCORE>
-                    <NS_CROSS_IMP_POINTS>-2.85</NS_CROSS_IMP_POINTS>
-                    <EW_CROSS_IMP_POINTS>2.85</EW_CROSS_IMP_POINTS>
-                    <LIN_DATA>qx||pn|Kelvin%20Shu%23%2CWei%20Xia%23%2CJerry%20Lan%23%2CXiaqing%20Dai%23|st||md|1SK4HT9652DAKCT854%2CSA72HQJ84DQ8CJ963%2CSQJ83HA7D975432CK%2C|rh||ah|Board%2019|sv|e|mb|p|mb|p|mb|1D|mb|p|mb|1H|mb|p|mb|1S|mb|p|mb|2C|mb|p|mb|2H|mb|p|mb|p|mb|p|pc|DQ|pc|D2|pc|D6|pc|DA|pc|SK|pc|SA|pc|S3|pc|S5|pc|D8|pc|D3|pc|DT|pc|DK|pc|S4|pc|S2|pc|SQ|pc|S6|pc|SJ|pc|S9|pc|C4|pc|S7|pc|CK|pc|CA|pc|C5|pc|C3|pc|ST|pc|H5|pc|H8|pc|S8|pc|H4|pc|HA|pc|H3|pc|H2|pc|H7|pc|HK|pc|H6|pc|HJ|pc|DJ|pc|H9|pc|C6|pc|D4|pc|HT|pc|HQ|pc|D5|pc|C2|pc|C9|pc|D7|pc|CQ|pc|C8|pc|C7|pc|CT|pc|CJ|pc|D9|mc|6|zz|-2.85|pg||</LIN_DATA>
+                    <NS_CROSS_IMP_POINTS>-3.06</NS_CROSS_IMP_POINTS>
+                    <EW_CROSS_IMP_POINTS>3.06</EW_CROSS_IMP_POINTS>
+                    <LIN_DATA>qx||pn|Kelvin%20Shu%23%2CWei%20Xia%23%2CJerry%20Lan%23%2CXiaqing%20Dai%23|st||md|1SK4HT9652DAKCT854%2CSA72HQJ84DQ8CJ963%2CSQJ83HA7D975432CK%2C|rh||ah|Board%2019|sv|e|mb|p|mb|p|mb|1D|mb|p|mb|1H|mb|p|mb|1S|mb|p|mb|2C|mb|p|mb|2H|mb|p|mb|p|mb|p|pc|DQ|pc|D2|pc|D6|pc|DA|pc|SK|pc|SA|pc|S3|pc|S5|pc|D8|pc|D3|pc|DT|pc|DK|pc|S4|pc|S2|pc|SQ|pc|S6|pc|SJ|pc|S9|pc|C4|pc|S7|pc|CK|pc|CA|pc|C5|pc|C3|pc|ST|pc|H5|pc|H8|pc|S8|pc|H4|pc|HA|pc|H3|pc|H2|pc|H7|pc|HK|pc|H6|pc|HJ|pc|DJ|pc|H9|pc|C6|pc|D4|pc|HT|pc|HQ|pc|D5|pc|C2|pc|C9|pc|D7|pc|CQ|pc|C8|pc|C7|pc|CT|pc|CJ|pc|D9|mc|6|zz|-3.06|pg||</LIN_DATA>
                 </TRAVELLER_LINE>
                 <TRAVELLER_LINE>
                     <DIRECTION>EW</DIRECTION>
@@ -9013,9 +9156,9 @@
                     <EW_PAIR_NUMBER>16:4</EW_PAIR_NUMBER>
                     <CONTRACT>PASS</CONTRACT>
                     <SCORE>0</SCORE>
-                    <NS_CROSS_IMP_POINTS>-0.15</NS_CROSS_IMP_POINTS>
-                    <EW_CROSS_IMP_POINTS>0.15</EW_CROSS_IMP_POINTS>
-                    <LIN_DATA>qx||pn|Ling%20Fang%23%2CKaiyu%20Qian%23%2CTeresa%20Xie%23%2CYuan%20Chen%23|st||md|1SK4HT9652DAKCT854%2CSA72HQJ84DQ8CJ963%2CSQJ83HA7D975432CK%2C|rh||ah|Board%2019|sv|e|mb|p|mb|p|mb|p|mb|p|mc|0|zz|-0.15|pg||</LIN_DATA>
+                    <NS_CROSS_IMP_POINTS>-0.39</NS_CROSS_IMP_POINTS>
+                    <EW_CROSS_IMP_POINTS>0.39</EW_CROSS_IMP_POINTS>
+                    <LIN_DATA>qx||pn|Ling%20Fang%23%2CKaiyu%20Qian%23%2CTeresa%20Xie%23%2CYuan%20Chen%23|st||md|1SK4HT9652DAKCT854%2CSA72HQJ84DQ8CJ963%2CSQJ83HA7D975432CK%2C|rh||ah|Board%2019|sv|e|mb|p|mb|p|mb|p|mb|p|mc|0|zz|-0.39|pg||</LIN_DATA>
                 </TRAVELLER_LINE>
             </BOARD>
             <BOARD>
@@ -9030,9 +9173,9 @@
                     <LEAD>SK</LEAD>
                     <TRICKS>9</TRICKS>
                     <SCORE>-500</SCORE>
-                    <NS_CROSS_IMP_POINTS>-1.69</NS_CROSS_IMP_POINTS>
-                    <EW_CROSS_IMP_POINTS>1.69</EW_CROSS_IMP_POINTS>
-                    <LIN_DATA>qx||pn|Kelvin%20Shu%23%2CWei%20Xia%23%2CJerry%20Lan%23%2CXiaqing%20Dai%23|st||md|2SJ972HT94DQ73CAT4%2CSKT5HKQ653D94CK76%2CSQHJDAT852CQJ9853%2C|rh||ah|Board%2020|sv|b|mb|p|mb|p|mb|1S|mb|p|mb|3S|mb|p|mb|4S|mb|p|mb|p|mb|4N|mb|d|mb|5C|mb|d|mb|p|mb|p|mb|p|pc|SK|pc|SQ|pc|S3|pc|S2|pc|D9|pc|D2|pc|DK|pc|D3|pc|HA|pc|H4|pc|H6|pc|HJ|pc|D6|pc|D7|pc|D4|pc|D8|pc|CQ|pc|C2|pc|C4|pc|CK|pc|S5|pc|C3|pc|S4|pc|S7|pc|C5|pc|S6|pc|CA|pc|C6|pc|CT|pc|C7|pc|CJ|pc|H2|pc|C9|pc|S8|pc|S9|pc|H3|pc|DA|pc|DJ|pc|DQ|pc|ST|pc|DT|pc|H7|pc|SJ|pc|H5|mc|9|zz|-1.69|pg||</LIN_DATA>
+                    <NS_CROSS_IMP_POINTS>-0.65</NS_CROSS_IMP_POINTS>
+                    <EW_CROSS_IMP_POINTS>0.65</EW_CROSS_IMP_POINTS>
+                    <LIN_DATA>qx||pn|Kelvin%20Shu%23%2CWei%20Xia%23%2CJerry%20Lan%23%2CXiaqing%20Dai%23|st||md|2SJ972HT94DQ73CAT4%2CSKT5HKQ653D94CK76%2CSQHJDAT852CQJ9853%2C|rh||ah|Board%2020|sv|b|mb|p|mb|p|mb|1S|mb|p|mb|3S|mb|p|mb|4S|mb|p|mb|p|mb|4N|mb|d|mb|5C|mb|d|mb|p|mb|p|mb|p|pc|SK|pc|SQ|pc|S3|pc|S2|pc|D9|pc|D2|pc|DK|pc|D3|pc|HA|pc|H4|pc|H6|pc|HJ|pc|D6|pc|D7|pc|D4|pc|D8|pc|CQ|pc|C2|pc|C4|pc|CK|pc|S5|pc|C3|pc|S4|pc|S7|pc|C5|pc|S6|pc|CA|pc|C6|pc|CT|pc|C7|pc|CJ|pc|H2|pc|C9|pc|S8|pc|S9|pc|H3|pc|DA|pc|DJ|pc|DQ|pc|ST|pc|DT|pc|H7|pc|SJ|pc|H5|mc|9|zz|-0.65|pg||</LIN_DATA>
                 </TRAVELLER_LINE>
                 <TRAVELLER_LINE>
                     <DIRECTION>EW</DIRECTION>
@@ -9043,9 +9186,9 @@
                     <LEAD>CQ</LEAD>
                     <TRICKS>10</TRICKS>
                     <SCORE>-620</SCORE>
-                    <NS_CROSS_IMP_POINTS>-3.85</NS_CROSS_IMP_POINTS>
-                    <EW_CROSS_IMP_POINTS>3.85</EW_CROSS_IMP_POINTS>
-                    <LIN_DATA>qx||pn|Ling%20Fang%23%2CKaiyu%20Qian%23%2CTeresa%20Xie%23%2CYuan%20Chen%23|st||md|2SJ972HT94DQ73CAT4%2CSKT5HKQ653D94CK76%2CSQHJDAT852CQJ9853%2C|rh||ah|Board%2020|sv|b|mb|1H|mb|2N|an|%20%2A%202m%20%5B0%3A12%5D|mb|4H|mb|p|mb|p|mb|p|pc|CQ|pc|C2|pc|CA|pc|C6|pc|HT|pc|H3|pc|HJ|pc|HA|pc|H2|pc|H4|pc|HQ|pc|C8|pc|SK|pc|SQ|pc|S3|pc|S2|pc|D4|pc|D2|pc|DK|pc|D3|pc|S4|pc|SJ|pc|S5|pc|D5|pc|DQ|pc|D9|pc|D8|pc|D6|pc|D7|pc|H6|pc|DA|pc|DJ|pc|HK|pc|C3|pc|H7|pc|H9|pc|ST|pc|C5|mc|10|zz|-3.85|pg||</LIN_DATA>
+                    <NS_CROSS_IMP_POINTS>-2.90</NS_CROSS_IMP_POINTS>
+                    <EW_CROSS_IMP_POINTS>2.90</EW_CROSS_IMP_POINTS>
+                    <LIN_DATA>qx||pn|Ling%20Fang%23%2CKaiyu%20Qian%23%2CTeresa%20Xie%23%2CYuan%20Chen%23|st||md|2SJ972HT94DQ73CAT4%2CSKT5HKQ653D94CK76%2CSQHJDAT852CQJ9853%2C|rh||ah|Board%2020|sv|b|mb|1H|mb|2N|an|%20%2A%202m%20%5B0%3A12%5D|mb|4H|mb|p|mb|p|mb|p|pc|CQ|pc|C2|pc|CA|pc|C6|pc|HT|pc|H3|pc|HJ|pc|HA|pc|H2|pc|H4|pc|HQ|pc|C8|pc|SK|pc|SQ|pc|S3|pc|S2|pc|D4|pc|D2|pc|DK|pc|D3|pc|S4|pc|SJ|pc|S5|pc|D5|pc|DQ|pc|D9|pc|D8|pc|D6|pc|D7|pc|H6|pc|DA|pc|DJ|pc|HK|pc|C3|pc|H7|pc|H9|pc|ST|pc|C5|mc|10|zz|-2.90|pg||</LIN_DATA>
                 </TRAVELLER_LINE>
             </BOARD>
         </MATCH>
@@ -9579,9 +9722,9 @@
                     <LEAD>H4</LEAD>
                     <TRICKS>6</TRICKS>
                     <SCORE>-300</SCORE>
-                    <NS_CROSS_IMP_POINTS>-6.34</NS_CROSS_IMP_POINTS>
-                    <EW_CROSS_IMP_POINTS>6.34</EW_CROSS_IMP_POINTS>
-                    <LIN_DATA>qx||pn|Weijun%20Chen%237789149%2CDaniel%20Chui%235144965%2CBing%20Le%23%2CDavid%20Zhang%237633440|st||md|4SAJHJ8DQJT64CQ984%2CSQT62HT96DK875CJT%2CSK8743HK52DA2C762%2C|rh||ah|Board%2018|sv|n|mb|1H|mb|2D|mb|2H|mb|2S|mb|p|mb|3C|mb|p|mb|3N|mb|p|mb|p|mb|p|pc|H4|pc|HJ|pc|HT|pc|H2|pc|DQ|pc|D5|pc|D2|pc|D3|pc|SA|pc|S2|pc|S3|pc|S5|pc|SJ|pc|SQ|pc|SK|pc|S9|pc|S8|pc|C3|pc|C4|pc|ST|pc|H9|pc|H5|pc|H3|pc|H8|pc|H6|pc|HK|pc|HA|pc|D4|pc|HQ|pc|D6|pc|S6|pc|C2|pc|H7|pc|DT|pc|CJ|pc|S4|pc|CA|pc|C8|pc|CT|pc|C6|pc|CK|pc|C9|pc|D7|pc|C7|pc|D9|pc|DJ|pc|DK|pc|DA|pc|S7|pc|C5|pc|CQ|pc|D8|mc|6|zz|-6.34|pg||</LIN_DATA>
+                    <NS_CROSS_IMP_POINTS>-6.35</NS_CROSS_IMP_POINTS>
+                    <EW_CROSS_IMP_POINTS>6.35</EW_CROSS_IMP_POINTS>
+                    <LIN_DATA>qx||pn|Weijun%20Chen%237789149%2CDaniel%20Chui%235144965%2CBing%20Le%23%2CDavid%20Zhang%237633440|st||md|4SAJHJ8DQJT64CQ984%2CSQT62HT96DK875CJT%2CSK8743HK52DA2C762%2C|rh||ah|Board%2018|sv|n|mb|1H|mb|2D|mb|2H|mb|2S|mb|p|mb|3C|mb|p|mb|3N|mb|p|mb|p|mb|p|pc|H4|pc|HJ|pc|HT|pc|H2|pc|DQ|pc|D5|pc|D2|pc|D3|pc|SA|pc|S2|pc|S3|pc|S5|pc|SJ|pc|SQ|pc|SK|pc|S9|pc|S8|pc|C3|pc|C4|pc|ST|pc|H9|pc|H5|pc|H3|pc|H8|pc|H6|pc|HK|pc|HA|pc|D4|pc|HQ|pc|D6|pc|S6|pc|C2|pc|H7|pc|DT|pc|CJ|pc|S4|pc|CA|pc|C8|pc|CT|pc|C6|pc|CK|pc|C9|pc|D7|pc|C7|pc|D9|pc|DJ|pc|DK|pc|DA|pc|S7|pc|C5|pc|CQ|pc|D8|mc|6|zz|-6.35|pg||</LIN_DATA>
                 </TRAVELLER_LINE>
                 <TRAVELLER_LINE>
                     <DIRECTION>EW</DIRECTION>
@@ -9592,9 +9735,9 @@
                     <LEAD>DQ</LEAD>
                     <TRICKS>9</TRICKS>
                     <SCORE>-140</SCORE>
-                    <NS_CROSS_IMP_POINTS>-2.59</NS_CROSS_IMP_POINTS>
-                    <EW_CROSS_IMP_POINTS>2.59</EW_CROSS_IMP_POINTS>
-                    <LIN_DATA>qx||pn|Garrett%20Liu%23%2CBaohua%20Wei%23%2CQuan%20Chen%23%2CWenbo%20Zhang%23Wenbo%20Zhang|st||md|4SAJHJ8DQJT64CQ984%2CSQT62HT96DK875CJT%2CSK8743HK52DA2C762%2C|rh||ah|Board%2018|sv|n|mb|1H|mb|p|mb|2H|mb|p|mb|p|mb|p|pc|DQ|pc|D5|pc|D2|pc|D3|pc|DT|pc|DK|pc|DA|pc|D9|pc|C2|pc|CA|pc|C8|pc|CT|pc|CK|pc|C4|pc|CJ|pc|C6|pc|C3|pc|C9|pc|H6|pc|C7|pc|D7|pc|S3|pc|S5|pc|D4|pc|D8|pc|S4|pc|S9|pc|DJ|pc|SA|pc|S2|pc|S7|pc|H3|pc|C5|pc|CQ|pc|H9|pc|HK|pc|S8|pc|H4|pc|SJ|pc|S6|pc|HA|pc|H8|pc|HT|pc|H2|pc|HQ|pc|HJ|pc|ST|pc|H5|pc|H7|pc|D6|pc|SQ|pc|SK|mc|9|zz|-2.59|pg||</LIN_DATA>
+                    <NS_CROSS_IMP_POINTS>-2.61</NS_CROSS_IMP_POINTS>
+                    <EW_CROSS_IMP_POINTS>2.61</EW_CROSS_IMP_POINTS>
+                    <LIN_DATA>qx||pn|Garrett%20Liu%23%2CBaohua%20Wei%23%2CQuan%20Chen%23%2CWenbo%20Zhang%23Wenbo%20Zhang|st||md|4SAJHJ8DQJT64CQ984%2CSQT62HT96DK875CJT%2CSK8743HK52DA2C762%2C|rh||ah|Board%2018|sv|n|mb|1H|mb|p|mb|2H|mb|p|mb|p|mb|p|pc|DQ|pc|D5|pc|D2|pc|D3|pc|DT|pc|DK|pc|DA|pc|D9|pc|C2|pc|CA|pc|C8|pc|CT|pc|CK|pc|C4|pc|CJ|pc|C6|pc|C3|pc|C9|pc|H6|pc|C7|pc|D7|pc|S3|pc|S5|pc|D4|pc|D8|pc|S4|pc|S9|pc|DJ|pc|SA|pc|S2|pc|S7|pc|H3|pc|C5|pc|CQ|pc|H9|pc|HK|pc|S8|pc|H4|pc|SJ|pc|S6|pc|HA|pc|H8|pc|HT|pc|H2|pc|HQ|pc|HJ|pc|ST|pc|H5|pc|H7|pc|D6|pc|SQ|pc|SK|mc|9|zz|-2.61|pg||</LIN_DATA>
                 </TRAVELLER_LINE>
             </BOARD>
             <BOARD>
@@ -9609,9 +9752,9 @@
                     <LEAD>HK</LEAD>
                     <TRICKS>8</TRICKS>
                     <SCORE>90</SCORE>
-                    <NS_CROSS_IMP_POINTS>2.48</NS_CROSS_IMP_POINTS>
-                    <EW_CROSS_IMP_POINTS>-2.48</EW_CROSS_IMP_POINTS>
-                    <LIN_DATA>qx||pn|Weijun%20Chen%237789149%2CDaniel%20Chui%235144965%2CBing%20Le%23%2CDavid%20Zhang%237633440|st||md|1SK4HT9652DAKCT854%2CSA72HQJ84DQ8CJ963%2CSQJ83HA7D975432CK%2C|rh||ah|Board%2019|sv|e|mb|p|mb|p|mb|1D|mb|p|mb|1H|mb|p|mb|1S|mb|p|mb|1N|mb|p|mb|2D|mb|p|mb|p|mb|p|pc|HK|pc|H2|pc|H4|pc|HA|pc|S3|pc|S5|pc|SK|pc|SA|pc|D8|pc|D2|pc|D6|pc|DA|pc|C4|pc|C3|pc|CK|pc|CA|pc|DT|pc|DK|pc|DQ|pc|D3|pc|H5|pc|H8|pc|H7|pc|H3|pc|HQ|pc|D4|pc|DJ|pc|H6|pc|C2|pc|C8|pc|C9|pc|D5|pc|D9|pc|C7|pc|H9|pc|C6|pc|D7|pc|CQ|pc|C5|pc|HJ|pc|SQ|pc|S6|pc|S4|pc|S7|pc|SJ|pc|S9|pc|HT|pc|S2|pc|S8|pc|ST|pc|CT|pc|CJ|mc|8|zz|2.48|pg||</LIN_DATA>
+                    <NS_CROSS_IMP_POINTS>2.19</NS_CROSS_IMP_POINTS>
+                    <EW_CROSS_IMP_POINTS>-2.19</EW_CROSS_IMP_POINTS>
+                    <LIN_DATA>qx||pn|Weijun%20Chen%237789149%2CDaniel%20Chui%235144965%2CBing%20Le%23%2CDavid%20Zhang%237633440|st||md|1SK4HT9652DAKCT854%2CSA72HQJ84DQ8CJ963%2CSQJ83HA7D975432CK%2C|rh||ah|Board%2019|sv|e|mb|p|mb|p|mb|1D|mb|p|mb|1H|mb|p|mb|1S|mb|p|mb|1N|mb|p|mb|2D|mb|p|mb|p|mb|p|pc|HK|pc|H2|pc|H4|pc|HA|pc|S3|pc|S5|pc|SK|pc|SA|pc|D8|pc|D2|pc|D6|pc|DA|pc|C4|pc|C3|pc|CK|pc|CA|pc|DT|pc|DK|pc|DQ|pc|D3|pc|H5|pc|H8|pc|H7|pc|H3|pc|HQ|pc|D4|pc|DJ|pc|H6|pc|C2|pc|C8|pc|C9|pc|D5|pc|D9|pc|C7|pc|H9|pc|C6|pc|D7|pc|CQ|pc|C5|pc|HJ|pc|SQ|pc|S6|pc|S4|pc|S7|pc|SJ|pc|S9|pc|HT|pc|S2|pc|S8|pc|ST|pc|CT|pc|CJ|mc|8|zz|2.19|pg||</LIN_DATA>
                 </TRAVELLER_LINE>
                 <TRAVELLER_LINE>
                     <DIRECTION>EW</DIRECTION>
@@ -9622,9 +9765,9 @@
                     <LEAD>HK</LEAD>
                     <TRICKS>7</TRICKS>
                     <SCORE>-100</SCORE>
-                    <NS_CROSS_IMP_POINTS>-2.85</NS_CROSS_IMP_POINTS>
-                    <EW_CROSS_IMP_POINTS>2.85</EW_CROSS_IMP_POINTS>
-                    <LIN_DATA>qx||pn|Garrett%20Liu%23%2CBaohua%20Wei%23%2CQuan%20Chen%23%2CWenbo%20Zhang%23Wenbo%20Zhang|st||md|1SK4HT9652DAKCT854%2CSA72HQJ84DQ8CJ963%2CSQJ83HA7D975432CK%2C|rh||ah|Board%2019|sv|e|mb|p|mb|p|mb|p|mb|1C|mb|1H|mb|1N|mb|2D|mb|p|mb|p|mb|d|mb|p|mb|p|mb|p|pc|HK|pc|H2|pc|H4|pc|HA|pc|H7|pc|H3|pc|H9|pc|HJ|pc|C3|pc|CK|pc|CA|pc|C4|pc|CQ|pc|C5|pc|C6|pc|D2|pc|S3|pc|S5|pc|SK|pc|SA|pc|D8|pc|D3|pc|D6|pc|DK|pc|H5|pc|H8|pc|D9|pc|DT|pc|C2|pc|C8|pc|C9|pc|D4|pc|SQ|pc|S6|pc|S4|pc|S2|pc|SJ|pc|S9|pc|H6|pc|S7|pc|S8|pc|ST|pc|DA|pc|HQ|pc|HT|pc|CJ|pc|D5|pc|DJ|pc|C7|pc|CT|pc|DQ|pc|D7|mc|7|zz|-2.85|pg||</LIN_DATA>
+                    <NS_CROSS_IMP_POINTS>-3.06</NS_CROSS_IMP_POINTS>
+                    <EW_CROSS_IMP_POINTS>3.06</EW_CROSS_IMP_POINTS>
+                    <LIN_DATA>qx||pn|Garrett%20Liu%23%2CBaohua%20Wei%23%2CQuan%20Chen%23%2CWenbo%20Zhang%23Wenbo%20Zhang|st||md|1SK4HT9652DAKCT854%2CSA72HQJ84DQ8CJ963%2CSQJ83HA7D975432CK%2C|rh||ah|Board%2019|sv|e|mb|p|mb|p|mb|p|mb|1C|mb|1H|mb|1N|mb|2D|mb|p|mb|p|mb|d|mb|p|mb|p|mb|p|pc|HK|pc|H2|pc|H4|pc|HA|pc|H7|pc|H3|pc|H9|pc|HJ|pc|C3|pc|CK|pc|CA|pc|C4|pc|CQ|pc|C5|pc|C6|pc|D2|pc|S3|pc|S5|pc|SK|pc|SA|pc|D8|pc|D3|pc|D6|pc|DK|pc|H5|pc|H8|pc|D9|pc|DT|pc|C2|pc|C8|pc|C9|pc|D4|pc|SQ|pc|S6|pc|S4|pc|S2|pc|SJ|pc|S9|pc|H6|pc|S7|pc|S8|pc|ST|pc|DA|pc|HQ|pc|HT|pc|CJ|pc|D5|pc|DJ|pc|C7|pc|CT|pc|DQ|pc|D7|mc|7|zz|-3.06|pg||</LIN_DATA>
                 </TRAVELLER_LINE>
             </BOARD>
             <BOARD>
@@ -9639,9 +9782,9 @@
                     <LEAD>SQ</LEAD>
                     <TRICKS>10</TRICKS>
                     <SCORE>-620</SCORE>
-                    <NS_CROSS_IMP_POINTS>-3.85</NS_CROSS_IMP_POINTS>
-                    <EW_CROSS_IMP_POINTS>3.85</EW_CROSS_IMP_POINTS>
-                    <LIN_DATA>qx||pn|Weijun%20Chen%237789149%2CDaniel%20Chui%235144965%2CBing%20Le%23%2CDavid%20Zhang%237633440|st||md|2SJ972HT94DQ73CAT4%2CSKT5HKQ653D94CK76%2CSQHJDAT852CQJ9853%2C|rh||ah|Board%2020|sv|b|mb|1H|mb|2N|mb|4H|mb|p|mb|p|mb|p|pc|SQ|pc|SA|pc|S2|pc|S5|pc|H2|pc|H4|pc|HK|pc|HJ|pc|HQ|pc|C3|pc|H7|pc|H9|pc|H3|pc|C5|pc|HA|pc|HT|pc|S3|pc|S7|pc|ST|pc|D5|pc|SK|pc|D2|pc|S4|pc|S9|pc|D4|pc|D8|pc|DK|pc|D3|pc|S6|pc|SJ|pc|H5|pc|C8|pc|D9|pc|DT|pc|DJ|pc|DQ|pc|CA|mc|10|zz|-3.85|pg||</LIN_DATA>
+                    <NS_CROSS_IMP_POINTS>-2.90</NS_CROSS_IMP_POINTS>
+                    <EW_CROSS_IMP_POINTS>2.90</EW_CROSS_IMP_POINTS>
+                    <LIN_DATA>qx||pn|Weijun%20Chen%237789149%2CDaniel%20Chui%235144965%2CBing%20Le%23%2CDavid%20Zhang%237633440|st||md|2SJ972HT94DQ73CAT4%2CSKT5HKQ653D94CK76%2CSQHJDAT852CQJ9853%2C|rh||ah|Board%2020|sv|b|mb|1H|mb|2N|mb|4H|mb|p|mb|p|mb|p|pc|SQ|pc|SA|pc|S2|pc|S5|pc|H2|pc|H4|pc|HK|pc|HJ|pc|HQ|pc|C3|pc|H7|pc|H9|pc|H3|pc|C5|pc|HA|pc|HT|pc|S3|pc|S7|pc|ST|pc|D5|pc|SK|pc|D2|pc|S4|pc|S9|pc|D4|pc|D8|pc|DK|pc|D3|pc|S6|pc|SJ|pc|H5|pc|C8|pc|D9|pc|DT|pc|DJ|pc|DQ|pc|CA|mc|10|zz|-2.90|pg||</LIN_DATA>
                 </TRAVELLER_LINE>
                 <TRAVELLER_LINE>
                     <DIRECTION>EW</DIRECTION>
@@ -9652,9 +9795,9 @@
                     <LEAD>SQ</LEAD>
                     <TRICKS>10</TRICKS>
                     <SCORE>-620</SCORE>
-                    <NS_CROSS_IMP_POINTS>-3.85</NS_CROSS_IMP_POINTS>
-                    <EW_CROSS_IMP_POINTS>3.85</EW_CROSS_IMP_POINTS>
-                    <LIN_DATA>qx||pn|Garrett%20Liu%23%2CBaohua%20Wei%23%2CQuan%20Chen%23%2CWenbo%20Zhang%23Wenbo%20Zhang|st||md|2SJ972HT94DQ73CAT4%2CSKT5HKQ653D94CK76%2CSQHJDAT852CQJ9853%2C|rh||ah|Board%2020|sv|b|mb|1H|mb|2N|an|5%2B%E2%99%A25%2B%21c|mb|4C|mb|p|mb|4H|mb|p|mb|p|mb|p|pc|SQ|pc|SA|pc|S2|pc|S5|pc|HA|pc|H4|pc|H3|pc|HJ|pc|H2|pc|H9|pc|HK|pc|C9|pc|D9|pc|DA|pc|D6|pc|D7|pc|CQ|pc|C2|pc|CA|pc|C6|pc|HT|pc|HQ|pc|C3|pc|H7|pc|D4|pc|D2|pc|DJ|pc|DQ|mc|10|zz|-3.85|pg||</LIN_DATA>
+                    <NS_CROSS_IMP_POINTS>-2.90</NS_CROSS_IMP_POINTS>
+                    <EW_CROSS_IMP_POINTS>2.90</EW_CROSS_IMP_POINTS>
+                    <LIN_DATA>qx||pn|Garrett%20Liu%23%2CBaohua%20Wei%23%2CQuan%20Chen%23%2CWenbo%20Zhang%23Wenbo%20Zhang|st||md|2SJ972HT94DQ73CAT4%2CSKT5HKQ653D94CK76%2CSQHJDAT852CQJ9853%2C|rh||ah|Board%2020|sv|b|mb|1H|mb|2N|an|5%2B%E2%99%A25%2B%21c|mb|4C|mb|p|mb|4H|mb|p|mb|p|mb|p|pc|SQ|pc|SA|pc|S2|pc|S5|pc|HA|pc|H4|pc|H3|pc|HJ|pc|H2|pc|H9|pc|HK|pc|C9|pc|D9|pc|DA|pc|D6|pc|D7|pc|CQ|pc|C2|pc|CA|pc|C6|pc|HT|pc|HQ|pc|C3|pc|H7|pc|D4|pc|D2|pc|DJ|pc|DQ|mc|10|zz|-2.90|pg||</LIN_DATA>
                 </TRAVELLER_LINE>
             </BOARD>
         </MATCH>
@@ -10185,9 +10328,9 @@
                     <LEAD>DQ</LEAD>
                     <TRICKS>8</TRICKS>
                     <SCORE>-110</SCORE>
-                    <NS_CROSS_IMP_POINTS>-1.55</NS_CROSS_IMP_POINTS>
-                    <EW_CROSS_IMP_POINTS>1.55</EW_CROSS_IMP_POINTS>
-                    <LIN_DATA>qx||pn|Lisa%20Li%23P030851%2CXiaoqian%20Wang%23%2CDawei%20Qi%23%2CXiong%20Yi%239461698|st||md|4SAJHJ8DQJT64CQ984%2CSQT62HT96DK875CJT%2CSK8743HK52DA2C762%2C|rh||ah|Board%2018|sv|n|mb|1H|mb|p|mb|2H|mb|p|mb|p|mb|p|pc|DQ|pc|D5|pc|D2|pc|D3|pc|DJ|pc|D7|pc|DA|pc|D9|pc|C7|pc|CA|pc|C4|pc|CT|pc|CK|pc|C8|pc|CJ|pc|C2|pc|C3|pc|C9|pc|H9|pc|C6|pc|H6|pc|H2|pc|HQ|pc|H8|pc|C5|pc|CQ|pc|HT|pc|HK|pc|S7|pc|S5|pc|SA|pc|S2|pc|D4|pc|D8|pc|H5|pc|H7|pc|HA|pc|HJ|pc|S6|pc|S3|pc|H4|pc|D6|pc|ST|pc|S4|pc|H3|pc|DT|pc|DK|pc|S8|pc|S9|pc|SJ|pc|SQ|pc|SK|mc|8|zz|-1.55|pg||</LIN_DATA>
+                    <NS_CROSS_IMP_POINTS>-1.58</NS_CROSS_IMP_POINTS>
+                    <EW_CROSS_IMP_POINTS>1.58</EW_CROSS_IMP_POINTS>
+                    <LIN_DATA>qx||pn|Lisa%20Li%23P030851%2CXiaoqian%20Wang%23%2CDawei%20Qi%23%2CXiong%20Yi%239461698|st||md|4SAJHJ8DQJT64CQ984%2CSQT62HT96DK875CJT%2CSK8743HK52DA2C762%2C|rh||ah|Board%2018|sv|n|mb|1H|mb|p|mb|2H|mb|p|mb|p|mb|p|pc|DQ|pc|D5|pc|D2|pc|D3|pc|DJ|pc|D7|pc|DA|pc|D9|pc|C7|pc|CA|pc|C4|pc|CT|pc|CK|pc|C8|pc|CJ|pc|C2|pc|C3|pc|C9|pc|H9|pc|C6|pc|H6|pc|H2|pc|HQ|pc|H8|pc|C5|pc|CQ|pc|HT|pc|HK|pc|S7|pc|S5|pc|SA|pc|S2|pc|D4|pc|D8|pc|H5|pc|H7|pc|HA|pc|HJ|pc|S6|pc|S3|pc|H4|pc|D6|pc|ST|pc|S4|pc|H3|pc|DT|pc|DK|pc|S8|pc|S9|pc|SJ|pc|SQ|pc|SK|mc|8|zz|-1.58|pg||</LIN_DATA>
                 </TRAVELLER_LINE>
                 <TRAVELLER_LINE>
                     <DIRECTION>EW</DIRECTION>
@@ -10198,9 +10341,9 @@
                     <LEAD>DQ</LEAD>
                     <TRICKS>7</TRICKS>
                     <SCORE>50</SCORE>
-                    <NS_CROSS_IMP_POINTS>2.21</NS_CROSS_IMP_POINTS>
-                    <EW_CROSS_IMP_POINTS>-2.21</EW_CROSS_IMP_POINTS>
-                    <LIN_DATA>qx||pn|Fangjun%20Zhou%23%2CCindy%20Hong%231438875%2CChen%20Zhou%23%2CFengming%20Chen%239440569|st||md|4SAJHJ8DQJT64CQ984%2CSQT62HT96DK875CJT%2CSK8743HK52DA2C762%2C|rh||ah|Board%2018|sv|n|mb|1H|mb|p|mb|1S|mb|p|mb|2C|mb|p|mb|2H|mb|p|mb|p|mb|p|pc|DQ|pc|D5|pc|D2|pc|D3|pc|DJ|pc|D7|pc|DA|pc|D9|pc|C2|pc|CA|pc|C4|pc|CT|pc|S9|pc|SA|pc|S2|pc|S3|pc|SJ|pc|SQ|pc|SK|pc|S5|pc|C6|pc|CK|pc|CQ|pc|CJ|pc|C3|pc|C9|pc|H6|pc|C7|pc|DK|pc|H2|pc|H3|pc|D4|pc|C5|pc|C8|pc|HT|pc|HK|pc|S8|pc|H7|pc|H8|pc|S6|pc|D6|pc|D8|pc|H5|pc|HQ|pc|HA|pc|HJ|pc|H9|pc|S4|pc|H4|pc|DT|pc|ST|pc|S7|mc|7|zz|2.21|pg||</LIN_DATA>
+                    <NS_CROSS_IMP_POINTS>2.19</NS_CROSS_IMP_POINTS>
+                    <EW_CROSS_IMP_POINTS>-2.19</EW_CROSS_IMP_POINTS>
+                    <LIN_DATA>qx||pn|Fangjun%20Zhou%23%2CCindy%20Hong%231438875%2CChen%20Zhou%23%2CFengming%20Chen%239440569|st||md|4SAJHJ8DQJT64CQ984%2CSQT62HT96DK875CJT%2CSK8743HK52DA2C762%2C|rh||ah|Board%2018|sv|n|mb|1H|mb|p|mb|1S|mb|p|mb|2C|mb|p|mb|2H|mb|p|mb|p|mb|p|pc|DQ|pc|D5|pc|D2|pc|D3|pc|DJ|pc|D7|pc|DA|pc|D9|pc|C2|pc|CA|pc|C4|pc|CT|pc|S9|pc|SA|pc|S2|pc|S3|pc|SJ|pc|SQ|pc|SK|pc|S5|pc|C6|pc|CK|pc|CQ|pc|CJ|pc|C3|pc|C9|pc|H6|pc|C7|pc|DK|pc|H2|pc|H3|pc|D4|pc|C5|pc|C8|pc|HT|pc|HK|pc|S8|pc|H7|pc|H8|pc|S6|pc|D6|pc|D8|pc|H5|pc|HQ|pc|HA|pc|HJ|pc|H9|pc|S4|pc|H4|pc|DT|pc|ST|pc|S7|mc|7|zz|2.19|pg||</LIN_DATA>
                 </TRAVELLER_LINE>
             </BOARD>
             <BOARD>
@@ -10212,9 +10355,9 @@
                     <EW_PAIR_NUMBER>23:1</EW_PAIR_NUMBER>
                     <CONTRACT>PASS</CONTRACT>
                     <SCORE>0</SCORE>
-                    <NS_CROSS_IMP_POINTS>-0.15</NS_CROSS_IMP_POINTS>
-                    <EW_CROSS_IMP_POINTS>0.15</EW_CROSS_IMP_POINTS>
-                    <LIN_DATA>qx||pn|Lisa%20Li%23P030851%2CXiaoqian%20Wang%23%2CDawei%20Qi%23%2CXiong%20Yi%239461698|st||md|1SK4HT9652DAKCT854%2CSA72HQJ84DQ8CJ963%2CSQJ83HA7D975432CK%2C|rh||ah|Board%2019|sv|e|mb|p|mb|p|mb|p|mb|p|mc|0|zz|-0.15|pg||</LIN_DATA>
+                    <NS_CROSS_IMP_POINTS>-0.39</NS_CROSS_IMP_POINTS>
+                    <EW_CROSS_IMP_POINTS>0.39</EW_CROSS_IMP_POINTS>
+                    <LIN_DATA>qx||pn|Lisa%20Li%23P030851%2CXiaoqian%20Wang%23%2CDawei%20Qi%23%2CXiong%20Yi%239461698|st||md|1SK4HT9652DAKCT854%2CSA72HQJ84DQ8CJ963%2CSQJ83HA7D975432CK%2C|rh||ah|Board%2019|sv|e|mb|p|mb|p|mb|p|mb|p|mc|0|zz|-0.39|pg||</LIN_DATA>
                 </TRAVELLER_LINE>
                 <TRAVELLER_LINE>
                     <DIRECTION>EW</DIRECTION>
@@ -10225,9 +10368,9 @@
                     <LEAD>DA</LEAD>
                     <TRICKS>5</TRICKS>
                     <SCORE>300</SCORE>
-                    <NS_CROSS_IMP_POINTS>7.07</NS_CROSS_IMP_POINTS>
-                    <EW_CROSS_IMP_POINTS>-7.07</EW_CROSS_IMP_POINTS>
-                    <LIN_DATA>qx||pn|Fangjun%20Zhou%23%2CCindy%20Hong%231438875%2CChen%20Zhou%23%2CFengming%20Chen%239440569|st||md|1SK4HT9652DAKCT854%2CSA72HQJ84DQ8CJ963%2CSQJ83HA7D975432CK%2C|rh||ah|Board%2019|sv|e|mb|p|mb|p|mb|2D|mb|p|mb|p|mb|d|mb|p|mb|2S|mb|p|mb|p|mb|p|pc|DA|pc|D8|pc|D9|pc|D6|pc|DK|pc|DQ|pc|D5|pc|DT|pc|H6|pc|H8|pc|HA|pc|H3|pc|D2|pc|DJ|pc|S4|pc|S7|pc|C3|pc|CK|pc|CA|pc|C4|pc|HK|pc|H5|pc|H4|pc|H7|pc|S5|pc|SK|pc|SA|pc|S3|pc|S2|pc|SJ|pc|S6|pc|HT|pc|D4|pc|S9|pc|H2|pc|C6|pc|C2|pc|C5|pc|CJ|pc|S8|pc|SQ|pc|ST|pc|H9|pc|C9|pc|D7|pc|C7|pc|C8|pc|HJ|pc|D3|pc|CQ|pc|CT|pc|HQ|mc|5|zz|7.07|pg||</LIN_DATA>
+                    <NS_CROSS_IMP_POINTS>6.87</NS_CROSS_IMP_POINTS>
+                    <EW_CROSS_IMP_POINTS>-6.87</EW_CROSS_IMP_POINTS>
+                    <LIN_DATA>qx||pn|Fangjun%20Zhou%23%2CCindy%20Hong%231438875%2CChen%20Zhou%23%2CFengming%20Chen%239440569|st||md|1SK4HT9652DAKCT854%2CSA72HQJ84DQ8CJ963%2CSQJ83HA7D975432CK%2C|rh||ah|Board%2019|sv|e|mb|p|mb|p|mb|2D|mb|p|mb|p|mb|d|mb|p|mb|2S|mb|p|mb|p|mb|p|pc|DA|pc|D8|pc|D9|pc|D6|pc|DK|pc|DQ|pc|D5|pc|DT|pc|H6|pc|H8|pc|HA|pc|H3|pc|D2|pc|DJ|pc|S4|pc|S7|pc|C3|pc|CK|pc|CA|pc|C4|pc|HK|pc|H5|pc|H4|pc|H7|pc|S5|pc|SK|pc|SA|pc|S3|pc|S2|pc|SJ|pc|S6|pc|HT|pc|D4|pc|S9|pc|H2|pc|C6|pc|C2|pc|C5|pc|CJ|pc|S8|pc|SQ|pc|ST|pc|H9|pc|C9|pc|D7|pc|C7|pc|C8|pc|HJ|pc|D3|pc|CQ|pc|CT|pc|HQ|mc|5|zz|6.87|pg||</LIN_DATA>
                 </TRAVELLER_LINE>
             </BOARD>
             <BOARD>
@@ -10242,9 +10385,9 @@
                     <LEAD>CQ</LEAD>
                     <TRICKS>10</TRICKS>
                     <SCORE>-620</SCORE>
-                    <NS_CROSS_IMP_POINTS>-3.85</NS_CROSS_IMP_POINTS>
-                    <EW_CROSS_IMP_POINTS>3.85</EW_CROSS_IMP_POINTS>
-                    <LIN_DATA>qx||pn|Lisa%20Li%23P030851%2CXiaoqian%20Wang%23%2CDawei%20Qi%23%2CXiong%20Yi%239461698|st||md|2SJ972HT94DQ73CAT4%2CSKT5HKQ653D94CK76%2CSQHJDAT852CQJ9853%2C|rh||ah|Board%2020|sv|b|mb|1H|mb|2N|mb|3C|mb|d|mb|p|mb|p|mb|4H|mb|p|mb|p|mb|p|pc|CQ|pc|C2|pc|CA|pc|C7|pc|CT|pc|C6|pc|C3|pc|H2|pc|H7|pc|H4|pc|HQ|pc|HJ|pc|H3|pc|C5|pc|HA|pc|H9|pc|H8|pc|HT|pc|HK|pc|C8|pc|D9|pc|D5|pc|DK|pc|D3|pc|S3|pc|S2|pc|ST|pc|SQ|mc|10|zz|-3.85|pg||</LIN_DATA>
+                    <NS_CROSS_IMP_POINTS>-2.90</NS_CROSS_IMP_POINTS>
+                    <EW_CROSS_IMP_POINTS>2.90</EW_CROSS_IMP_POINTS>
+                    <LIN_DATA>qx||pn|Lisa%20Li%23P030851%2CXiaoqian%20Wang%23%2CDawei%20Qi%23%2CXiong%20Yi%239461698|st||md|2SJ972HT94DQ73CAT4%2CSKT5HKQ653D94CK76%2CSQHJDAT852CQJ9853%2C|rh||ah|Board%2020|sv|b|mb|1H|mb|2N|mb|3C|mb|d|mb|p|mb|p|mb|4H|mb|p|mb|p|mb|p|pc|CQ|pc|C2|pc|CA|pc|C7|pc|CT|pc|C6|pc|C3|pc|H2|pc|H7|pc|H4|pc|HQ|pc|HJ|pc|H3|pc|C5|pc|HA|pc|H9|pc|H8|pc|HT|pc|HK|pc|C8|pc|D9|pc|D5|pc|DK|pc|D3|pc|S3|pc|S2|pc|ST|pc|SQ|mc|10|zz|-2.90|pg||</LIN_DATA>
                 </TRAVELLER_LINE>
                 <TRAVELLER_LINE>
                     <DIRECTION>EW</DIRECTION>
@@ -10255,9 +10398,9 @@
                     <LEAD>SA</LEAD>
                     <TRICKS>5</TRICKS>
                     <SCORE>-1700</SCORE>
-                    <NS_CROSS_IMP_POINTS>-15.46</NS_CROSS_IMP_POINTS>
-                    <EW_CROSS_IMP_POINTS>15.46</EW_CROSS_IMP_POINTS>
-                    <LIN_DATA>qx||pn|Fangjun%20Zhou%23%2CCindy%20Hong%231438875%2CChen%20Zhou%23%2CFengming%20Chen%239440569|st||md|2SJ972HT94DQ73CAT4%2CSKT5HKQ653D94CK76%2CSQHJDAT852CQJ9853%2C|rh||ah|Board%2020|sv|b|mb|1H|mb|2N|an|%20%2A%20mm%20%5B0%3A08%5D|mb|3C|an|LR%20for%20H|mb|d|mb|3H|mb|p|mb|4H|mb|p|mb|p|mb|5C|mb|d|mb|p|mb|p|mb|p|pc|SA|pc|S2|pc|S5|pc|SQ|pc|HA|pc|H4|pc|H6|pc|HJ|pc|S4|pc|S9|pc|ST|pc|C3|pc|CQ|pc|C2|pc|C4|pc|CK|pc|HK|pc|C8|pc|H8|pc|H9|pc|C5|pc|S3|pc|CA|pc|C6|pc|DQ|pc|D4|pc|D2|pc|DK|pc|H7|pc|HT|pc|HQ|pc|CJ|pc|C9|pc|S6|pc|CT|pc|C7|pc|D3|pc|D9|pc|DT|pc|DJ|pc|H2|mc|5|zz|-15.46|pg||</LIN_DATA>
+                    <NS_CROSS_IMP_POINTS>-15.16</NS_CROSS_IMP_POINTS>
+                    <EW_CROSS_IMP_POINTS>15.16</EW_CROSS_IMP_POINTS>
+                    <LIN_DATA>qx||pn|Fangjun%20Zhou%23%2CCindy%20Hong%231438875%2CChen%20Zhou%23%2CFengming%20Chen%239440569|st||md|2SJ972HT94DQ73CAT4%2CSKT5HKQ653D94CK76%2CSQHJDAT852CQJ9853%2C|rh||ah|Board%2020|sv|b|mb|1H|mb|2N|an|%20%2A%20mm%20%5B0%3A08%5D|mb|3C|an|LR%20for%20H|mb|d|mb|3H|mb|p|mb|4H|mb|p|mb|p|mb|5C|mb|d|mb|p|mb|p|mb|p|pc|SA|pc|S2|pc|S5|pc|SQ|pc|HA|pc|H4|pc|H6|pc|HJ|pc|S4|pc|S9|pc|ST|pc|C3|pc|CQ|pc|C2|pc|C4|pc|CK|pc|HK|pc|C8|pc|H8|pc|H9|pc|C5|pc|S3|pc|CA|pc|C6|pc|DQ|pc|D4|pc|D2|pc|DK|pc|H7|pc|HT|pc|HQ|pc|CJ|pc|C9|pc|S6|pc|CT|pc|C7|pc|D3|pc|D9|pc|DT|pc|DJ|pc|H2|mc|5|zz|-15.16|pg||</LIN_DATA>
                 </TRAVELLER_LINE>
             </BOARD>
         </MATCH>
@@ -10788,9 +10931,9 @@
                     <LEAD>DQ</LEAD>
                     <TRICKS>7</TRICKS>
                     <SCORE>50</SCORE>
-                    <NS_CROSS_IMP_POINTS>2.21</NS_CROSS_IMP_POINTS>
-                    <EW_CROSS_IMP_POINTS>-2.21</EW_CROSS_IMP_POINTS>
-                    <LIN_DATA>qx||pn|Luming%20Tong%23%2CEdward%20Chi%23%2CYanjie%20Chai%23%2CJinglong%20Liu%23|st||md|4SAJHJ8DQJT64CQ984%2CSQT62HT96DK875CJT%2CSK8743HK52DA2C762%2C|rh||ah|Board%2018|sv|n|mb|1H|mb|p|mb|1S|mb|p|mb|2C|mb|p|mb|2H|mb|p|mb|p|mb|p|pc|DQ|pc|DK|pc|DA|pc|D3|pc|D2|pc|D9|pc|DT|pc|D5|pc|SA|pc|S2|pc|S8|pc|S5|pc|SJ|pc|SQ|pc|SK|pc|S9|pc|S7|pc|C3|pc|H8|pc|S6|pc|C4|pc|CJ|pc|C2|pc|C5|pc|H6|pc|H2|pc|HQ|pc|HJ|pc|HA|pc|D4|pc|H9|pc|H5|pc|H3|pc|C8|pc|HT|pc|HK|pc|C7|pc|CK|pc|C9|pc|CT|pc|CA|pc|CQ|pc|D7|pc|C6|pc|H7|pc|D6|pc|D8|pc|S3|pc|H4|pc|DJ|pc|ST|pc|S4|mc|7|zz|2.21|pg||</LIN_DATA>
+                    <NS_CROSS_IMP_POINTS>2.19</NS_CROSS_IMP_POINTS>
+                    <EW_CROSS_IMP_POINTS>-2.19</EW_CROSS_IMP_POINTS>
+                    <LIN_DATA>qx||pn|Luming%20Tong%23%2CEdward%20Chi%23%2CYanjie%20Chai%23%2CJinglong%20Liu%23|st||md|4SAJHJ8DQJT64CQ984%2CSQT62HT96DK875CJT%2CSK8743HK52DA2C762%2C|rh||ah|Board%2018|sv|n|mb|1H|mb|p|mb|1S|mb|p|mb|2C|mb|p|mb|2H|mb|p|mb|p|mb|p|pc|DQ|pc|DK|pc|DA|pc|D3|pc|D2|pc|D9|pc|DT|pc|D5|pc|SA|pc|S2|pc|S8|pc|S5|pc|SJ|pc|SQ|pc|SK|pc|S9|pc|S7|pc|C3|pc|H8|pc|S6|pc|C4|pc|CJ|pc|C2|pc|C5|pc|H6|pc|H2|pc|HQ|pc|HJ|pc|HA|pc|D4|pc|H9|pc|H5|pc|H3|pc|C8|pc|HT|pc|HK|pc|C7|pc|CK|pc|C9|pc|CT|pc|CA|pc|CQ|pc|D7|pc|C6|pc|H7|pc|D6|pc|D8|pc|S3|pc|H4|pc|DJ|pc|ST|pc|S4|mc|7|zz|2.19|pg||</LIN_DATA>
                 </TRAVELLER_LINE>
                 <TRAVELLER_LINE>
                     <DIRECTION>EW</DIRECTION>
@@ -10801,9 +10944,9 @@
                     <LEAD>SA</LEAD>
                     <TRICKS>8</TRICKS>
                     <SCORE>50</SCORE>
-                    <NS_CROSS_IMP_POINTS>2.21</NS_CROSS_IMP_POINTS>
-                    <EW_CROSS_IMP_POINTS>-2.21</EW_CROSS_IMP_POINTS>
-                    <LIN_DATA>qx||pn|Gary%20Jiang%23%2CTong%20Chen%2399%2CJun%20Fan%23%2CHenry%20Cao%23|st||md|4SAJHJ8DQJT64CQ984%2CSQT62HT96DK875CJT%2CSK8743HK52DA2C762%2C|rh||ah|Board%2018|sv|n|mb|1H|mb|2D|mb|2H|mb|2S|mb|p|mb|p|mb|3H|mb|p|mb|p|mb|p|pc|SA|pc|S2|pc|S3|pc|S5|pc|SJ|pc|SQ|pc|SK|pc|S9|pc|S4|pc|D3|pc|H8|pc|S6|pc|DQ|pc|D5|pc|D2|pc|D9|pc|C4|pc|CJ|pc|C2|pc|C3|pc|H6|pc|H2|pc|HA|pc|HJ|pc|CA|pc|C8|pc|CT|pc|C6|pc|C5|pc|C9|pc|H9|pc|C7|pc|HT|pc|H5|pc|H3|pc|DJ|pc|D7|pc|DA|pc|H7|pc|D4|pc|HQ|pc|CQ|pc|D8|pc|HK|pc|S8|pc|H4|pc|D6|pc|ST|pc|CK|pc|DT|pc|DK|pc|S7|mc|8|zz|2.21|pg||</LIN_DATA>
+                    <NS_CROSS_IMP_POINTS>2.19</NS_CROSS_IMP_POINTS>
+                    <EW_CROSS_IMP_POINTS>-2.19</EW_CROSS_IMP_POINTS>
+                    <LIN_DATA>qx||pn|Gary%20Jiang%23%2CTong%20Chen%2399%2CJun%20Fan%23%2CHenry%20Cao%23|st||md|4SAJHJ8DQJT64CQ984%2CSQT62HT96DK875CJT%2CSK8743HK52DA2C762%2C|rh||ah|Board%2018|sv|n|mb|1H|mb|2D|mb|2H|mb|2S|mb|p|mb|p|mb|3H|mb|p|mb|p|mb|p|pc|SA|pc|S2|pc|S3|pc|S5|pc|SJ|pc|SQ|pc|SK|pc|S9|pc|S4|pc|D3|pc|H8|pc|S6|pc|DQ|pc|D5|pc|D2|pc|D9|pc|C4|pc|CJ|pc|C2|pc|C3|pc|H6|pc|H2|pc|HA|pc|HJ|pc|CA|pc|C8|pc|CT|pc|C6|pc|C5|pc|C9|pc|H9|pc|C7|pc|HT|pc|H5|pc|H3|pc|DJ|pc|D7|pc|DA|pc|H7|pc|D4|pc|HQ|pc|CQ|pc|D8|pc|HK|pc|S8|pc|H4|pc|D6|pc|ST|pc|CK|pc|DT|pc|DK|pc|S7|mc|8|zz|2.19|pg||</LIN_DATA>
                 </TRAVELLER_LINE>
             </BOARD>
             <BOARD>
@@ -10818,9 +10961,9 @@
                     <LEAD>S10</LEAD>
                     <TRICKS>9</TRICKS>
                     <SCORE>110</SCORE>
-                    <NS_CROSS_IMP_POINTS>2.78</NS_CROSS_IMP_POINTS>
-                    <EW_CROSS_IMP_POINTS>-2.78</EW_CROSS_IMP_POINTS>
-                    <LIN_DATA>qx||pn|Luming%20Tong%23%2CEdward%20Chi%23%2CYanjie%20Chai%23%2CJinglong%20Liu%23|st||md|1SK4HT9652DAKCT854%2CSA72HQJ84DQ8CJ963%2CSQJ83HA7D975432CK%2C|rh||ah|Board%2019|sv|e|mb|p|mb|p|mb|2D|mb|p|mb|p|mb|p|pc|ST|pc|S4|pc|SA|pc|S3|pc|HQ|pc|HA|pc|H3|pc|H2|pc|D2|pc|D6|pc|DA|pc|D8|pc|DK|pc|DQ|pc|D3|pc|DT|pc|SK|pc|S2|pc|S8|pc|S5|pc|CT|pc|CJ|pc|CK|pc|CA|pc|DJ|pc|H5|pc|S7|pc|D4|pc|S9|pc|C4|pc|H4|pc|SJ|mc|9|zz|2.78|pg||</LIN_DATA>
+                    <NS_CROSS_IMP_POINTS>2.55</NS_CROSS_IMP_POINTS>
+                    <EW_CROSS_IMP_POINTS>-2.55</EW_CROSS_IMP_POINTS>
+                    <LIN_DATA>qx||pn|Luming%20Tong%23%2CEdward%20Chi%23%2CYanjie%20Chai%23%2CJinglong%20Liu%23|st||md|1SK4HT9652DAKCT854%2CSA72HQJ84DQ8CJ963%2CSQJ83HA7D975432CK%2C|rh||ah|Board%2019|sv|e|mb|p|mb|p|mb|2D|mb|p|mb|p|mb|p|pc|ST|pc|S4|pc|SA|pc|S3|pc|HQ|pc|HA|pc|H3|pc|H2|pc|D2|pc|D6|pc|DA|pc|D8|pc|DK|pc|DQ|pc|D3|pc|DT|pc|SK|pc|S2|pc|S8|pc|S5|pc|CT|pc|CJ|pc|CK|pc|CA|pc|DJ|pc|H5|pc|S7|pc|D4|pc|S9|pc|C4|pc|H4|pc|SJ|mc|9|zz|2.55|pg||</LIN_DATA>
                 </TRAVELLER_LINE>
                 <TRAVELLER_LINE>
                     <DIRECTION>EW</DIRECTION>
@@ -10831,9 +10974,9 @@
                     <LEAD>HA</LEAD>
                     <TRICKS>8</TRICKS>
                     <SCORE>-120</SCORE>
-                    <NS_CROSS_IMP_POINTS>-3.22</NS_CROSS_IMP_POINTS>
-                    <EW_CROSS_IMP_POINTS>3.22</EW_CROSS_IMP_POINTS>
-                    <LIN_DATA>qx||pn|Gary%20Jiang%23%2CTong%20Chen%2399%2CJun%20Fan%23%2CHenry%20Cao%23|st||md|1SK4HT9652DAKCT854%2CSA72HQJ84DQ8CJ963%2CSQJ83HA7D975432CK%2C|rh||ah|Board%2019|sv|e|mb|p|mb|p|mb|p|mb|1C|mb|1H|mb|1N|mb|p|mb|p|mb|p|pc|HA|pc|H3|pc|H2|pc|H4|pc|H7|pc|HK|pc|H5|pc|H8|pc|CA|pc|C4|pc|C3|pc|CK|pc|CQ|pc|C5|pc|C6|pc|D2|pc|C2|pc|C8|pc|C9|pc|D3|pc|CJ|pc|D4|pc|C7|pc|CT|pc|DQ|pc|D5|pc|D6|pc|DK|pc|HT|pc|HQ|pc|S3|pc|S5|pc|D8|pc|D7|pc|DT|pc|DA|pc|H9|pc|HJ|pc|D9|pc|S6|pc|SA|pc|S8|pc|S9|pc|S4|pc|S2|pc|SJ|pc|ST|pc|SK|pc|H6|pc|S7|pc|SQ|pc|DJ|mc|8|zz|-3.22|pg||</LIN_DATA>
+                    <NS_CROSS_IMP_POINTS>-3.42</NS_CROSS_IMP_POINTS>
+                    <EW_CROSS_IMP_POINTS>3.42</EW_CROSS_IMP_POINTS>
+                    <LIN_DATA>qx||pn|Gary%20Jiang%23%2CTong%20Chen%2399%2CJun%20Fan%23%2CHenry%20Cao%23|st||md|1SK4HT9652DAKCT854%2CSA72HQJ84DQ8CJ963%2CSQJ83HA7D975432CK%2C|rh||ah|Board%2019|sv|e|mb|p|mb|p|mb|p|mb|1C|mb|1H|mb|1N|mb|p|mb|p|mb|p|pc|HA|pc|H3|pc|H2|pc|H4|pc|H7|pc|HK|pc|H5|pc|H8|pc|CA|pc|C4|pc|C3|pc|CK|pc|CQ|pc|C5|pc|C6|pc|D2|pc|C2|pc|C8|pc|C9|pc|D3|pc|CJ|pc|D4|pc|C7|pc|CT|pc|DQ|pc|D5|pc|D6|pc|DK|pc|HT|pc|HQ|pc|S3|pc|S5|pc|D8|pc|D7|pc|DT|pc|DA|pc|H9|pc|HJ|pc|D9|pc|S6|pc|SA|pc|S8|pc|S9|pc|S4|pc|S2|pc|SJ|pc|ST|pc|SK|pc|H6|pc|S7|pc|SQ|pc|DJ|mc|8|zz|-3.42|pg||</LIN_DATA>
                 </TRAVELLER_LINE>
             </BOARD>
             <BOARD>
@@ -10848,9 +10991,9 @@
                     <LEAD>CQ</LEAD>
                     <TRICKS>10</TRICKS>
                     <SCORE>-620</SCORE>
-                    <NS_CROSS_IMP_POINTS>-3.85</NS_CROSS_IMP_POINTS>
-                    <EW_CROSS_IMP_POINTS>3.85</EW_CROSS_IMP_POINTS>
-                    <LIN_DATA>qx||pn|Luming%20Tong%23%2CEdward%20Chi%23%2CYanjie%20Chai%23%2CJinglong%20Liu%23|st||md|2SJ972HT94DQ73CAT4%2CSKT5HKQ653D94CK76%2CSQHJDAT852CQJ9853%2C|rh||ah|Board%2020|sv|b|mb|1H|mb|2N|mb|d|mb|p|mb|p|mb|3C|mb|4H|mb|p|mb|p|mb|p|pc|CQ|pc|C2|pc|CA|pc|C6|pc|CT|pc|CK|pc|C3|pc|D6|pc|HK|pc|HJ|pc|H2|pc|H4|pc|H3|pc|C8|pc|HA|pc|H9|pc|H7|pc|HT|pc|HQ|pc|D5|pc|SK|pc|SQ|pc|S3|pc|S2|pc|ST|pc|D2|pc|SA|pc|S7|pc|S4|pc|S9|pc|S5|pc|C5|pc|C4|pc|C7|pc|C9|pc|H8|pc|S6|pc|SJ|pc|H5|pc|D8|pc|D9|pc|DA|pc|DJ|pc|D3|pc|CJ|mc|10|zz|-3.85|pg||</LIN_DATA>
+                    <NS_CROSS_IMP_POINTS>-2.90</NS_CROSS_IMP_POINTS>
+                    <EW_CROSS_IMP_POINTS>2.90</EW_CROSS_IMP_POINTS>
+                    <LIN_DATA>qx||pn|Luming%20Tong%23%2CEdward%20Chi%23%2CYanjie%20Chai%23%2CJinglong%20Liu%23|st||md|2SJ972HT94DQ73CAT4%2CSKT5HKQ653D94CK76%2CSQHJDAT852CQJ9853%2C|rh||ah|Board%2020|sv|b|mb|1H|mb|2N|mb|d|mb|p|mb|p|mb|3C|mb|4H|mb|p|mb|p|mb|p|pc|CQ|pc|C2|pc|CA|pc|C6|pc|CT|pc|CK|pc|C3|pc|D6|pc|HK|pc|HJ|pc|H2|pc|H4|pc|H3|pc|C8|pc|HA|pc|H9|pc|H7|pc|HT|pc|HQ|pc|D5|pc|SK|pc|SQ|pc|S3|pc|S2|pc|ST|pc|D2|pc|SA|pc|S7|pc|S4|pc|S9|pc|S5|pc|C5|pc|C4|pc|C7|pc|C9|pc|H8|pc|S6|pc|SJ|pc|H5|pc|D8|pc|D9|pc|DA|pc|DJ|pc|D3|pc|CJ|mc|10|zz|-2.90|pg||</LIN_DATA>
                 </TRAVELLER_LINE>
                 <TRAVELLER_LINE>
                     <DIRECTION>EW</DIRECTION>
@@ -10861,9 +11004,9 @@
                     <LEAD>SA</LEAD>
                     <TRICKS>9</TRICKS>
                     <SCORE>-500</SCORE>
-                    <NS_CROSS_IMP_POINTS>-1.69</NS_CROSS_IMP_POINTS>
-                    <EW_CROSS_IMP_POINTS>1.69</EW_CROSS_IMP_POINTS>
-                    <LIN_DATA>qx||pn|Gary%20Jiang%23%2CTong%20Chen%2399%2CJun%20Fan%23%2CHenry%20Cao%23|st||md|2SJ972HT94DQ73CAT4%2CSKT5HKQ653D94CK76%2CSQHJDAT852CQJ9853%2C|rh||ah|Board%2020|sv|b|mb|p|mb|p|mb|1S|mb|p|mb|2C|an|%20%2A%20Drury%20%5B0%3A08%5D|mb|2D|mb|2S|mb|p|mb|3S|mb|4C|mb|4S|mb|5C|mb|d|mb|p|mb|p|mb|p|pc|SA|pc|S2|pc|S5|pc|SQ|pc|S3|pc|S9|pc|ST|pc|C3|pc|CQ|pc|C2|pc|C4|pc|CK|pc|HK|pc|HJ|pc|H2|pc|H4|pc|H3|pc|C8|pc|H7|pc|H9|pc|C5|pc|S4|pc|CT|pc|C6|pc|CA|pc|C7|pc|C9|pc|S6|pc|D3|pc|D4|pc|DA|pc|D6|pc|D2|pc|DK|pc|D7|pc|D9|pc|DJ|pc|DQ|pc|H5|pc|D5|pc|HT|pc|H6|pc|CJ|pc|H8|pc|DT|pc|S8|pc|S7|pc|HQ|pc|D8|pc|HA|pc|SJ|pc|SK|mc|9|zz|-1.69|pg||</LIN_DATA>
+                    <NS_CROSS_IMP_POINTS>-0.65</NS_CROSS_IMP_POINTS>
+                    <EW_CROSS_IMP_POINTS>0.65</EW_CROSS_IMP_POINTS>
+                    <LIN_DATA>qx||pn|Gary%20Jiang%23%2CTong%20Chen%2399%2CJun%20Fan%23%2CHenry%20Cao%23|st||md|2SJ972HT94DQ73CAT4%2CSKT5HKQ653D94CK76%2CSQHJDAT852CQJ9853%2C|rh||ah|Board%2020|sv|b|mb|p|mb|p|mb|1S|mb|p|mb|2C|an|%20%2A%20Drury%20%5B0%3A08%5D|mb|2D|mb|2S|mb|p|mb|3S|mb|4C|mb|4S|mb|5C|mb|d|mb|p|mb|p|mb|p|pc|SA|pc|S2|pc|S5|pc|SQ|pc|S3|pc|S9|pc|ST|pc|C3|pc|CQ|pc|C2|pc|C4|pc|CK|pc|HK|pc|HJ|pc|H2|pc|H4|pc|H3|pc|C8|pc|H7|pc|H9|pc|C5|pc|S4|pc|CT|pc|C6|pc|CA|pc|C7|pc|C9|pc|S6|pc|D3|pc|D4|pc|DA|pc|D6|pc|D2|pc|DK|pc|D7|pc|D9|pc|DJ|pc|DQ|pc|H5|pc|D5|pc|HT|pc|H6|pc|CJ|pc|H8|pc|DT|pc|S8|pc|S7|pc|HQ|pc|D8|pc|HA|pc|SJ|pc|SK|mc|9|zz|-0.65|pg||</LIN_DATA>
                 </TRAVELLER_LINE>
             </BOARD>
         </MATCH>

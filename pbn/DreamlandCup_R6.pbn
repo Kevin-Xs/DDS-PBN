@@ -35933,7 +35933,7 @@ C8 HT HK H3
 [Room "Closed"]
 [HomeTeam "Skibidi"]
 [VisitTeam "枫雪桥缘"]
-[ScoreIMP "NS 0 EW 0"]
+[ScoreIMP "NS 0 EW -0"]
 [DoubleDummyTricks "67677676776676566765"]
 [OptimumResultTable "Declarer;Denomination\2R;Result\2R"]
 N NT  6
@@ -36583,7 +36583,7 @@ DT ST S8 H7
 [Room "Closed"]
 [HomeTeam "乔家大院一队"]
 [VisitTeam "A Team"]
-[ScoreIMP "NS 0 EW 0"]
+[ScoreIMP "NS 0 EW -0"]
 [DoubleDummyTricks "67677676776676566765"]
 [OptimumResultTable "Declarer;Denomination\2R;Result\2R"]
 N NT  6
@@ -37283,6 +37283,136 @@ D6 H9 H5 H4
 [Event "2026 Dreamland Cup"]
 [Site "RealBridge"]
 [Date "2026.12.08"]
+[Board "18"]
+[West "David Deng#"]
+[North "Genie Thai May#"]
+[East "Han Yi#"]
+[South "Leyi Chen#34303386"]
+[Dealer "E"]
+[Vulnerable "NS"]
+[Deal "N:K8743.K52.A2.762 95.AQ743.93.AK53 AJ.J8.QJT64.Q984 QT62.T96.K875.JT"]
+[Scoring "IMP"]
+[Round "1"]
+[Declarer "E"]
+[Contract "2H"]
+[Result "8"]
+[Score "NS -110"]
+[Table "30"]
+[Room "Open"]
+[HomeTeam "Skibidi"]
+[VisitTeam "枫雪桥缘"]
+[ScoreIMP "NS -0 EW 0"]
+[DoubleDummyTricks "67677676776676566765"]
+[OptimumResultTable "Declarer;Denomination\2R;Result\2R"]
+N NT  6
+N  S  7
+N  H  6
+N  D  7
+N  C  7
+S NT  6
+S  S  7
+S  H  6
+S  D  7
+S  C  7
+E NT  6
+E  S  6
+E  H  7
+E  D  6
+E  C  5
+W NT  6
+W  S  6
+W  H  7
+W  D  6
+W  C  5
+[OptimumScore "NS +80"]
+[Competition "Teams"]
+% RBDATA 7,173,15,67,143,53,29,79,368,51,30,17,312,33,94,110,7,185,18,34,6,77,46,39,17,79,15,14,6,16,13,15,6,55,58,381,27,111,417,35,12,14,239,8,15,7,235,27,10,19,72,40,147,50,16,19,150,21,116,9,90,16,201,8,10
+[Auction "E"]
+1H Pass 1S Pass 
+2C Pass 2H Pass 
+Pass Pass 
+[Play "S"]
+DQ D5 D2 D3 
+DJ D7 DA D9 
+HJ H6 H2 H3 
+SA S2 S3 S9 
+SJ S6 S4 S5 
+DT DK H5 H7 
+C4 CT C2 CA 
+C8 CJ C6 CK 
+C9 H9 C7 C3 
+D4 SQ S7 C5 
+H8 HT HK HA 
+D6 D8 S8 HQ 
+CQ ST SK H4 
+
+[Event "2026 Dreamland Cup"]
+[Site "RealBridge"]
+[Date "2026.12.08"]
+[Board "18"]
+[West "Tiger Hu#"]
+[North "David Dou#David"]
+[East "Qian Ren#"]
+[South "Wensheng Wang#"]
+[Dealer "E"]
+[Vulnerable "NS"]
+[Deal "N:K8743.K52.A2.762 95.AQ743.93.AK53 AJ.J8.QJT64.Q984 QT62.T96.K875.JT"]
+[Scoring "IMP"]
+[Round "1"]
+[Declarer "E"]
+[Contract "3H"]
+[Result "8"]
+[Score "NS 50"]
+[Table "10"]
+[Room "Open"]
+[HomeTeam "乔家大院一队"]
+[VisitTeam "A Team"]
+[ScoreIMP "NS -0 EW 0"]
+[DoubleDummyTricks "67677676776676566765"]
+[OptimumResultTable "Declarer;Denomination\2R;Result\2R"]
+N NT  6
+N  S  7
+N  H  6
+N  D  7
+N  C  7
+S NT  6
+S  S  7
+S  H  6
+S  D  7
+S  C  7
+E NT  6
+E  S  6
+E  H  7
+E  D  6
+E  C  5
+W NT  6
+W  S  6
+W  H  7
+W  D  6
+W  C  5
+[OptimumScore "NS +80"]
+[Competition "Teams"]
+% RBDATA 12,160,7,78,390,143,76,322,70,48,54,94,38,25,28,35,61,35,23,1686,37,24,19,113,37,46,13,25,32,12,8,17,19,26,12,149,32,58,19,16,23,21,20,348,79,20,16,16,17,11,10,26,24,12,8
+[Auction "E"]
+1H Pass 2H Pass 
+Pass 3D Pass Pass 
+3H Pass Pass Pass 
+[Play "S"]
+DQ D5 D2 D3 
+DJ D7 DA D9 
+C9 CT C7 CA 
+C4 CJ C2 CK 
+C8 H6 C6 C3 
+D4 DK H2 H3 
+CQ H9 HK C5 
+H8 HT H5 HQ 
+HJ S2 S3 HA 
+D6 S6 S4 H7 
+*
+
+[Event "2026 Dreamland Cup"]
+[Site "RealBridge"]
+[Date "2026.12.08"]
 [Board "19"]
 [West "Zhunan Li#"]
 [North "Alvin Wang#"]
@@ -37826,7 +37956,7 @@ CQ CT CJ H7
 [Room "Closed"]
 [HomeTeam "Skibidi"]
 [VisitTeam "枫雪桥缘"]
-[ScoreIMP "NS 0 EW 0"]
+[ScoreIMP "NS -7 EW 7"]
 [DoubleDummyTricks "56584565848775887758"]
 [OptimumResultTable "Declarer;Denomination\2R;Result\2R"]
 N NT  5
@@ -38091,7 +38221,7 @@ HK C8 HJ H7
 [Room "Closed"]
 [HomeTeam "上海老克勒"]
 [VisitTeam "茶馆聚朋友"]
-[ScoreIMP "NS 0 EW 0"]
+[ScoreIMP "NS 2 EW -2"]
 [DoubleDummyTricks "56584565848775887758"]
 [OptimumResultTable "Declarer;Denomination\2R;Result\2R"]
 N NT  5
@@ -38341,7 +38471,7 @@ C7 CT DQ D7
 [Room "Closed"]
 [HomeTeam "乔家大院一队"]
 [VisitTeam "A Team"]
-[ScoreIMP "NS 0 EW 0"]
+[ScoreIMP "NS -3 EW 3"]
 [DoubleDummyTricks "56584565848775887758"]
 [OptimumResultTable "Declarer;Denomination\2R;Result\2R"]
 N NT  5
@@ -38784,7 +38914,7 @@ Pass Pass Pass Pass
 [Room "Closed"]
 [HomeTeam "巷里林泉"]
 [VisitTeam "六尺巷"]
-[ScoreIMP "NS 0 EW 0"]
+[ScoreIMP "NS -5 EW 5"]
 [DoubleDummyTricks "56584565848775887758"]
 [OptimumResultTable "Declarer;Denomination\2R;Result\2R"]
 N NT  5
@@ -38958,6 +39088,268 @@ H3 H5 H4 HA
 HK H6 H8 H7 
 DJ H9 HJ D7 
 C7 HT HQ D9 
+
+[Event "2026 Dreamland Cup"]
+[Site "RealBridge"]
+[Date "2026.12.08"]
+[Board "19"]
+[West "Shu Yang#"]
+[North "Qing Wang#"]
+[East "Zhang Xing Hua#"]
+[South "Frank Wang#"]
+[Dealer "S"]
+[Vulnerable "EW"]
+[Deal "N:QJ83.A7.975432.K T965.K3.JT6.AQ72 K4.T9652.AK.T854 A72.QJ84.Q8.J963"]
+[Scoring "IMP"]
+[Round "1"]
+[Declarer "N"]
+[Contract "2S"]
+[Result "9"]
+[Score "NS 140"]
+[Table "26"]
+[Room "Open"]
+[HomeTeam "巷里林泉"]
+[VisitTeam "六尺巷"]
+[ScoreIMP "NS 5 EW -5"]
+[DoubleDummyTricks "56584565848775887758"]
+[OptimumResultTable "Declarer;Denomination\2R;Result\2R"]
+N NT  5
+N  S  6
+N  H  5
+N  D  8
+N  C  4
+S NT  5
+S  S  6
+S  H  5
+S  D  8
+S  C  4
+E NT  8
+E  S  7
+E  H  7
+E  D  5
+E  C  8
+W NT  8
+W  S  7
+W  H  7
+W  D  5
+W  C  8
+[OptimumScore "NS -100"]
+[Competition "Teams"]
+% RBDATA 8,51,9,51,60,129,164,60,251,75,62,170,38,26,110,260,35,64,23,22,32,27,13,21,7,14,16,61,36,17,19,144,24,24,27,159,26,18,22,24,34,18,20,18,25,18,20,29,179,19,19,22,38,17,14,20,20,10,11,20,18,8,11,11,17,11,11
+[Auction "S"]
+Pass Pass 1S Pass 
+1NT Pass 2D Pass 
+2S Pass Pass Pass 
+[Play "E"]
+C2 C4 C6 CK 
+D6 DK D8 D2 
+DT DA DQ D3 
+C7 C5 C3 S3 
+DJ SK SA D4 
+CQ C8 C9 S8 
+S5 S4 S2 SQ 
+S6 H2 S7 SJ 
+H3 H5 H4 D5 
+S9 CT CJ D7 
+ST H6 H8 H7 
+CA H9 HJ D9 
+HK HT HQ HA 
+
+[Event "2026 Dreamland Cup"]
+[Site "RealBridge"]
+[Date "2026.12.08"]
+[Board "19"]
+[West "Kevin Xyou#"]
+[North "Frank Feng#"]
+[East "Xinshan Zhao#"]
+[South "Jason Ji#"]
+[Dealer "S"]
+[Vulnerable "EW"]
+[Deal "N:QJ83.A7.975432.K T965.K3.JT6.AQ72 K4.T9652.AK.T854 A72.QJ84.Q8.J963"]
+[Scoring "IMP"]
+[Round "1"]
+[Declarer "S"]
+[Contract "1NT"]
+[Result "6"]
+[Score "NS -50"]
+[Table "29"]
+[Room "Open"]
+[HomeTeam "上海老克勒"]
+[VisitTeam "茶馆聚朋友"]
+[ScoreIMP "NS -2 EW 2"]
+[DoubleDummyTricks "56584565848775887758"]
+[OptimumResultTable "Declarer;Denomination\2R;Result\2R"]
+N NT  5
+N  S  6
+N  H  5
+N  D  8
+N  C  4
+S NT  5
+S  S  6
+S  H  5
+S  D  8
+S  C  4
+E NT  8
+E  S  7
+E  H  7
+E  D  5
+E  C  8
+W NT  8
+W  S  7
+W  H  7
+W  D  5
+W  C  8
+[OptimumScore "NS -100"]
+[Competition "Teams"]
+% RBDATA 4,172,3,148,263,97,91,82,44,28,75,236,97,58,80,92,192,198,63,43,110,48,179,1083,59,28,39,40,24,9,18,23,14,20,11,78,77,20,99,78,46,21,18,20,14,9,17,33,13,34,75,41,15,16,21,19,16,14,8,26,16,11,8,7,9,5,8
+[Auction "S"]
+Pass Pass 1D Pass 
+1H Pass 1S Pass 
+1NT Pass Pass Pass 
+[Play "W"]
+C3 CK CA C4 
+C9 D2 C2 C8 
+S2 S3 S9 SK 
+D8 D3 D6 DA 
+DQ D4 DT DK 
+SA S8 S6 S4 
+HQ HA H3 H2 
+S7 SQ S5 H5 
+H8 SJ ST H6 
+C6 D9 DJ HT 
+H4 H7 HK H9 
+CJ D5 C7 C5 
+HJ D7 CQ CT 
+
+[Event "2026 Dreamland Cup"]
+[Site "RealBridge"]
+[Date "2026.12.08"]
+[Board "19"]
+[West "David Deng#"]
+[North "Genie Thai May#"]
+[East "Han Yi#"]
+[South "Leyi Chen#34303386"]
+[Dealer "S"]
+[Vulnerable "EW"]
+[Deal "N:QJ83.A7.975432.K T965.K3.JT6.AQ72 K4.T9652.AK.T854 A72.QJ84.Q8.J963"]
+[Scoring "IMP"]
+[Round "1"]
+[Declarer "N"]
+[Contract "2D"]
+[Result "9"]
+[Score "NS 110"]
+[Table "30"]
+[Room "Open"]
+[HomeTeam "Skibidi"]
+[VisitTeam "枫雪桥缘"]
+[ScoreIMP "NS 7 EW -7"]
+[DoubleDummyTricks "56584565848775887758"]
+[OptimumResultTable "Declarer;Denomination\2R;Result\2R"]
+N NT  5
+N  S  6
+N  H  5
+N  D  8
+N  C  4
+S NT  5
+S  S  6
+S  H  5
+S  D  8
+S  C  4
+E NT  8
+E  S  7
+E  H  7
+E  D  5
+E  C  8
+W NT  8
+W  S  7
+W  H  7
+W  D  5
+W  C  8
+[OptimumScore "NS -100"]
+[Competition "Teams"]
+% RBDATA 6,173,15,208,103,50,39,258,73,53,37,433,78,96,36,309,48,163,43,58,15,147,27,12,32,90,75,174,24,59,38,85,15,115,98,37,11,262,31,15,11,6,19,6,30,9,10,5,19
+[Auction "S"]
+Pass Pass 1D Pass 
+1H Pass 1S Pass 
+1NT Pass 2D Pass 
+Pass Pass 
+[Play "E"]
+H3 H2 H8 HA 
+HK H5 H4 H7 
+S5 S4 SA S8 
+C2 H6 HJ CK 
+DT H9 HQ D9 
+S6 SK S2 S3 
+D6 DK D8 D2 
+DJ DA DQ D3 
+*
+
+[Event "2026 Dreamland Cup"]
+[Site "RealBridge"]
+[Date "2026.12.08"]
+[Board "19"]
+[West "Tiger Hu#"]
+[North "David Dou#David"]
+[East "Qian Ren#"]
+[South "Wensheng Wang#"]
+[Dealer "S"]
+[Vulnerable "EW"]
+[Deal "N:QJ83.A7.975432.K T965.K3.JT6.AQ72 K4.T9652.AK.T854 A72.QJ84.Q8.J963"]
+[Scoring "IMP"]
+[Round "1"]
+[Declarer "N"]
+[Contract "2D"]
+[Result "8"]
+[Score "NS 90"]
+[Table "10"]
+[Room "Open"]
+[HomeTeam "乔家大院一队"]
+[VisitTeam "A Team"]
+[ScoreIMP "NS 3 EW -3"]
+[DoubleDummyTricks "56584565848775887758"]
+[OptimumResultTable "Declarer;Denomination\2R;Result\2R"]
+N NT  5
+N  S  6
+N  H  5
+N  D  8
+N  C  4
+S NT  5
+S  S  6
+S  H  5
+S  D  8
+S  C  4
+E NT  8
+E  S  7
+E  H  7
+E  D  5
+E  C  8
+W NT  8
+W  S  7
+W  H  7
+W  D  5
+W  C  8
+[OptimumScore "NS -100"]
+[Competition "Teams"]
+% RBDATA 6,160,7,128,56,142,46,315,36,52,25,52,34,41,18,249,42,278,63,38,9,68,44,8,7,16,63,8,7,44,38,11,9,53,17,9,16,19,28,60,9,114,24,13,14,14,30,11,36,21,16,11,174,159,22,9,11,14,24,7,20,11,13,10,7,8,12,42,8
+[Auction "S"]
+Pass Pass 1D Pass 
+1H Pass 1S Pass 
+1NT Pass 2D Pass 
+Pass Pass 
+[Play "E"]
+DJ DK D8 D2 
+D6 DA DQ D3 
+S5 SK SA S3 
+H3 H2 HQ HA 
+HK H5 H4 H7 
+DT C4 H8 D7 
+ST S4 S2 SQ 
+C2 H6 C3 D5 
+C7 H9 C6 D9 
+CA C5 C9 CK 
+CQ C8 CJ D4 
+S6 HT S7 SJ 
+S9 CT HJ S8 
 
 [Event "2026 Dreamland Cup"]
 [Site "RealBridge"]
@@ -39241,7 +39633,7 @@ CT H6 CQ H7
 [Room "Closed"]
 [HomeTeam "安徽二队"]
 [VisitTeam "休城十月天"]
-[ScoreIMP "NS 0 EW 0"]
+[ScoreIMP "NS 0 EW -0"]
 [DoubleDummyTricks "33278332789ab449ab44"]
 [OptimumResultTable "Declarer;Denomination\2R;Result\2R"]
 N NT  3
@@ -39564,7 +39956,7 @@ D8 S6 SJ H5
 [Room "Closed"]
 [HomeTeam "Skibidi"]
 [VisitTeam "枫雪桥缘"]
-[ScoreIMP "NS 0 EW 0"]
+[ScoreIMP "NS 8 EW -8"]
 [DoubleDummyTricks "33278332789ab449ab44"]
 [OptimumResultTable "Declarer;Denomination\2R;Result\2R"]
 N NT  3
@@ -39828,7 +40220,7 @@ S7 ST C8 S6
 [Room "Closed"]
 [HomeTeam "上海老克勒"]
 [VisitTeam "茶馆聚朋友"]
-[ScoreIMP "NS 0 EW 0"]
+[ScoreIMP "NS 10 EW -10"]
 [DoubleDummyTricks "33278332789ab449ab44"]
 [OptimumResultTable "Declarer;Denomination\2R;Result\2R"]
 N NT  3
@@ -40148,7 +40540,7 @@ HA SJ SK D8
 [Room "Closed"]
 [HomeTeam "乔家大院一队"]
 [VisitTeam "A Team"]
-[ScoreIMP "NS 0 EW 0"]
+[ScoreIMP "NS 0 EW -0"]
 [DoubleDummyTricks "33278332789ab449ab44"]
 [OptimumResultTable "Declarer;Denomination\2R;Result\2R"]
 N NT  3
@@ -40537,7 +40929,7 @@ DA D6 D7 H6
 [Room "Closed"]
 [HomeTeam "巷里林泉"]
 [VisitTeam "六尺巷"]
-[ScoreIMP "NS 0 EW 0"]
+[ScoreIMP "NS 0 EW -0"]
 [DoubleDummyTricks "33278332789ab449ab44"]
 [OptimumResultTable "Declarer;Denomination\2R;Result\2R"]
 N NT  3
@@ -40709,3 +41101,333 @@ D8 DJ DQ H5
 CJ H8 C4 C6 
 DT S8 SJ H6 
 CQ S6 CA CK 
+
+[Event "2026 Dreamland Cup"]
+[Site "RealBridge"]
+[Date "2026.12.08"]
+[Board "20"]
+[West "Hong Sun#9907807"]
+[North "Hao Wu#"]
+[East "Chih-Kuang Lee#5198755"]
+[South "Mike Zhang#"]
+[Dealer "W"]
+[Vulnerable "All"]
+[Deal "N:Q.J.AT852.QJ9853 A8643.A872.KJ6.2 J972.T94.Q73.AT4 KT5.KQ653.94.K76"]
+[Scoring "IMP"]
+[Round "1"]
+[Declarer "E"]
+[Contract "4S"]
+[Result "10"]
+[Score "NS -620"]
+[Table "18"]
+[Room "Open"]
+[HomeTeam "安徽二队"]
+[VisitTeam "休城十月天"]
+[ScoreIMP "NS -0 EW 0"]
+[DoubleDummyTricks "33278332789ab449ab44"]
+[OptimumResultTable "Declarer;Denomination\2R;Result\2R"]
+N NT  3
+N  S  3
+N  H  2
+N  D  7
+N  C  8
+S NT  3
+S  S  3
+S  H  2
+S  D  7
+S  C  8
+E NT  9
+E  S 10
+E  H 11
+E  D  4
+E  C  4
+W NT  9
+W  S 10
+W  H 11
+W  D  4
+W  C  4
+[OptimumScore "NS -650"]
+[Competition "Teams"]
+% RBDATA 18,34,5,170,145,66,41,254,53,205,50,198,93,518,105,20,56,161,544,31,30,139,35,35,18,73,11,12,16,607,138,20,7,743,28,13,12,24,29,8,11,14,15,22,13,19,28,21,14,42,21,7,63,7,17,5,8,9,30,7,71,6,24,6,18,7,4,9,11
+[Auction "W"]
+Pass Pass 1S Pass 
+2C =1= Pass 2D =2= Pass 
+2H 3C 4S Pass 
+Pass Pass 
+[Note "1:  * Drury [0:07]"]
+[Note "2: normal opening"]
+[Play "S"]
+HT H3 HJ HA 
+S2 S5 SQ SA 
+S7 ST D2 S3 
+H4 HK C3 H7 
+H9 HQ C5 H8 
+S9 H5 D5 H2 
+D3 D4 DA D6 
+D7 D9 DT DK 
+SJ SK D8 S4 
+C4 H6 C8 C2 
+CT C7 CQ S8 
+CA C6 C9 S6 
+DQ CK CJ DJ 
+
+[Event "2026 Dreamland Cup"]
+[Site "RealBridge"]
+[Date "2026.12.08"]
+[Board "20"]
+[West "Kevin Xyou#"]
+[North "Frank Feng#"]
+[East "Xinshan Zhao#"]
+[South "Jason Ji#"]
+[Dealer "W"]
+[Vulnerable "All"]
+[Deal "N:Q.J.AT852.QJ9853 A8643.A872.KJ6.2 J972.T94.Q73.AT4 KT5.KQ653.94.K76"]
+[Scoring "IMP"]
+[Round "1"]
+[Declarer "N"]
+[Contract "5CX"]
+[Result "7"]
+[Score "NS -1100"]
+[Table "29"]
+[Room "Open"]
+[HomeTeam "上海老克勒"]
+[VisitTeam "茶馆聚朋友"]
+[ScoreIMP "NS -10 EW 10"]
+[DoubleDummyTricks "33278332789ab449ab44"]
+[OptimumResultTable "Declarer;Denomination\2R;Result\2R"]
+N NT  3
+N  S  3
+N  H  2
+N  D  7
+N  C  8
+S NT  3
+S  S  3
+S  H  2
+S  D  7
+S  C  8
+E NT  9
+E  S 10
+E  H 11
+E  D  4
+E  C  4
+W NT  9
+W  S 10
+W  H 11
+W  D  4
+W  C  4
+[OptimumScore "NS -650"]
+[Competition "Teams"]
+% RBDATA 20,172,3,125,108,305,431,78,73,204,52,23,98,95,37,106,25,13,28,62,45,105,16,66,26,24,40,65,24,154,30,27,22,9,35,24,13,21,22,11,22,11,40,143,18,22,4,249,328,39,8,12,10,17,6
+[Auction "W"]
+1H 2NT =1= 3C =2= X 
+Pass Pass 4H Pass 
+Pass 5C Pass Pass 
+X Pass Pass Pass 
+[Note "1: minors"]
+[Note "2: limited or better "]
+[Play "E"]
+HA H4 H3 HJ 
+H2 H9 HQ C5 
+C2 CA C6 CQ 
+DJ D3 D4 DT 
+H8 HT HK C8 
+S3 C4 CK C9 
+S4 S2 SK SQ 
+DK D7 D9 D2 
+D6 DQ C7 D5 
+*
+
+[Event "2026 Dreamland Cup"]
+[Site "RealBridge"]
+[Date "2026.12.08"]
+[Board "20"]
+[West "Shu Yang#"]
+[North "Qing Wang#"]
+[East "Zhang Xing Hua#"]
+[South "Frank Wang#"]
+[Dealer "W"]
+[Vulnerable "All"]
+[Deal "N:Q.J.AT852.QJ9853 A8643.A872.KJ6.2 J972.T94.Q73.AT4 KT5.KQ653.94.K76"]
+[Scoring "IMP"]
+[Round "1"]
+[Declarer "W"]
+[Contract "4H"]
+[Result "10"]
+[Score "NS -620"]
+[Table "26"]
+[Room "Open"]
+[HomeTeam "巷里林泉"]
+[VisitTeam "六尺巷"]
+[ScoreIMP "NS -0 EW 0"]
+[DoubleDummyTricks "33278332789ab449ab44"]
+[OptimumResultTable "Declarer;Denomination\2R;Result\2R"]
+N NT  3
+N  S  3
+N  H  2
+N  D  7
+N  C  8
+S NT  3
+S  S  3
+S  H  2
+S  D  7
+S  C  8
+E NT  9
+E  S 10
+E  H 11
+E  D  4
+E  C  4
+W NT  9
+W  S 10
+W  H 11
+W  D  4
+W  C  4
+[OptimumScore "NS -650"]
+[Competition "Teams"]
+% RBDATA 17,51,9,192,48,390,429,39,33,36,484,35,34,137,22,23,23,160,20,36,19,138,20,26,12,841,28,106,30,117,24,34,25,94,450,30,10,34,24,37,19,83,29,9,13,11,27,13,11,8,24,15,17,8,19,25,11,8,17,9,10
+[Auction "W"]
+1H 2NT 4H Pass 
+Pass Pass 
+[Play "N"]
+SQ SA S2 S5 
+HJ H2 H4 HK 
+C8 HA H9 H3 
+C3 H7 HT HQ 
+D2 DJ DQ D4 
+CQ C2 CA C6 
+C9 H8 C4 C7 
+D5 S3 S7 ST 
+D8 S4 S9 SK 
+C5 D6 CT CK 
+DT S6 D3 H6 
+CJ S8 D7 H5 
+DA DK SJ D9 
+
+[Event "2026 Dreamland Cup"]
+[Site "RealBridge"]
+[Date "2026.12.08"]
+[Board "20"]
+[West "David Deng#"]
+[North "Genie Thai May#"]
+[East "Han Yi#"]
+[South "Leyi Chen#34303386"]
+[Dealer "W"]
+[Vulnerable "All"]
+[Deal "N:Q.J.AT852.QJ9853 A8643.A872.KJ6.2 J972.T94.Q73.AT4 KT5.KQ653.94.K76"]
+[Scoring "IMP"]
+[Round "1"]
+[Declarer "W"]
+[Contract "4H"]
+[Result "10"]
+[Score "NS -620"]
+[Table "30"]
+[Room "Open"]
+[HomeTeam "Skibidi"]
+[VisitTeam "枫雪桥缘"]
+[ScoreIMP "NS -8 EW 8"]
+[DoubleDummyTricks "33278332789ab449ab44"]
+[OptimumResultTable "Declarer;Denomination\2R;Result\2R"]
+N NT  3
+N  S  3
+N  H  2
+N  D  7
+N  C  8
+S NT  3
+S  S  3
+S  H  2
+S  D  7
+S  C  8
+E NT  9
+E  S 10
+E  H 11
+E  D  4
+E  C  4
+W NT  9
+W  S 10
+W  H 11
+W  D  4
+W  C  4
+[OptimumScore "NS -650"]
+[Competition "Teams"]
+% RBDATA 17,173,15,132,132,92,183,57,76,58,657,32,28,32,692,105,33,19,518,21,95,73,35,16,189,163,119,20,7,87,31,12,14,260,106,70,67,93,27,15,107,24,18,184,15,16,236,79,10,41,54,8,67
+[Auction "W"]
+Pass 1C X Pass 
+2H 3D 4H Pass 
+Pass Pass 
+[Play "N"]
+SQ SA S7 S5 
+HJ H2 H9 HK 
+C3 HA H4 H5 
+C5 C2 CA C6 
+D2 H7 HT HQ 
+C8 D6 C4 CK 
+DA DJ D3 D4 
+D5 DK D7 D9 
+C9 S3 S9 SK 
+D8 S4 SJ ST 
+*
+
+[Event "2026 Dreamland Cup"]
+[Site "RealBridge"]
+[Date "2026.12.08"]
+[Board "20"]
+[West "Tiger Hu#"]
+[North "David Dou#David"]
+[East "Qian Ren#"]
+[South "Wensheng Wang#"]
+[Dealer "W"]
+[Vulnerable "All"]
+[Deal "N:Q.J.AT852.QJ9853 A8643.A872.KJ6.2 J972.T94.Q73.AT4 KT5.KQ653.94.K76"]
+[Scoring "IMP"]
+[Round "1"]
+[Declarer "E"]
+[Contract "4H"]
+[Result "10"]
+[Score "NS -620"]
+[Table "10"]
+[Room "Open"]
+[HomeTeam "乔家大院一队"]
+[VisitTeam "A Team"]
+[ScoreIMP "NS -0 EW 0"]
+[DoubleDummyTricks "33278332789ab449ab44"]
+[OptimumResultTable "Declarer;Denomination\2R;Result\2R"]
+N NT  3
+N  S  3
+N  H  2
+N  D  7
+N  C  8
+S NT  3
+S  S  3
+S  H  2
+S  D  7
+S  C  8
+E NT  9
+E  S 10
+E  H 11
+E  D  4
+E  C  4
+W NT  9
+W  S 10
+W  H 11
+W  D  4
+W  C  4
+[OptimumScore "NS -650"]
+[Competition "Teams"]
+% RBDATA 17,160,7,86,72,71,364,37,105,46,115,36,65,18,83,68,189,32,105,834,61,19,21,73,24,14,19,17,32,8,14,31,48,17,15,130,60,55,27,16,728,35,25,62,29,23,11,17,118,33,12,12,32,11,7,14,31,7,30,18,15,8,10,9,9,18,8
+[Auction "W"]
+Pass 1C 1S Pass 
+2C 2D 2H Pass 
+4H Pass Pass Pass 
+[Play "S"]
+HT HQ HJ H2 
+H4 H3 C8 HA 
+H9 HK C3 H7 
+S2 SK SQ S3 
+D3 D4 DA D6 
+D7 D9 D2 DK 
+SJ S5 D5 S4 
+C4 C6 CJ C2 
+CT C7 C5 H8 
+DQ H5 D8 DJ 
+S7 H6 C9 S6 
+S9 ST CQ SA 
+CA CK DT S8 
