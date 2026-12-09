@@ -28,7 +28,7 @@
                 <TOTAL_SCORE>12.53</TOTAL_SCORE>
                 <CARRY_FORWARD>50.82</CARRY_FORWARD>
                 <ADJUSTMENT>0.00</ADJUSTMENT>
-                <PLACE>16</PLACE>
+                <PLACE>15</PLACE>
                 <PAIR>
                     <PAIR_NUMBER>1:6</PAIR_NUMBER>
                     <BOARDS_PLAYED>20</BOARDS_PLAYED>
@@ -65,10 +65,10 @@
                 </LABEL>
             </TEAM>
             <TEAM TEAM_ID="2" TEAM_NAME="茶馆聚朋友">
-                <TOTAL_SCORE>10.28</TOTAL_SCORE>
+                <TOTAL_SCORE>10.00</TOTAL_SCORE>
                 <CARRY_FORWARD>52.85</CARRY_FORWARD>
-                <ADJUSTMENT>0.00</ADJUSTMENT>
-                <PLACE>18</PLACE>
+                <ADJUSTMENT>-0.28</ADJUSTMENT>
+                <PLACE>17</PLACE>
                 <PAIR>
                     <PAIR_NUMBER>2:1</PAIR_NUMBER>
                     <BOARDS_PLAYED>20</BOARDS_PLAYED>
@@ -163,12 +163,12 @@
                     </PLAYER>
                 </PAIR>
                 <PAIR>
-                    <PAIR_NUMBER>4:7</PAIR_NUMBER>
+                    <PAIR_NUMBER>4:4</PAIR_NUMBER>
                     <BOARDS_PLAYED>20</BOARDS_PLAYED>
                     <PAIR_IMPS>-0.58</PAIR_IMPS>
                     <PLAYER>
                         <PLAYER_NAME>Candice Huang</PLAYER_NAME>
-                        <NATIONAL_ID_NUMBER></NATIONAL_ID_NUMBER>
+                        <NATIONAL_ID_NUMBER>209381</NATIONAL_ID_NUMBER>
                     </PLAYER>
                     <PLAYER>
                         <PLAYER_NAME>Michael Wang</PLAYER_NAME>
@@ -185,10 +185,10 @@
                 </LABEL>
             </TEAM>
             <TEAM TEAM_ID="5" TEAM_NAME="六尺巷">
-                <TOTAL_SCORE>5.61</TOTAL_SCORE>
+                <TOTAL_SCORE>3.92</TOTAL_SCORE>
                 <CARRY_FORWARD>41.80</CARRY_FORWARD>
-                <ADJUSTMENT>0.00</ADJUSTMENT>
-                <PLACE>26</PLACE>
+                <ADJUSTMENT>-1.69</ADJUSTMENT>
+                <PLACE>27</PLACE>
                 <PAIR>
                     <PAIR_NUMBER>5:1</PAIR_NUMBER>
                     <BOARDS_PLAYED>20</BOARDS_PLAYED>
@@ -228,7 +228,7 @@
                 <TOTAL_SCORE>14.39</TOTAL_SCORE>
                 <CARRY_FORWARD>57.89</CARRY_FORWARD>
                 <ADJUSTMENT>0.00</ADJUSTMENT>
-                <PLACE>5</PLACE>
+                <PLACE>6</PLACE>
                 <PAIR>
                     <PAIR_NUMBER>6:1</PAIR_NUMBER>
                     <BOARDS_PLAYED>20</BOARDS_PLAYED>
@@ -268,7 +268,7 @@
                 <TOTAL_SCORE>5.61</TOTAL_SCORE>
                 <CARRY_FORWARD>57.60</CARRY_FORWARD>
                 <ADJUSTMENT>0.00</ADJUSTMENT>
-                <PLACE>17</PLACE>
+                <PLACE>16</PLACE>
                 <PAIR>
                     <PAIR_NUMBER>7:4</PAIR_NUMBER>
                     <BOARDS_PLAYED>20</BOARDS_PLAYED>
@@ -505,10 +505,10 @@
                 </LABEL>
             </TEAM>
             <TEAM TEAM_ID="13" TEAM_NAME="RC 联队">
-                <TOTAL_SCORE>2.81</TOTAL_SCORE>
+                <TOTAL_SCORE>10.00</TOTAL_SCORE>
                 <CARRY_FORWARD>62.43</CARRY_FORWARD>
-                <ADJUSTMENT>0.00</ADJUSTMENT>
-                <PLACE>14</PLACE>
+                <ADJUSTMENT>7.19</ADJUSTMENT>
+                <PLACE>5</PLACE>
                 <PAIR>
                     <PAIR_NUMBER>13:1</PAIR_NUMBER>
                     <BOARDS_PLAYED>20</BOARDS_PLAYED>
@@ -545,10 +545,23 @@
                 </LABEL>
             </TEAM>
             <TEAM TEAM_ID="14" TEAM_NAME="老友">
-                <TOTAL_SCORE>9.18</TOTAL_SCORE>
+                <TOTAL_SCORE>10.00</TOTAL_SCORE>
                 <CARRY_FORWARD>77.96</CARRY_FORWARD>
-                <ADJUSTMENT>0.00</ADJUSTMENT>
+                <ADJUSTMENT>0.82</ADJUSTMENT>
                 <PLACE>1</PLACE>
+                <PAIR>
+                    <PAIR_NUMBER>14:1</PAIR_NUMBER>
+                    <BOARDS_PLAYED>20</BOARDS_PLAYED>
+                    <PAIR_IMPS>10.87</PAIR_IMPS>
+                    <PLAYER>
+                        <PLAYER_NAME>Sondra Blank</PLAYER_NAME>
+                        <NATIONAL_ID_NUMBER>4863267</NATIONAL_ID_NUMBER>
+                    </PLAYER>
+                    <PLAYER>
+                        <PLAYER_NAME>Yimei Cao</PLAYER_NAME>
+                        <NATIONAL_ID_NUMBER>2890038</NATIONAL_ID_NUMBER>
+                    </PLAYER>
+                </PAIR>
                 <PAIR>
                     <PAIR_NUMBER>14:2</PAIR_NUMBER>
                     <BOARDS_PLAYED>20</BOARDS_PLAYED>
@@ -562,19 +575,6 @@
                         <NATIONAL_ID_NUMBER></NATIONAL_ID_NUMBER>
                     </PLAYER>
                 </PAIR>
-                <PAIR>
-                    <PAIR_NUMBER>14:6</PAIR_NUMBER>
-                    <BOARDS_PLAYED>20</BOARDS_PLAYED>
-                    <PAIR_IMPS>10.87</PAIR_IMPS>
-                    <PLAYER>
-                        <PLAYER_NAME>Sondra Blank</PLAYER_NAME>
-                        <NATIONAL_ID_NUMBER>4863267</NATIONAL_ID_NUMBER>
-                    </PLAYER>
-                    <PLAYER>
-                        <PLAYER_NAME>Yimei Cao</PLAYER_NAME>
-                        <NATIONAL_ID_NUMBER>2890038</NATIONAL_ID_NUMBER>
-                    </PLAYER>
-                </PAIR>
                 <LABEL>
                     <NAME>Strat</NAME>
                     <VALUE>A</VALUE>
@@ -585,10 +585,10 @@
                 </LABEL>
             </TEAM>
             <TEAM TEAM_ID="15" TEAM_NAME="东方明珠">
-                <TOTAL_SCORE>8.66</TOTAL_SCORE>
+                <TOTAL_SCORE>10.00</TOTAL_SCORE>
                 <CARRY_FORWARD>60.55</CARRY_FORWARD>
-                <ADJUSTMENT>0.00</ADJUSTMENT>
-                <PLACE>8</PLACE>
+                <ADJUSTMENT>1.34</ADJUSTMENT>
+                <PLACE>7</PLACE>
                 <PAIR>
                     <PAIR_NUMBER>15:2</PAIR_NUMBER>
                     <BOARDS_PLAYED>20</BOARDS_PLAYED>
@@ -603,7 +603,7 @@
                     </PLAYER>
                 </PAIR>
                 <PAIR>
-                    <PAIR_NUMBER>15:8</PAIR_NUMBER>
+                    <PAIR_NUMBER>15:3</PAIR_NUMBER>
                     <BOARDS_PLAYED>20</BOARDS_PLAYED>
                     <PAIR_IMPS>-6.45</PAIR_IMPS>
                     <PLAYER>
@@ -628,7 +628,7 @@
                 <TOTAL_SCORE>11.08</TOTAL_SCORE>
                 <CARRY_FORWARD>57.10</CARRY_FORWARD>
                 <ADJUSTMENT>0.00</ADJUSTMENT>
-                <PLACE>9</PLACE>
+                <PLACE>10</PLACE>
                 <PAIR>
                     <PAIR_NUMBER>16:1</PAIR_NUMBER>
                     <BOARDS_PLAYED>20</BOARDS_PLAYED>
@@ -668,7 +668,7 @@
                 <TOTAL_SCORE>14.58</TOTAL_SCORE>
                 <CARRY_FORWARD>55.13</CARRY_FORWARD>
                 <ADJUSTMENT>0.00</ADJUSTMENT>
-                <PLACE>6</PLACE>
+                <PLACE>8</PLACE>
                 <PAIR>
                     <PAIR_NUMBER>17:2</PAIR_NUMBER>
                     <BOARDS_PLAYED>20</BOARDS_PLAYED>
@@ -745,10 +745,10 @@
                 </LABEL>
             </TEAM>
             <TEAM TEAM_ID="19" TEAM_NAME="三坐标">
-                <TOTAL_SCORE>17.19</TOTAL_SCORE>
+                <TOTAL_SCORE>10.00</TOTAL_SCORE>
                 <CARRY_FORWARD>50.65</CARRY_FORWARD>
-                <ADJUSTMENT>0.00</ADJUSTMENT>
-                <PLACE>10</PLACE>
+                <ADJUSTMENT>-7.19</ADJUSTMENT>
+                <PLACE>18</PLACE>
                 <PAIR>
                     <PAIR_NUMBER>19:4</PAIR_NUMBER>
                     <BOARDS_PLAYED>20</BOARDS_PLAYED>
@@ -790,6 +790,19 @@
                 <ADJUSTMENT>0.00</ADJUSTMENT>
                 <PLACE>12</PLACE>
                 <PAIR>
+                    <PAIR_NUMBER>20:2</PAIR_NUMBER>
+                    <BOARDS_PLAYED>20</BOARDS_PLAYED>
+                    <PAIR_IMPS>-1.48</PAIR_IMPS>
+                    <PLAYER>
+                        <PLAYER_NAME>Fengming Chen</PLAYER_NAME>
+                        <NATIONAL_ID_NUMBER>9440569</NATIONAL_ID_NUMBER>
+                    </PLAYER>
+                    <PLAYER>
+                        <PLAYER_NAME>Cindy Hong</PLAYER_NAME>
+                        <NATIONAL_ID_NUMBER>1438875</NATIONAL_ID_NUMBER>
+                    </PLAYER>
+                </PAIR>
+                <PAIR>
                     <PAIR_NUMBER>20:5</PAIR_NUMBER>
                     <BOARDS_PLAYED>20</BOARDS_PLAYED>
                     <PAIR_IMPS>-7.58</PAIR_IMPS>
@@ -800,19 +813,6 @@
                     <PLAYER>
                         <PLAYER_NAME>Lisa Li</PLAYER_NAME>
                         <NATIONAL_ID_NUMBER>P030851</NATIONAL_ID_NUMBER>
-                    </PLAYER>
-                </PAIR>
-                <PAIR>
-                    <PAIR_NUMBER>20:6</PAIR_NUMBER>
-                    <BOARDS_PLAYED>20</BOARDS_PLAYED>
-                    <PAIR_IMPS>-1.48</PAIR_IMPS>
-                    <PLAYER>
-                        <PLAYER_NAME>Fengming Chen</PLAYER_NAME>
-                        <NATIONAL_ID_NUMBER>9440569</NATIONAL_ID_NUMBER>
-                    </PLAYER>
-                    <PLAYER>
-                        <PLAYER_NAME>Cindy Hong</PLAYER_NAME>
-                        <NATIONAL_ID_NUMBER>1438875</NATIONAL_ID_NUMBER>
                     </PLAYER>
                 </PAIR>
                 <LABEL>
@@ -865,9 +865,9 @@
                 </LABEL>
             </TEAM>
             <TEAM TEAM_ID="22" TEAM_NAME="知行致远">
-                <TOTAL_SCORE>11.34</TOTAL_SCORE>
+                <TOTAL_SCORE>10.00</TOTAL_SCORE>
                 <CARRY_FORWARD>70.15</CARRY_FORWARD>
-                <ADJUSTMENT>0.00</ADJUSTMENT>
+                <ADJUSTMENT>-1.34</ADJUSTMENT>
                 <PLACE>3</PLACE>
                 <PAIR>
                     <PAIR_NUMBER>22:3</PAIR_NUMBER>
@@ -985,10 +985,10 @@
                 </LABEL>
             </TEAM>
             <TEAM TEAM_ID="25" TEAM_NAME="新州PM">
-                <TOTAL_SCORE>10.82</TOTAL_SCORE>
+                <TOTAL_SCORE>10.00</TOTAL_SCORE>
                 <CARRY_FORWARD>58.66</CARRY_FORWARD>
-                <ADJUSTMENT>0.00</ADJUSTMENT>
-                <PLACE>7</PLACE>
+                <ADJUSTMENT>-0.82</ADJUSTMENT>
+                <PLACE>9</PLACE>
                 <PAIR>
                     <PAIR_NUMBER>25:3</PAIR_NUMBER>
                     <BOARDS_PLAYED>20</BOARDS_PLAYED>
@@ -1025,10 +1025,10 @@
                 </LABEL>
             </TEAM>
             <TEAM TEAM_ID="26" TEAM_NAME="巷里林泉">
-                <TOTAL_SCORE>14.39</TOTAL_SCORE>
+                <TOTAL_SCORE>16.08</TOTAL_SCORE>
                 <CARRY_FORWARD>39.60</CARRY_FORWARD>
-                <ADJUSTMENT>0.00</ADJUSTMENT>
-                <PLACE>21</PLACE>
+                <ADJUSTMENT>1.69</ADJUSTMENT>
+                <PLACE>20</PLACE>
                 <PAIR>
                     <PAIR_NUMBER>26:2</PAIR_NUMBER>
                     <BOARDS_PLAYED>20</BOARDS_PLAYED>
@@ -1108,7 +1108,7 @@
                 <TOTAL_SCORE>5.42</TOTAL_SCORE>
                 <CARRY_FORWARD>58.14</CARRY_FORWARD>
                 <ADJUSTMENT>0.00</ADJUSTMENT>
-                <PLACE>15</PLACE>
+                <PLACE>14</PLACE>
                 <PAIR>
                     <PAIR_NUMBER>28:7</PAIR_NUMBER>
                     <BOARDS_PLAYED>20</BOARDS_PLAYED>
@@ -1145,9 +1145,9 @@
                 </LABEL>
             </TEAM>
             <TEAM TEAM_ID="29" TEAM_NAME="上海老克勒">
-                <TOTAL_SCORE>9.72</TOTAL_SCORE>
+                <TOTAL_SCORE>10.00</TOTAL_SCORE>
                 <CARRY_FORWARD>67.16</CARRY_FORWARD>
-                <ADJUSTMENT>0.00</ADJUSTMENT>
+                <ADJUSTMENT>0.28</ADJUSTMENT>
                 <PLACE>4</PLACE>
                 <PAIR>
                     <PAIR_NUMBER>29:6</PAIR_NUMBER>
@@ -1188,7 +1188,7 @@
                 <TOTAL_SCORE>9.72</TOTAL_SCORE>
                 <CARRY_FORWARD>36.91</CARRY_FORWARD>
                 <ADJUSTMENT>0.00</ADJUSTMENT>
-                <PLACE>27</PLACE>
+                <PLACE>26</PLACE>
                 <PAIR>
                     <PAIR_NUMBER>30:6</PAIR_NUMBER>
                     <BOARDS_PLAYED>20</BOARDS_PLAYED>
@@ -1268,7 +1268,7 @@
                 <TOTAL_SCORE>10.82</TOTAL_SCORE>
                 <CARRY_FORWARD>44.36</CARRY_FORWARD>
                 <ADJUSTMENT>0.00</ADJUSTMENT>
-                <PLACE>20</PLACE>
+                <PLACE>21</PLACE>
                 <PAIR>
                     <PAIR_NUMBER>32:5</PAIR_NUMBER>
                     <BOARDS_PLAYED>20</BOARDS_PLAYED>
@@ -3139,7 +3139,7 @@
                 <IMPS>-5</IMPS>
                 <TRAVELLER_LINE>
                     <DIRECTION>NS</DIRECTION>
-                    <NS_PAIR_NUMBER>4:7</NS_PAIR_NUMBER>
+                    <NS_PAIR_NUMBER>4:4</NS_PAIR_NUMBER>
                     <EW_PAIR_NUMBER>10:3</EW_PAIR_NUMBER>
                     <CONTRACT>4D</CONTRACT>
                     <PLAYED_BY>N</PLAYED_BY>
@@ -3148,7 +3148,7 @@
                     <SCORE>130</SCORE>
                     <NS_CROSS_IMP_POINTS>0.48</NS_CROSS_IMP_POINTS>
                     <EW_CROSS_IMP_POINTS>-0.48</EW_CROSS_IMP_POINTS>
-                    <LIN_DATA>qx||pn|Michael%20Wang%239496742%2CHai%20Hu%23%2CCandice%20Huang%23%2CXiaofeng%20Xu%23Xiaofeng%20Xu|st||md|3SJ3H964DAT73CAQT5%2CSK62HKJT732DK65C8%2CSAQ95HQDQ942CKJ93%2C|rh||ah|Board%201|sv|o|mb|1D|an|4%2B|mb|p|mb|2D|an|10%2B|mb|2H|mb|3H|mb|d|mb|p|mb|p|mb|4D|mb|p|mb|p|mb|p|pc|HA|pc|H4|pc|H3|pc|HQ|pc|H8|pc|H6|pc|HT|pc|D2|pc|C3|pc|C6|pc|CQ|pc|C8|pc|H9|pc|HJ|pc|D4|pc|H5|pc|C9|pc|C2|pc|CT|pc|D5|pc|S2|pc|S5|pc|S7|pc|SJ|pc|DA|pc|D6|pc|D9|pc|D8|pc|D3|pc|DK|pc|DQ|pc|DJ|pc|H2|pc|S9|pc|S4|pc|D7|pc|S3|pc|S6|pc|SA|pc|S8|mc|10|zz|0.48|pg||</LIN_DATA>
+                    <LIN_DATA>qx||pn|Michael%20Wang%239496742%2CHai%20Hu%23%2CCandice%20Huang%23209381%2CXiaofeng%20Xu%23Xiaofeng%20Xu|st||md|3SJ3H964DAT73CAQT5%2CSK62HKJT732DK65C8%2CSAQ95HQDQ942CKJ93%2C|rh||ah|Board%201|sv|o|mb|1D|an|4%2B|mb|p|mb|2D|an|10%2B|mb|2H|mb|3H|mb|d|mb|p|mb|p|mb|4D|mb|p|mb|p|mb|p|pc|HA|pc|H4|pc|H3|pc|HQ|pc|H8|pc|H6|pc|HT|pc|D2|pc|C3|pc|C6|pc|CQ|pc|C8|pc|H9|pc|HJ|pc|D4|pc|H5|pc|C9|pc|C2|pc|CT|pc|D5|pc|S2|pc|S5|pc|S7|pc|SJ|pc|DA|pc|D6|pc|D9|pc|D8|pc|D3|pc|DK|pc|DQ|pc|DJ|pc|H2|pc|S9|pc|S4|pc|D7|pc|S3|pc|S6|pc|SA|pc|S8|mc|10|zz|0.48|pg||</LIN_DATA>
                 </TRAVELLER_LINE>
                 <TRAVELLER_LINE>
                     <DIRECTION>EW</DIRECTION>
@@ -3169,7 +3169,7 @@
                 <IMPS>-5</IMPS>
                 <TRAVELLER_LINE>
                     <DIRECTION>NS</DIRECTION>
-                    <NS_PAIR_NUMBER>4:7</NS_PAIR_NUMBER>
+                    <NS_PAIR_NUMBER>4:4</NS_PAIR_NUMBER>
                     <EW_PAIR_NUMBER>10:3</EW_PAIR_NUMBER>
                     <CONTRACT>2S</CONTRACT>
                     <PLAYED_BY>E</PLAYED_BY>
@@ -3178,7 +3178,7 @@
                     <SCORE>-110</SCORE>
                     <NS_CROSS_IMP_POINTS>-3.94</NS_CROSS_IMP_POINTS>
                     <EW_CROSS_IMP_POINTS>3.94</EW_CROSS_IMP_POINTS>
-                    <LIN_DATA>qx||pn|Michael%20Wang%239496742%2CHai%20Hu%23%2CCandice%20Huang%23%2CXiaofeng%20Xu%23Xiaofeng%20Xu|st||md|4S7HQ73DAK7642CKJ4%2CSA852HAK92DJ5CQ73%2CSK643HJ54DQ3CT965%2C|rh||ah|Board%202|sv|n|mb|p|mb|1D|mb|d|mb|p|mb|1S|mb|2D|mb|2S|mb|p|mb|p|mb|p|pc|DK|pc|D5|pc|D3|pc|D8|pc|DA|pc|DJ|pc|DQ|pc|D9|pc|D2|pc|S8|pc|SK|pc|DT|pc|C6|pc|C2|pc|CK|pc|C3|pc|CJ|pc|CQ|pc|C5|pc|C8|pc|S2|pc|S3|pc|S9|pc|S7|pc|ST|pc|D4|mc|8|zz|-3.94|pg||</LIN_DATA>
+                    <LIN_DATA>qx||pn|Michael%20Wang%239496742%2CHai%20Hu%23%2CCandice%20Huang%23209381%2CXiaofeng%20Xu%23Xiaofeng%20Xu|st||md|4S7HQ73DAK7642CKJ4%2CSA852HAK92DJ5CQ73%2CSK643HJ54DQ3CT965%2C|rh||ah|Board%202|sv|n|mb|p|mb|1D|mb|d|mb|p|mb|1S|mb|2D|mb|2S|mb|p|mb|p|mb|p|pc|DK|pc|D5|pc|D3|pc|D8|pc|DA|pc|DJ|pc|DQ|pc|D9|pc|D2|pc|S8|pc|SK|pc|DT|pc|C6|pc|C2|pc|CK|pc|C3|pc|CJ|pc|CQ|pc|C5|pc|C8|pc|S2|pc|S3|pc|S9|pc|S7|pc|ST|pc|D4|mc|8|zz|-3.94|pg||</LIN_DATA>
                 </TRAVELLER_LINE>
                 <TRAVELLER_LINE>
                     <DIRECTION>EW</DIRECTION>
@@ -3199,7 +3199,7 @@
                 <IMPS>0</IMPS>
                 <TRAVELLER_LINE>
                     <DIRECTION>NS</DIRECTION>
-                    <NS_PAIR_NUMBER>4:7</NS_PAIR_NUMBER>
+                    <NS_PAIR_NUMBER>4:4</NS_PAIR_NUMBER>
                     <EW_PAIR_NUMBER>10:3</EW_PAIR_NUMBER>
                     <CONTRACT>3N</CONTRACT>
                     <PLAYED_BY>S</PLAYED_BY>
@@ -3208,7 +3208,7 @@
                     <SCORE>460</SCORE>
                     <NS_CROSS_IMP_POINTS>0.06</NS_CROSS_IMP_POINTS>
                     <EW_CROSS_IMP_POINTS>-0.06</EW_CROSS_IMP_POINTS>
-                    <LIN_DATA>qx||pn|Michael%20Wang%239496742%2CHai%20Hu%23%2CCandice%20Huang%23%2CXiaofeng%20Xu%23Xiaofeng%20Xu|st||md|1SA53HQT8DJ6CKQ943%2CSQ984H754DK984CJ6%2CSKT72HK2DAT5CAT52%2C|rh||ah|Board%203|sv|e|mb|1C|an|2%2B|mb|p|mb|1S|mb|p|mb|1N|mb|p|mb|3N|mb|p|mb|p|mb|p|pc|H5|pc|H2|pc|HJ|pc|HQ|pc|CK|pc|C6|pc|C2|pc|C8|pc|S3|pc|S4|pc|S7|pc|SJ|pc|H3|pc|H8|pc|H7|pc|HK|pc|CA|pc|C7|pc|C3|pc|CJ|pc|CT|pc|D2|pc|C4|pc|D4|pc|C5|pc|S6|pc|CQ|pc|D8|pc|C9|pc|H4|pc|D5|pc|H6|pc|SA|pc|S9|pc|S2|pc|H9|pc|S5|pc|S8|pc|ST|pc|D3|mc|11|zz|0.06|pg||</LIN_DATA>
+                    <LIN_DATA>qx||pn|Michael%20Wang%239496742%2CHai%20Hu%23%2CCandice%20Huang%23209381%2CXiaofeng%20Xu%23Xiaofeng%20Xu|st||md|1SA53HQT8DJ6CKQ943%2CSQ984H754DK984CJ6%2CSKT72HK2DAT5CAT52%2C|rh||ah|Board%203|sv|e|mb|1C|an|2%2B|mb|p|mb|1S|mb|p|mb|1N|mb|p|mb|3N|mb|p|mb|p|mb|p|pc|H5|pc|H2|pc|HJ|pc|HQ|pc|CK|pc|C6|pc|C2|pc|C8|pc|S3|pc|S4|pc|S7|pc|SJ|pc|H3|pc|H8|pc|H7|pc|HK|pc|CA|pc|C7|pc|C3|pc|CJ|pc|CT|pc|D2|pc|C4|pc|D4|pc|C5|pc|S6|pc|CQ|pc|D8|pc|C9|pc|H4|pc|D5|pc|H6|pc|SA|pc|S9|pc|S2|pc|H9|pc|S5|pc|S8|pc|ST|pc|D3|mc|11|zz|0.06|pg||</LIN_DATA>
                 </TRAVELLER_LINE>
                 <TRAVELLER_LINE>
                     <DIRECTION>EW</DIRECTION>
@@ -3229,7 +3229,7 @@
                 <IMPS>7</IMPS>
                 <TRAVELLER_LINE>
                     <DIRECTION>NS</DIRECTION>
-                    <NS_PAIR_NUMBER>4:7</NS_PAIR_NUMBER>
+                    <NS_PAIR_NUMBER>4:4</NS_PAIR_NUMBER>
                     <EW_PAIR_NUMBER>10:3</EW_PAIR_NUMBER>
                     <CONTRACT>2S</CONTRACT>
                     <PLAYED_BY>N</PLAYED_BY>
@@ -3238,7 +3238,7 @@
                     <SCORE>110</SCORE>
                     <NS_CROSS_IMP_POINTS>-4.29</NS_CROSS_IMP_POINTS>
                     <EW_CROSS_IMP_POINTS>4.29</EW_CROSS_IMP_POINTS>
-                    <LIN_DATA>qx||pn|Michael%20Wang%239496742%2CHai%20Hu%23%2CCandice%20Huang%23%2CXiaofeng%20Xu%23Xiaofeng%20Xu|st||md|2S863HQT2D93CAK653%2CS4HK96DAK62CJT984%2CSAQJT9HAJ75DJT87C%2C|rh||ah|Board%204|sv|b|mb|1D|an||mb|1S|mb|p|mb|2S|mb|p|mb|p|mb|p|pc|D4|pc|D3|pc|DK|pc|DT|pc|S4|pc|SJ|pc|SK|pc|S3|pc|S2|pc|S6|pc|D2|pc|S9|pc|DJ|pc|DQ|pc|D9|pc|D6|pc|S5|pc|S8|pc|C4|pc|ST|pc|SA|pc|S7|pc|C3|pc|H6|pc|HA|pc|H3|pc|H2|pc|H9|pc|H5|pc|H4|pc|HT|pc|HK|pc|DA|pc|D7|pc|D5|pc|C5|pc|CJ|pc|D8|pc|C2|pc|CA|mc|8|zz|-4.29|pg||</LIN_DATA>
+                    <LIN_DATA>qx||pn|Michael%20Wang%239496742%2CHai%20Hu%23%2CCandice%20Huang%23209381%2CXiaofeng%20Xu%23Xiaofeng%20Xu|st||md|2S863HQT2D93CAK653%2CS4HK96DAK62CJT984%2CSAQJT9HAJ75DJT87C%2C|rh||ah|Board%204|sv|b|mb|1D|an||mb|1S|mb|p|mb|2S|mb|p|mb|p|mb|p|pc|D4|pc|D3|pc|DK|pc|DT|pc|S4|pc|SJ|pc|SK|pc|S3|pc|S2|pc|S6|pc|D2|pc|S9|pc|DJ|pc|DQ|pc|D9|pc|D6|pc|S5|pc|S8|pc|C4|pc|ST|pc|SA|pc|S7|pc|C3|pc|H6|pc|HA|pc|H3|pc|H2|pc|H9|pc|H5|pc|H4|pc|HT|pc|HK|pc|DA|pc|D7|pc|D5|pc|C5|pc|CJ|pc|D8|pc|C2|pc|CA|mc|8|zz|-4.29|pg||</LIN_DATA>
                 </TRAVELLER_LINE>
                 <TRAVELLER_LINE>
                     <DIRECTION>EW</DIRECTION>
@@ -3259,7 +3259,7 @@
                 <IMPS>6</IMPS>
                 <TRAVELLER_LINE>
                     <DIRECTION>NS</DIRECTION>
-                    <NS_PAIR_NUMBER>4:7</NS_PAIR_NUMBER>
+                    <NS_PAIR_NUMBER>4:4</NS_PAIR_NUMBER>
                     <EW_PAIR_NUMBER>10:3</EW_PAIR_NUMBER>
                     <CONTRACT>2H</CONTRACT>
                     <PLAYED_BY>E</PLAYED_BY>
@@ -3268,7 +3268,7 @@
                     <SCORE>50</SCORE>
                     <NS_CROSS_IMP_POINTS>3.03</NS_CROSS_IMP_POINTS>
                     <EW_CROSS_IMP_POINTS>-3.03</EW_CROSS_IMP_POINTS>
-                    <LIN_DATA>qx||pn|Michael%20Wang%239496742%2CHai%20Hu%23%2CCandice%20Huang%23%2CXiaofeng%20Xu%23Xiaofeng%20Xu|st||md|3SQ7HKT74DAQJTC942%2CSAT4H6D97652CQJT6%2CSKJ982HJ5DK83CK73%2C|rh||ah|Board%205|sv|n|mb|p|mb|1H|mb|p|mb|p|mb|1S|mb|2H|mb|p|mb|p|mb|p|pc|SQ|pc|S4|pc|S2|pc|S5|pc|S7|pc|SA|pc|S9|pc|S3|pc|CQ|pc|C7|pc|C5|pc|C9|pc|CJ|pc|C3|pc|C8|pc|C4|pc|D7|pc|D8|pc|D4|pc|DT|pc|C2|pc|C6|pc|CK|pc|CA|pc|S6|pc|DJ|pc|ST|pc|SJ|pc|DK|pc|H2|pc|DQ|pc|D2|pc|H8|pc|H4|pc|H6|pc|HJ|pc|SK|pc|H9|pc|HT|pc|D5|pc|DA|pc|D6|pc|D3|pc|H3|pc|HA|pc|H7|pc|D9|pc|H5|pc|HQ|pc|HK|pc|CT|pc|S8|mc|7|zz|3.03|pg||</LIN_DATA>
+                    <LIN_DATA>qx||pn|Michael%20Wang%239496742%2CHai%20Hu%23%2CCandice%20Huang%23209381%2CXiaofeng%20Xu%23Xiaofeng%20Xu|st||md|3SQ7HKT74DAQJTC942%2CSAT4H6D97652CQJT6%2CSKJ982HJ5DK83CK73%2C|rh||ah|Board%205|sv|n|mb|p|mb|1H|mb|p|mb|p|mb|1S|mb|2H|mb|p|mb|p|mb|p|pc|SQ|pc|S4|pc|S2|pc|S5|pc|S7|pc|SA|pc|S9|pc|S3|pc|CQ|pc|C7|pc|C5|pc|C9|pc|CJ|pc|C3|pc|C8|pc|C4|pc|D7|pc|D8|pc|D4|pc|DT|pc|C2|pc|C6|pc|CK|pc|CA|pc|S6|pc|DJ|pc|ST|pc|SJ|pc|DK|pc|H2|pc|DQ|pc|D2|pc|H8|pc|H4|pc|H6|pc|HJ|pc|SK|pc|H9|pc|HT|pc|D5|pc|DA|pc|D6|pc|D3|pc|H3|pc|HA|pc|H7|pc|D9|pc|H5|pc|HQ|pc|HK|pc|CT|pc|S8|mc|7|zz|3.03|pg||</LIN_DATA>
                 </TRAVELLER_LINE>
                 <TRAVELLER_LINE>
                     <DIRECTION>EW</DIRECTION>
@@ -3289,7 +3289,7 @@
                 <IMPS>2</IMPS>
                 <TRAVELLER_LINE>
                     <DIRECTION>NS</DIRECTION>
-                    <NS_PAIR_NUMBER>4:7</NS_PAIR_NUMBER>
+                    <NS_PAIR_NUMBER>4:4</NS_PAIR_NUMBER>
                     <EW_PAIR_NUMBER>10:3</EW_PAIR_NUMBER>
                     <CONTRACT>2N</CONTRACT>
                     <PLAYED_BY>S</PLAYED_BY>
@@ -3298,7 +3298,7 @@
                     <SCORE>210</SCORE>
                     <NS_CROSS_IMP_POINTS>1.42</NS_CROSS_IMP_POINTS>
                     <EW_CROSS_IMP_POINTS>-1.42</EW_CROSS_IMP_POINTS>
-                    <LIN_DATA>qx||pn|Michael%20Wang%239496742%2CHai%20Hu%23%2CCandice%20Huang%23%2CXiaofeng%20Xu%23Xiaofeng%20Xu|st||md|4SAJTH976DAQ98C973%2CS98762HK8D642CAT6%2CS54HA543DJ5CKQJ52%2C|rh||ah|Board%206|sv|e|mb|p|mb|1D|mb|p|mb|1H|mb|p|mb|1N|mb|p|mb|2C|an|relay%20to%202%E2%99%A2|mb|p|mb|2D|mb|p|mb|2N|mb|p|mb|p|mb|p|pc|S6|pc|S4|pc|SQ|pc|SA|pc|C7|pc|C6|pc|CK|pc|C8|pc|CQ|pc|C4|pc|C3|pc|CA|pc|S7|pc|S5|pc|SK|pc|ST|pc|S3|pc|SJ|pc|S8|pc|H3|pc|C9|pc|CT|pc|CJ|pc|D3|pc|C5|pc|H2|pc|H6|pc|D4|pc|C2|pc|D7|pc|H7|pc|D6|pc|DJ|pc|DK|pc|DA|pc|D2|pc|DQ|pc|S2|pc|D5|pc|DT|mc|11|zz|1.42|pg||</LIN_DATA>
+                    <LIN_DATA>qx||pn|Michael%20Wang%239496742%2CHai%20Hu%23%2CCandice%20Huang%23209381%2CXiaofeng%20Xu%23Xiaofeng%20Xu|st||md|4SAJTH976DAQ98C973%2CS98762HK8D642CAT6%2CS54HA543DJ5CKQJ52%2C|rh||ah|Board%206|sv|e|mb|p|mb|1D|mb|p|mb|1H|mb|p|mb|1N|mb|p|mb|2C|an|relay%20to%202%E2%99%A2|mb|p|mb|2D|mb|p|mb|2N|mb|p|mb|p|mb|p|pc|S6|pc|S4|pc|SQ|pc|SA|pc|C7|pc|C6|pc|CK|pc|C8|pc|CQ|pc|C4|pc|C3|pc|CA|pc|S7|pc|S5|pc|SK|pc|ST|pc|S3|pc|SJ|pc|S8|pc|H3|pc|C9|pc|CT|pc|CJ|pc|D3|pc|C5|pc|H2|pc|H6|pc|D4|pc|C2|pc|D7|pc|H7|pc|D6|pc|DJ|pc|DK|pc|DA|pc|D2|pc|DQ|pc|S2|pc|D5|pc|DT|mc|11|zz|1.42|pg||</LIN_DATA>
                 </TRAVELLER_LINE>
                 <TRAVELLER_LINE>
                     <DIRECTION>EW</DIRECTION>
@@ -3319,7 +3319,7 @@
                 <IMPS>0</IMPS>
                 <TRAVELLER_LINE>
                     <DIRECTION>NS</DIRECTION>
-                    <NS_PAIR_NUMBER>4:7</NS_PAIR_NUMBER>
+                    <NS_PAIR_NUMBER>4:4</NS_PAIR_NUMBER>
                     <EW_PAIR_NUMBER>10:3</EW_PAIR_NUMBER>
                     <CONTRACT>4S</CONTRACT>
                     <PLAYED_BY>W</PLAYED_BY>
@@ -3328,7 +3328,7 @@
                     <SCORE>-650</SCORE>
                     <NS_CROSS_IMP_POINTS>-3.32</NS_CROSS_IMP_POINTS>
                     <EW_CROSS_IMP_POINTS>3.32</EW_CROSS_IMP_POINTS>
-                    <LIN_DATA>qx||pn|Michael%20Wang%239496742%2CHai%20Hu%23%2CCandice%20Huang%23%2CXiaofeng%20Xu%23Xiaofeng%20Xu|st||md|1SJ32HKQ954DJ74CQ4%2CSAT9HAT72DQ53CAKT%2CSK8HJ63DKT862C765%2C|rh||ah|Board%207|sv|b|mb|p|mb|1C|an|%20%2A%2016%2B%20%5B0%3A09%5D|mb|p|mb|1H|an|to%20S%20|mb|d|mb|1S|an|%20%2A%20ask%20control%20%5B0%3A15%5D|mb|p|mb|1N|an|%20%2A%20%3C%203%20controls%20%5B0%3A14%5D|mb|p|mb|4S|mb|p|mb|p|mb|p|pc|H3|pc|H8|pc|HQ|pc|HA|pc|ST|pc|SK|pc|S4|pc|S2|pc|HJ|pc|S5|pc|H4|pc|H2|pc|S6|pc|S3|pc|SA|pc|S8|pc|S9|pc|D6|pc|SQ|pc|SJ|pc|C2|pc|C4|pc|CT|pc|C7|pc|CA|pc|C5|pc|C3|pc|CQ|pc|CK|pc|C6|pc|C8|pc|H5|mc|11|zz|-3.32|pg||</LIN_DATA>
+                    <LIN_DATA>qx||pn|Michael%20Wang%239496742%2CHai%20Hu%23%2CCandice%20Huang%23209381%2CXiaofeng%20Xu%23Xiaofeng%20Xu|st||md|1SJ32HKQ954DJ74CQ4%2CSAT9HAT72DQ53CAKT%2CSK8HJ63DKT862C765%2C|rh||ah|Board%207|sv|b|mb|p|mb|1C|an|%20%2A%2016%2B%20%5B0%3A09%5D|mb|p|mb|1H|an|to%20S%20|mb|d|mb|1S|an|%20%2A%20ask%20control%20%5B0%3A15%5D|mb|p|mb|1N|an|%20%2A%20%3C%203%20controls%20%5B0%3A14%5D|mb|p|mb|4S|mb|p|mb|p|mb|p|pc|H3|pc|H8|pc|HQ|pc|HA|pc|ST|pc|SK|pc|S4|pc|S2|pc|HJ|pc|S5|pc|H4|pc|H2|pc|S6|pc|S3|pc|SA|pc|S8|pc|S9|pc|D6|pc|SQ|pc|SJ|pc|C2|pc|C4|pc|CT|pc|C7|pc|CA|pc|C5|pc|C3|pc|CQ|pc|CK|pc|C6|pc|C8|pc|H5|mc|11|zz|-3.32|pg||</LIN_DATA>
                 </TRAVELLER_LINE>
                 <TRAVELLER_LINE>
                     <DIRECTION>EW</DIRECTION>
@@ -3349,7 +3349,7 @@
                 <IMPS>1</IMPS>
                 <TRAVELLER_LINE>
                     <DIRECTION>NS</DIRECTION>
-                    <NS_PAIR_NUMBER>4:7</NS_PAIR_NUMBER>
+                    <NS_PAIR_NUMBER>4:4</NS_PAIR_NUMBER>
                     <EW_PAIR_NUMBER>10:3</EW_PAIR_NUMBER>
                     <CONTRACT>3N</CONTRACT>
                     <PLAYED_BY>S</PLAYED_BY>
@@ -3358,7 +3358,7 @@
                     <SCORE>430</SCORE>
                     <NS_CROSS_IMP_POINTS>0.06</NS_CROSS_IMP_POINTS>
                     <EW_CROSS_IMP_POINTS>-0.06</EW_CROSS_IMP_POINTS>
-                    <LIN_DATA>qx||pn|Michael%20Wang%239496742%2CHai%20Hu%23%2CCandice%20Huang%23%2CXiaofeng%20Xu%23Xiaofeng%20Xu|st||md|2SAJHAK4DAQ8CK8652%2CSK9H853DJT5432CQ4%2CSQ8742HQ96DK7CJT3%2C|rh||ah|Board%208|sv|o|mb|p|mb|p|mb|p|mb|2N|mb|p|mb|3H|an|%E2%99%A0|mb|p|mb|3S|mb|p|mb|3N|mb|p|mb|p|mb|p|pc|DJ|pc|DK|pc|D6|pc|D8|pc|CJ|pc|C7|pc|C2|pc|CQ|pc|D3|pc|D7|pc|D9|pc|DA|pc|C5|pc|C4|pc|CT|pc|C9|pc|C3|pc|CA|pc|C6|pc|D4|pc|S3|pc|SJ|pc|SK|pc|S2|mc|10|zz|0.06|pg||</LIN_DATA>
+                    <LIN_DATA>qx||pn|Michael%20Wang%239496742%2CHai%20Hu%23%2CCandice%20Huang%23209381%2CXiaofeng%20Xu%23Xiaofeng%20Xu|st||md|2SAJHAK4DAQ8CK8652%2CSK9H853DJT5432CQ4%2CSQ8742HQ96DK7CJT3%2C|rh||ah|Board%208|sv|o|mb|p|mb|p|mb|p|mb|2N|mb|p|mb|3H|an|%E2%99%A0|mb|p|mb|3S|mb|p|mb|3N|mb|p|mb|p|mb|p|pc|DJ|pc|DK|pc|D6|pc|D8|pc|CJ|pc|C7|pc|C2|pc|CQ|pc|D3|pc|D7|pc|D9|pc|DA|pc|C5|pc|C4|pc|CT|pc|C9|pc|C3|pc|CA|pc|C6|pc|D4|pc|S3|pc|SJ|pc|SK|pc|S2|mc|10|zz|0.06|pg||</LIN_DATA>
                 </TRAVELLER_LINE>
                 <TRAVELLER_LINE>
                     <DIRECTION>EW</DIRECTION>
@@ -3379,7 +3379,7 @@
                 <IMPS>6</IMPS>
                 <TRAVELLER_LINE>
                     <DIRECTION>NS</DIRECTION>
-                    <NS_PAIR_NUMBER>4:7</NS_PAIR_NUMBER>
+                    <NS_PAIR_NUMBER>4:4</NS_PAIR_NUMBER>
                     <EW_PAIR_NUMBER>10:3</EW_PAIR_NUMBER>
                     <CONTRACT>3S</CONTRACT>
                     <PLAYED_BY>S</PLAYED_BY>
@@ -3388,7 +3388,7 @@
                     <SCORE>-50</SCORE>
                     <NS_CROSS_IMP_POINTS>-0.77</NS_CROSS_IMP_POINTS>
                     <EW_CROSS_IMP_POINTS>0.77</EW_CROSS_IMP_POINTS>
-                    <LIN_DATA>qx||pn|Michael%20Wang%239496742%2CHai%20Hu%23%2CCandice%20Huang%23%2CXiaofeng%20Xu%23Xiaofeng%20Xu|st||md|3SAK987H93DAKCT985%2CSQH654DJ72CAJ7643%2CSJ53H872DQ9843CQ2%2C|rh||ah|Board%209|sv|e|mb|p|mb|1H|mb|1S|mb|2H|mb|2S|mb|3H|mb|3S|mb|p|mb|p|mb|p|pc|H4|pc|H2|pc|HA|pc|H3|pc|HK|pc|H9|pc|H5|pc|H7|pc|HQ|pc|S7|pc|H6|pc|H8|pc|DK|pc|D2|pc|D3|pc|D5|pc|C8|pc|C3|pc|C2|pc|CK|pc|S2|pc|SA|pc|SQ|pc|S3|pc|C5|pc|CA|pc|CQ|pc|D6|pc|D7|pc|D4|pc|DT|pc|DA|pc|S8|pc|C4|pc|SJ|pc|S4|pc|DQ|pc|S6|pc|S9|pc|DJ|pc|SK|pc|C6|pc|S5|pc|ST|pc|C9|pc|CJ|pc|D8|pc|HT|pc|C7|pc|D9|pc|HJ|pc|CT|mc|8|zz|-0.77|pg||</LIN_DATA>
+                    <LIN_DATA>qx||pn|Michael%20Wang%239496742%2CHai%20Hu%23%2CCandice%20Huang%23209381%2CXiaofeng%20Xu%23Xiaofeng%20Xu|st||md|3SAK987H93DAKCT985%2CSQH654DJ72CAJ7643%2CSJ53H872DQ9843CQ2%2C|rh||ah|Board%209|sv|e|mb|p|mb|1H|mb|1S|mb|2H|mb|2S|mb|3H|mb|3S|mb|p|mb|p|mb|p|pc|H4|pc|H2|pc|HA|pc|H3|pc|HK|pc|H9|pc|H5|pc|H7|pc|HQ|pc|S7|pc|H6|pc|H8|pc|DK|pc|D2|pc|D3|pc|D5|pc|C8|pc|C3|pc|C2|pc|CK|pc|S2|pc|SA|pc|SQ|pc|S3|pc|C5|pc|CA|pc|CQ|pc|D6|pc|D7|pc|D4|pc|DT|pc|DA|pc|S8|pc|C4|pc|SJ|pc|S4|pc|DQ|pc|S6|pc|S9|pc|DJ|pc|SK|pc|C6|pc|S5|pc|ST|pc|C9|pc|CJ|pc|D8|pc|HT|pc|C7|pc|D9|pc|HJ|pc|CT|mc|8|zz|-0.77|pg||</LIN_DATA>
                 </TRAVELLER_LINE>
                 <TRAVELLER_LINE>
                     <DIRECTION>EW</DIRECTION>
@@ -3409,7 +3409,7 @@
                 <IMPS>6</IMPS>
                 <TRAVELLER_LINE>
                     <DIRECTION>NS</DIRECTION>
-                    <NS_PAIR_NUMBER>4:7</NS_PAIR_NUMBER>
+                    <NS_PAIR_NUMBER>4:4</NS_PAIR_NUMBER>
                     <EW_PAIR_NUMBER>10:3</EW_PAIR_NUMBER>
                     <CONTRACT>3C</CONTRACT>
                     <PLAYED_BY>N</PLAYED_BY>
@@ -3418,7 +3418,7 @@
                     <SCORE>130</SCORE>
                     <NS_CROSS_IMP_POINTS>1.39</NS_CROSS_IMP_POINTS>
                     <EW_CROSS_IMP_POINTS>-1.39</EW_CROSS_IMP_POINTS>
-                    <LIN_DATA>qx||pn|Michael%20Wang%239496742%2CHai%20Hu%23%2CCandice%20Huang%23%2CXiaofeng%20Xu%23Xiaofeng%20Xu|st||md|4S9HKT432DK64CK942%2CSQJ54HAQJDJT87C73%2CSKT762H65DACAQJ65%2C|rh||ah|Board%2010|sv|b|mb|p|mb|p|mb|1D|an|%20%2A%2011-15%2CD2%2B%20%5B0%3A18%5D|mb|1S|mb|2D|mb|d|an|responsive|mb|p|mb|3C|mb|p|mb|p|mb|p|pc|D2|pc|D4|pc|DT|pc|DA|pc|C5|pc|C8|pc|CK|pc|C3|pc|DK|pc|D7|pc|H5|pc|D3|pc|S9|pc|S4|pc|SK|pc|SA|pc|DQ|pc|D6|pc|D8|pc|C6|pc|S2|pc|S8|pc|C2|pc|S5|pc|H2|pc|HJ|pc|H6|pc|H7|pc|C7|pc|CJ|pc|CT|pc|C4|pc|S6|pc|S3|pc|C9|pc|SJ|pc|H3|pc|HQ|pc|CQ|pc|H8|pc|S7|pc|D5|pc|H4|pc|SQ|pc|HA|pc|CA|pc|H9|pc|HT|pc|ST|pc|D9|pc|HK|pc|DJ|mc|10|zz|1.39|pg||</LIN_DATA>
+                    <LIN_DATA>qx||pn|Michael%20Wang%239496742%2CHai%20Hu%23%2CCandice%20Huang%23209381%2CXiaofeng%20Xu%23Xiaofeng%20Xu|st||md|4S9HKT432DK64CK942%2CSQJ54HAQJDJT87C73%2CSKT762H65DACAQJ65%2C|rh||ah|Board%2010|sv|b|mb|p|mb|p|mb|1D|an|%20%2A%2011-15%2CD2%2B%20%5B0%3A18%5D|mb|1S|mb|2D|mb|d|an|responsive|mb|p|mb|3C|mb|p|mb|p|mb|p|pc|D2|pc|D4|pc|DT|pc|DA|pc|C5|pc|C8|pc|CK|pc|C3|pc|DK|pc|D7|pc|H5|pc|D3|pc|S9|pc|S4|pc|SK|pc|SA|pc|DQ|pc|D6|pc|D8|pc|C6|pc|S2|pc|S8|pc|C2|pc|S5|pc|H2|pc|HJ|pc|H6|pc|H7|pc|C7|pc|CJ|pc|CT|pc|C4|pc|S6|pc|S3|pc|C9|pc|SJ|pc|H3|pc|HQ|pc|CQ|pc|H8|pc|S7|pc|D5|pc|H4|pc|SQ|pc|HA|pc|CA|pc|H9|pc|HT|pc|ST|pc|D9|pc|HK|pc|DJ|mc|10|zz|1.39|pg||</LIN_DATA>
                 </TRAVELLER_LINE>
                 <TRAVELLER_LINE>
                     <DIRECTION>EW</DIRECTION>
@@ -3439,7 +3439,7 @@
                 <IMPS>1</IMPS>
                 <TRAVELLER_LINE>
                     <DIRECTION>NS</DIRECTION>
-                    <NS_PAIR_NUMBER>4:7</NS_PAIR_NUMBER>
+                    <NS_PAIR_NUMBER>4:4</NS_PAIR_NUMBER>
                     <EW_PAIR_NUMBER>10:3</EW_PAIR_NUMBER>
                     <CONTRACT>2H</CONTRACT>
                     <PLAYED_BY>S</PLAYED_BY>
@@ -3448,7 +3448,7 @@
                     <SCORE>-50</SCORE>
                     <NS_CROSS_IMP_POINTS>-1.29</NS_CROSS_IMP_POINTS>
                     <EW_CROSS_IMP_POINTS>1.29</EW_CROSS_IMP_POINTS>
-                    <LIN_DATA>qx||pn|Michael%20Wang%239496742%2CHai%20Hu%23%2CCandice%20Huang%23%2CXiaofeng%20Xu%23Xiaofeng%20Xu|st||md|1SJ63HKQJ5DAJT7CK8%2CS8754H73DK964CJ94%2CSKQ92HT84DQ32CT75%2C|rh||ah|Board%2011|sv|o|mb|1N|mb|p|mb|p|mb|2C|mb|p|mb|p|mb|d|mb|p|mb|2H|mb|p|mb|p|mb|p|pc|CJ|pc|C5|pc|C2|pc|CK|pc|S3|pc|S4|pc|SK|pc|SA|pc|CA|pc|C8|pc|C4|pc|C7|pc|CQ|pc|HK|pc|C9|pc|CT|pc|HQ|pc|H3|pc|H4|pc|HA|pc|C6|pc|D7|pc|H7|pc|H8|pc|D2|pc|D8|pc|DJ|pc|DK|pc|D4|pc|D3|pc|D5|pc|DT|pc|H5|pc|S5|pc|HT|pc|H2|pc|SQ|pc|ST|pc|S6|pc|S7|pc|S2|pc|H6|pc|SJ|pc|S8|pc|C3|pc|HJ|pc|D6|pc|S9|pc|DA|pc|D9|pc|DQ|pc|H9|mc|7|zz|-1.29|pg||</LIN_DATA>
+                    <LIN_DATA>qx||pn|Michael%20Wang%239496742%2CHai%20Hu%23%2CCandice%20Huang%23209381%2CXiaofeng%20Xu%23Xiaofeng%20Xu|st||md|1SJ63HKQJ5DAJT7CK8%2CS8754H73DK964CJ94%2CSKQ92HT84DQ32CT75%2C|rh||ah|Board%2011|sv|o|mb|1N|mb|p|mb|p|mb|2C|mb|p|mb|p|mb|d|mb|p|mb|2H|mb|p|mb|p|mb|p|pc|CJ|pc|C5|pc|C2|pc|CK|pc|S3|pc|S4|pc|SK|pc|SA|pc|CA|pc|C8|pc|C4|pc|C7|pc|CQ|pc|HK|pc|C9|pc|CT|pc|HQ|pc|H3|pc|H4|pc|HA|pc|C6|pc|D7|pc|H7|pc|H8|pc|D2|pc|D8|pc|DJ|pc|DK|pc|D4|pc|D3|pc|D5|pc|DT|pc|H5|pc|S5|pc|HT|pc|H2|pc|SQ|pc|ST|pc|S6|pc|S7|pc|S2|pc|H6|pc|SJ|pc|S8|pc|C3|pc|HJ|pc|D6|pc|S9|pc|DA|pc|D9|pc|DQ|pc|H9|mc|7|zz|-1.29|pg||</LIN_DATA>
                 </TRAVELLER_LINE>
                 <TRAVELLER_LINE>
                     <DIRECTION>EW</DIRECTION>
@@ -3469,7 +3469,7 @@
                 <IMPS>-1</IMPS>
                 <TRAVELLER_LINE>
                     <DIRECTION>NS</DIRECTION>
-                    <NS_PAIR_NUMBER>4:7</NS_PAIR_NUMBER>
+                    <NS_PAIR_NUMBER>4:4</NS_PAIR_NUMBER>
                     <EW_PAIR_NUMBER>10:3</EW_PAIR_NUMBER>
                     <CONTRACT>3N</CONTRACT>
                     <PLAYED_BY>E</PLAYED_BY>
@@ -3478,7 +3478,7 @@
                     <SCORE>-460</SCORE>
                     <NS_CROSS_IMP_POINTS>0.71</NS_CROSS_IMP_POINTS>
                     <EW_CROSS_IMP_POINTS>-0.71</EW_CROSS_IMP_POINTS>
-                    <LIN_DATA>qx||pn|Michael%20Wang%239496742%2CHai%20Hu%23%2CCandice%20Huang%23%2CXiaofeng%20Xu%23Xiaofeng%20Xu|st||md|2SKJ5H87DQ843CJT62%2CSAQ987H653DAKT2C7%2CST62HKT92D96CK854%2C|rh||ah|Board%2012|sv|n|mb|1S|mb|p|mb|2C|mb|p|mb|2D|mb|p|mb|3N|mb|p|mb|p|mb|p|pc|H8|pc|H3|pc|HK|pc|HA|pc|S4|pc|S5|pc|S9|pc|ST|pc|C4|pc|C3|pc|CT|pc|C7|pc|D3|pc|D2|pc|D9|pc|DJ|pc|S3|pc|SJ|pc|SQ|pc|S2|pc|SA|pc|S6|pc|C9|pc|SK|mc|11|zz|0.71|pg||</LIN_DATA>
+                    <LIN_DATA>qx||pn|Michael%20Wang%239496742%2CHai%20Hu%23%2CCandice%20Huang%23209381%2CXiaofeng%20Xu%23Xiaofeng%20Xu|st||md|2SKJ5H87DQ843CJT62%2CSAQ987H653DAKT2C7%2CST62HKT92D96CK854%2C|rh||ah|Board%2012|sv|n|mb|1S|mb|p|mb|2C|mb|p|mb|2D|mb|p|mb|3N|mb|p|mb|p|mb|p|pc|H8|pc|H3|pc|HK|pc|HA|pc|S4|pc|S5|pc|S9|pc|ST|pc|C4|pc|C3|pc|CT|pc|C7|pc|D3|pc|D2|pc|D9|pc|DJ|pc|S3|pc|SJ|pc|SQ|pc|S2|pc|SA|pc|S6|pc|C9|pc|SK|mc|11|zz|0.71|pg||</LIN_DATA>
                 </TRAVELLER_LINE>
                 <TRAVELLER_LINE>
                     <DIRECTION>EW</DIRECTION>
@@ -3499,7 +3499,7 @@
                 <IMPS>6</IMPS>
                 <TRAVELLER_LINE>
                     <DIRECTION>NS</DIRECTION>
-                    <NS_PAIR_NUMBER>4:7</NS_PAIR_NUMBER>
+                    <NS_PAIR_NUMBER>4:4</NS_PAIR_NUMBER>
                     <EW_PAIR_NUMBER>10:3</EW_PAIR_NUMBER>
                     <CONTRACT>2S</CONTRACT>
                     <PLAYED_BY>W</PLAYED_BY>
@@ -3508,7 +3508,7 @@
                     <SCORE>100</SCORE>
                     <NS_CROSS_IMP_POINTS>4.52</NS_CROSS_IMP_POINTS>
                     <EW_CROSS_IMP_POINTS>-4.52</EW_CROSS_IMP_POINTS>
-                    <LIN_DATA>qx||pn|Michael%20Wang%239496742%2CHai%20Hu%23%2CCandice%20Huang%23%2CXiaofeng%20Xu%23Xiaofeng%20Xu|st||md|3ST53HJ9DAJ6CT9762%2CSAQ982HQ84DQ3CQJ3%2CSK64HAK75DT975CK8%2C|rh||ah|Board%2013|sv|b|mb|1D|an|4%2B|mb|p|mb|1N|mb|2S|mb|p|mb|p|mb|p|pc|HA|pc|H2|pc|H9|pc|H4|pc|D7|pc|D2|pc|DJ|pc|DQ|pc|S2|pc|S4|pc|SJ|pc|S3|pc|S7|pc|S5|pc|SA|pc|S6|pc|S8|pc|SK|pc|D4|pc|ST|pc|DT|pc|DK|pc|DA|pc|D3|pc|CT|pc|CQ|pc|CK|pc|CA|pc|D8|pc|D6|pc|S9|pc|D5|pc|CJ|pc|C8|pc|C4|pc|C2|pc|C3|pc|H5|pc|C5|pc|C6|pc|C9|pc|SQ|pc|H7|pc|H3|pc|HQ|pc|HK|pc|H6|pc|HJ|pc|D9|pc|HT|pc|C7|pc|H8|mc|7|zz|4.52|pg||</LIN_DATA>
+                    <LIN_DATA>qx||pn|Michael%20Wang%239496742%2CHai%20Hu%23%2CCandice%20Huang%23209381%2CXiaofeng%20Xu%23Xiaofeng%20Xu|st||md|3ST53HJ9DAJ6CT9762%2CSAQ982HQ84DQ3CQJ3%2CSK64HAK75DT975CK8%2C|rh||ah|Board%2013|sv|b|mb|1D|an|4%2B|mb|p|mb|1N|mb|2S|mb|p|mb|p|mb|p|pc|HA|pc|H2|pc|H9|pc|H4|pc|D7|pc|D2|pc|DJ|pc|DQ|pc|S2|pc|S4|pc|SJ|pc|S3|pc|S7|pc|S5|pc|SA|pc|S6|pc|S8|pc|SK|pc|D4|pc|ST|pc|DT|pc|DK|pc|DA|pc|D3|pc|CT|pc|CQ|pc|CK|pc|CA|pc|D8|pc|D6|pc|S9|pc|D5|pc|CJ|pc|C8|pc|C4|pc|C2|pc|C3|pc|H5|pc|C5|pc|C6|pc|C9|pc|SQ|pc|H7|pc|H3|pc|HQ|pc|HK|pc|H6|pc|HJ|pc|D9|pc|HT|pc|C7|pc|H8|mc|7|zz|4.52|pg||</LIN_DATA>
                 </TRAVELLER_LINE>
                 <TRAVELLER_LINE>
                     <DIRECTION>EW</DIRECTION>
@@ -3529,7 +3529,7 @@
                 <IMPS>7</IMPS>
                 <TRAVELLER_LINE>
                     <DIRECTION>NS</DIRECTION>
-                    <NS_PAIR_NUMBER>4:7</NS_PAIR_NUMBER>
+                    <NS_PAIR_NUMBER>4:4</NS_PAIR_NUMBER>
                     <EW_PAIR_NUMBER>10:3</EW_PAIR_NUMBER>
                     <CONTRACT>2S</CONTRACT>
                     <PLAYED_BY>W</PLAYED_BY>
@@ -3538,7 +3538,7 @@
                     <SCORE>-140</SCORE>
                     <NS_CROSS_IMP_POINTS>-0.35</NS_CROSS_IMP_POINTS>
                     <EW_CROSS_IMP_POINTS>0.35</EW_CROSS_IMP_POINTS>
-                    <LIN_DATA>qx||pn|Michael%20Wang%239496742%2CHai%20Hu%23%2CCandice%20Huang%23%2CXiaofeng%20Xu%23Xiaofeng%20Xu|st||md|4S9532H62DQ9863CKT%2CST876HAJDT74CA942%2CSAJHKQ543DKJ5C653%2C|rh||ah|Board%2014|sv|o|mb|1D|an|2%2B|mb|p|mb|1S|mb|2H|mb|d|mb|p|mb|2S|mb|p|mb|p|mb|p|pc|HK|pc|H7|pc|H2|pc|HA|pc|S6|pc|SA|pc|S4|pc|S2|pc|C3|pc|CJ|pc|CK|pc|CA|pc|S7|pc|SJ|pc|SQ|pc|S3|pc|SK|pc|S5|pc|S8|pc|H4|pc|H8|pc|H6|pc|HJ|pc|HQ|pc|D5|pc|DA|pc|D3|pc|D4|pc|H9|pc|S9|pc|D7|pc|H3|pc|D6|pc|DT|pc|DJ|pc|D2|pc|DK|pc|C7|pc|D8|pc|ST|pc|C2|pc|C5|pc|CQ|pc|CT|pc|HT|pc|D9|pc|C4|pc|H5|pc|C8|pc|DQ|pc|C9|pc|C6|mc|9|zz|-0.35|pg||</LIN_DATA>
+                    <LIN_DATA>qx||pn|Michael%20Wang%239496742%2CHai%20Hu%23%2CCandice%20Huang%23209381%2CXiaofeng%20Xu%23Xiaofeng%20Xu|st||md|4S9532H62DQ9863CKT%2CST876HAJDT74CA942%2CSAJHKQ543DKJ5C653%2C|rh||ah|Board%2014|sv|o|mb|1D|an|2%2B|mb|p|mb|1S|mb|2H|mb|d|mb|p|mb|2S|mb|p|mb|p|mb|p|pc|HK|pc|H7|pc|H2|pc|HA|pc|S6|pc|SA|pc|S4|pc|S2|pc|C3|pc|CJ|pc|CK|pc|CA|pc|S7|pc|SJ|pc|SQ|pc|S3|pc|SK|pc|S5|pc|S8|pc|H4|pc|H8|pc|H6|pc|HJ|pc|HQ|pc|D5|pc|DA|pc|D3|pc|D4|pc|H9|pc|S9|pc|D7|pc|H3|pc|D6|pc|DT|pc|DJ|pc|D2|pc|DK|pc|C7|pc|D8|pc|ST|pc|C2|pc|C5|pc|CQ|pc|CT|pc|HT|pc|D9|pc|C4|pc|H5|pc|C8|pc|DQ|pc|C9|pc|C6|mc|9|zz|-0.35|pg||</LIN_DATA>
                 </TRAVELLER_LINE>
                 <TRAVELLER_LINE>
                     <DIRECTION>EW</DIRECTION>
@@ -3559,7 +3559,7 @@
                 <IMPS>-10</IMPS>
                 <TRAVELLER_LINE>
                     <DIRECTION>NS</DIRECTION>
-                    <NS_PAIR_NUMBER>4:7</NS_PAIR_NUMBER>
+                    <NS_PAIR_NUMBER>4:4</NS_PAIR_NUMBER>
                     <EW_PAIR_NUMBER>10:3</EW_PAIR_NUMBER>
                     <CONTRACT>4H</CONTRACT>
                     <PLAYED_BY>S</PLAYED_BY>
@@ -3568,7 +3568,7 @@
                     <SCORE>680</SCORE>
                     <NS_CROSS_IMP_POINTS>-1.39</NS_CROSS_IMP_POINTS>
                     <EW_CROSS_IMP_POINTS>1.39</EW_CROSS_IMP_POINTS>
-                    <LIN_DATA>qx||pn|Michael%20Wang%239496742%2CHai%20Hu%23%2CCandice%20Huang%23%2CXiaofeng%20Xu%23Xiaofeng%20Xu|st||md|1SAJT8HQ7543DA82C6%2CS52HJ2D9764CAKJ94%2CSQ96HAK9DKJCQT532%2C|rh||ah|Board%2015|sv|n|mb|1H|mb|p|mb|2C|an|art%20gf|mb|p|mb|2S|mb|p|mb|3H|mb|p|mb|4H|mb|p|mb|p|mb|p|pc|CK|pc|C2|pc|C8|pc|C6|pc|H2|pc|HA|pc|H6|pc|H3|pc|S6|pc|S3|pc|SJ|pc|S2|pc|D2|pc|D4|pc|DK|pc|D3|pc|DJ|pc|DQ|pc|DA|pc|D6|pc|D8|pc|D7|pc|H9|pc|D5|pc|HK|pc|H8|pc|H4|pc|HJ|pc|SQ|pc|SK|pc|SA|pc|S5|pc|HQ|pc|C4|pc|C3|pc|HT|pc|ST|pc|C9|mc|12|zz|-1.39|pg||</LIN_DATA>
+                    <LIN_DATA>qx||pn|Michael%20Wang%239496742%2CHai%20Hu%23%2CCandice%20Huang%23209381%2CXiaofeng%20Xu%23Xiaofeng%20Xu|st||md|1SAJT8HQ7543DA82C6%2CS52HJ2D9764CAKJ94%2CSQ96HAK9DKJCQT532%2C|rh||ah|Board%2015|sv|n|mb|1H|mb|p|mb|2C|an|art%20gf|mb|p|mb|2S|mb|p|mb|3H|mb|p|mb|4H|mb|p|mb|p|mb|p|pc|CK|pc|C2|pc|C8|pc|C6|pc|H2|pc|HA|pc|H6|pc|H3|pc|S6|pc|S3|pc|SJ|pc|S2|pc|D2|pc|D4|pc|DK|pc|D3|pc|DJ|pc|DQ|pc|DA|pc|D6|pc|D8|pc|D7|pc|H9|pc|D5|pc|HK|pc|H8|pc|H4|pc|HJ|pc|SQ|pc|SK|pc|SA|pc|S5|pc|HQ|pc|C4|pc|C3|pc|HT|pc|ST|pc|C9|mc|12|zz|-1.39|pg||</LIN_DATA>
                 </TRAVELLER_LINE>
                 <TRAVELLER_LINE>
                     <DIRECTION>EW</DIRECTION>
@@ -3589,7 +3589,7 @@
                 <IMPS>6</IMPS>
                 <TRAVELLER_LINE>
                     <DIRECTION>NS</DIRECTION>
-                    <NS_PAIR_NUMBER>4:7</NS_PAIR_NUMBER>
+                    <NS_PAIR_NUMBER>4:4</NS_PAIR_NUMBER>
                     <EW_PAIR_NUMBER>10:3</EW_PAIR_NUMBER>
                     <CONTRACT>1N</CONTRACT>
                     <PLAYED_BY>E</PLAYED_BY>
@@ -3598,7 +3598,7 @@
                     <SCORE>400</SCORE>
                     <NS_CROSS_IMP_POINTS>3.81</NS_CROSS_IMP_POINTS>
                     <EW_CROSS_IMP_POINTS>-3.81</EW_CROSS_IMP_POINTS>
-                    <LIN_DATA>qx||pn|Michael%20Wang%239496742%2CHai%20Hu%23%2CCandice%20Huang%23%2CXiaofeng%20Xu%23Xiaofeng%20Xu|st||md|2SKT95HAQ5DKJ87CJT%2CSQJ82HT42DA53CQ76%2CS764HJ963DQCAK842%2C|rh||ah|Board%2016|sv|e|mb|p|mb|p|mb|p|mb|1D|mb|p|mb|1H|mb|p|mb|p|mb|d|mb|p|mb|1N|mb|p|mb|p|mb|p|pc|CJ|pc|CQ|pc|CK|pc|C3|pc|C2|pc|C5|pc|CT|pc|C6|pc|S5|pc|SQ|pc|S7|pc|S3|pc|DA|pc|DQ|pc|D2|pc|D7|pc|D3|pc|S6|pc|D9|pc|DJ|pc|S9|pc|S2|pc|S4|pc|SA|pc|C9|pc|ST|pc|C7|pc|CA|pc|C8|pc|D4|pc|H5|pc|D5|pc|C4|pc|H7|pc|D8|pc|H2|pc|H3|mc|3|zz|3.81|pg||</LIN_DATA>
+                    <LIN_DATA>qx||pn|Michael%20Wang%239496742%2CHai%20Hu%23%2CCandice%20Huang%23209381%2CXiaofeng%20Xu%23Xiaofeng%20Xu|st||md|2SKT95HAQ5DKJ87CJT%2CSQJ82HT42DA53CQ76%2CS764HJ963DQCAK842%2C|rh||ah|Board%2016|sv|e|mb|p|mb|p|mb|p|mb|1D|mb|p|mb|1H|mb|p|mb|p|mb|d|mb|p|mb|1N|mb|p|mb|p|mb|p|pc|CJ|pc|CQ|pc|CK|pc|C3|pc|C2|pc|C5|pc|CT|pc|C6|pc|S5|pc|SQ|pc|S7|pc|S3|pc|DA|pc|DQ|pc|D2|pc|D7|pc|D3|pc|S6|pc|D9|pc|DJ|pc|S9|pc|S2|pc|S4|pc|SA|pc|C9|pc|ST|pc|C7|pc|CA|pc|C8|pc|D4|pc|H5|pc|D5|pc|C4|pc|H7|pc|D8|pc|H2|pc|H3|mc|3|zz|3.81|pg||</LIN_DATA>
                 </TRAVELLER_LINE>
                 <TRAVELLER_LINE>
                     <DIRECTION>EW</DIRECTION>
@@ -3619,7 +3619,7 @@
                 <IMPS>9</IMPS>
                 <TRAVELLER_LINE>
                     <DIRECTION>NS</DIRECTION>
-                    <NS_PAIR_NUMBER>4:7</NS_PAIR_NUMBER>
+                    <NS_PAIR_NUMBER>4:4</NS_PAIR_NUMBER>
                     <EW_PAIR_NUMBER>10:3</EW_PAIR_NUMBER>
                     <CONTRACT>3HX</CONTRACT>
                     <PLAYED_BY>W</PLAYED_BY>
@@ -3628,7 +3628,7 @@
                     <SCORE>300</SCORE>
                     <NS_CROSS_IMP_POINTS>0.39</NS_CROSS_IMP_POINTS>
                     <EW_CROSS_IMP_POINTS>-0.39</EW_CROSS_IMP_POINTS>
-                    <LIN_DATA>qx||pn|Michael%20Wang%239496742%2CHai%20Hu%23%2CCandice%20Huang%23%2CXiaofeng%20Xu%23Xiaofeng%20Xu|st||md|3SKJHQ4DKQJT85CK74%2CST75432HJT75D2CQT%2CSAQ986HK8D4CAJ853%2C|rh||ah|Board%2017|sv|o|mb|1S|mb|2S|mb|d|mb|3H|mb|p|mb|p|mb|d|mb|p|mb|p|mb|p|pc|D4|pc|DA|pc|D5|pc|D2|pc|D3|pc|D8|pc|H5|pc|H8|pc|HK|pc|HA|pc|H4|pc|H7|pc|D6|pc|DT|pc|HT|pc|C5|pc|S2|pc|S6|pc|H2|pc|SJ|pc|D7|pc|DJ|pc|HJ|pc|C3|pc|S3|pc|S8|pc|H3|pc|SK|pc|D9|pc|DQ|pc|S4|pc|C8|pc|HQ|pc|S5|pc|S9|pc|H6|pc|DK|pc|S7|pc|CJ|pc|H9|pc|C2|pc|C4|pc|CT|pc|CA|pc|SA|pc|C6|pc|C7|pc|ST|pc|SQ|pc|C9|pc|CK|pc|CQ|mc|7|zz|0.39|pg||</LIN_DATA>
+                    <LIN_DATA>qx||pn|Michael%20Wang%239496742%2CHai%20Hu%23%2CCandice%20Huang%23209381%2CXiaofeng%20Xu%23Xiaofeng%20Xu|st||md|3SKJHQ4DKQJT85CK74%2CST75432HJT75D2CQT%2CSAQ986HK8D4CAJ853%2C|rh||ah|Board%2017|sv|o|mb|1S|mb|2S|mb|d|mb|3H|mb|p|mb|p|mb|d|mb|p|mb|p|mb|p|pc|D4|pc|DA|pc|D5|pc|D2|pc|D3|pc|D8|pc|H5|pc|H8|pc|HK|pc|HA|pc|H4|pc|H7|pc|D6|pc|DT|pc|HT|pc|C5|pc|S2|pc|S6|pc|H2|pc|SJ|pc|D7|pc|DJ|pc|HJ|pc|C3|pc|S3|pc|S8|pc|H3|pc|SK|pc|D9|pc|DQ|pc|S4|pc|C8|pc|HQ|pc|S5|pc|S9|pc|H6|pc|DK|pc|S7|pc|CJ|pc|H9|pc|C2|pc|C4|pc|CT|pc|CA|pc|SA|pc|C6|pc|C7|pc|ST|pc|SQ|pc|C9|pc|CK|pc|CQ|mc|7|zz|0.39|pg||</LIN_DATA>
                 </TRAVELLER_LINE>
                 <TRAVELLER_LINE>
                     <DIRECTION>EW</DIRECTION>
@@ -3649,7 +3649,7 @@
                 <IMPS>0</IMPS>
                 <TRAVELLER_LINE>
                     <DIRECTION>NS</DIRECTION>
-                    <NS_PAIR_NUMBER>4:7</NS_PAIR_NUMBER>
+                    <NS_PAIR_NUMBER>4:4</NS_PAIR_NUMBER>
                     <EW_PAIR_NUMBER>10:3</EW_PAIR_NUMBER>
                     <CONTRACT>2H</CONTRACT>
                     <PLAYED_BY>E</PLAYED_BY>
@@ -3658,7 +3658,7 @@
                     <SCORE>50</SCORE>
                     <NS_CROSS_IMP_POINTS>2.19</NS_CROSS_IMP_POINTS>
                     <EW_CROSS_IMP_POINTS>-2.19</EW_CROSS_IMP_POINTS>
-                    <LIN_DATA>qx||pn|Michael%20Wang%239496742%2CHai%20Hu%23%2CCandice%20Huang%23%2CXiaofeng%20Xu%23Xiaofeng%20Xu|st||md|4SAJHJ8DQJT64CQ984%2CSQT62HT96DK875CJT%2CSK8743HK52DA2C762%2C|rh||ah|Board%2018|sv|n|mb|1H|mb|p|mb|2H|mb|p|mb|p|mb|p|pc|DQ|pc|D5|pc|D2|pc|D3|pc|DJ|pc|D7|pc|DA|pc|D9|pc|C7|pc|CA|pc|C4|pc|CT|pc|S9|pc|SJ|pc|SQ|pc|SK|pc|C2|pc|CK|pc|C8|pc|CJ|pc|S5|pc|SA|pc|S2|pc|S3|pc|CQ|pc|HT|pc|C6|pc|C3|pc|ST|pc|S4|pc|C5|pc|H8|pc|C9|pc|S6|pc|S7|pc|H3|pc|HA|pc|HJ|pc|H6|pc|H2|pc|H4|pc|D4|pc|H9|pc|HK|pc|S8|mc|7|zz|2.19|pg||</LIN_DATA>
+                    <LIN_DATA>qx||pn|Michael%20Wang%239496742%2CHai%20Hu%23%2CCandice%20Huang%23209381%2CXiaofeng%20Xu%23Xiaofeng%20Xu|st||md|4SAJHJ8DQJT64CQ984%2CSQT62HT96DK875CJT%2CSK8743HK52DA2C762%2C|rh||ah|Board%2018|sv|n|mb|1H|mb|p|mb|2H|mb|p|mb|p|mb|p|pc|DQ|pc|D5|pc|D2|pc|D3|pc|DJ|pc|D7|pc|DA|pc|D9|pc|C7|pc|CA|pc|C4|pc|CT|pc|S9|pc|SJ|pc|SQ|pc|SK|pc|C2|pc|CK|pc|C8|pc|CJ|pc|S5|pc|SA|pc|S2|pc|S3|pc|CQ|pc|HT|pc|C6|pc|C3|pc|ST|pc|S4|pc|C5|pc|H8|pc|C9|pc|S6|pc|S7|pc|H3|pc|HA|pc|HJ|pc|H6|pc|H2|pc|H4|pc|D4|pc|H9|pc|HK|pc|S8|mc|7|zz|2.19|pg||</LIN_DATA>
                 </TRAVELLER_LINE>
                 <TRAVELLER_LINE>
                     <DIRECTION>EW</DIRECTION>
@@ -3679,13 +3679,13 @@
                 <IMPS>-3</IMPS>
                 <TRAVELLER_LINE>
                     <DIRECTION>NS</DIRECTION>
-                    <NS_PAIR_NUMBER>4:7</NS_PAIR_NUMBER>
+                    <NS_PAIR_NUMBER>4:4</NS_PAIR_NUMBER>
                     <EW_PAIR_NUMBER>10:3</EW_PAIR_NUMBER>
                     <CONTRACT>PASS</CONTRACT>
                     <SCORE>0</SCORE>
                     <NS_CROSS_IMP_POINTS>-0.39</NS_CROSS_IMP_POINTS>
                     <EW_CROSS_IMP_POINTS>0.39</EW_CROSS_IMP_POINTS>
-                    <LIN_DATA>qx||pn|Michael%20Wang%239496742%2CHai%20Hu%23%2CCandice%20Huang%23%2CXiaofeng%20Xu%23Xiaofeng%20Xu|st||md|1SK4HT9652DAKCT854%2CSA72HQJ84DQ8CJ963%2CSQJ83HA7D975432CK%2C|rh||ah|Board%2019|sv|e|mb|p|mb|p|mb|p|mb|p|mc|0|zz|-0.39|pg||</LIN_DATA>
+                    <LIN_DATA>qx||pn|Michael%20Wang%239496742%2CHai%20Hu%23%2CCandice%20Huang%23209381%2CXiaofeng%20Xu%23Xiaofeng%20Xu|st||md|1SK4HT9652DAKCT854%2CSA72HQJ84DQ8CJ963%2CSQJ83HA7D975432CK%2C|rh||ah|Board%2019|sv|e|mb|p|mb|p|mb|p|mb|p|mc|0|zz|-0.39|pg||</LIN_DATA>
                 </TRAVELLER_LINE>
                 <TRAVELLER_LINE>
                     <DIRECTION>EW</DIRECTION>
@@ -3706,7 +3706,7 @@
                 <IMPS>0</IMPS>
                 <TRAVELLER_LINE>
                     <DIRECTION>NS</DIRECTION>
-                    <NS_PAIR_NUMBER>4:7</NS_PAIR_NUMBER>
+                    <NS_PAIR_NUMBER>4:4</NS_PAIR_NUMBER>
                     <EW_PAIR_NUMBER>10:3</EW_PAIR_NUMBER>
                     <CONTRACT>4H</CONTRACT>
                     <PLAYED_BY>E</PLAYED_BY>
@@ -3715,7 +3715,7 @@
                     <SCORE>-620</SCORE>
                     <NS_CROSS_IMP_POINTS>-2.90</NS_CROSS_IMP_POINTS>
                     <EW_CROSS_IMP_POINTS>2.90</EW_CROSS_IMP_POINTS>
-                    <LIN_DATA>qx||pn|Michael%20Wang%239496742%2CHai%20Hu%23%2CCandice%20Huang%23%2CXiaofeng%20Xu%23Xiaofeng%20Xu|st||md|2SJ972HT94DQ73CAT4%2CSKT5HKQ653D94CK76%2CSQHJDAT852CQJ9853%2C|rh||ah|Board%2020|sv|b|mb|p|mb|p|mb|1S|mb|p|mb|1N|mb|2C|mb|2H|mb|p|mb|4H|mb|p|mb|p|mb|p|pc|CA|pc|C6|pc|C3|pc|C2|pc|D3|pc|D4|pc|DA|pc|D6|pc|D2|pc|DK|pc|D7|pc|D9|pc|H2|pc|H4|pc|HK|pc|HJ|pc|H3|pc|C5|pc|HA|pc|H9|pc|H7|pc|HT|pc|HQ|pc|C8|pc|CK|pc|C9|pc|S3|pc|C4|pc|C7|pc|CJ|pc|H8|pc|CT|pc|S4|pc|S2|pc|SK|pc|SQ|pc|H5|pc|CQ|pc|S6|pc|S7|pc|H6|pc|D5|pc|DJ|pc|DQ|pc|S5|pc|D8|pc|SA|pc|S9|pc|S8|pc|SJ|pc|ST|pc|DT|mc|10|zz|-2.90|pg||</LIN_DATA>
+                    <LIN_DATA>qx||pn|Michael%20Wang%239496742%2CHai%20Hu%23%2CCandice%20Huang%23209381%2CXiaofeng%20Xu%23Xiaofeng%20Xu|st||md|2SJ972HT94DQ73CAT4%2CSKT5HKQ653D94CK76%2CSQHJDAT852CQJ9853%2C|rh||ah|Board%2020|sv|b|mb|p|mb|p|mb|1S|mb|p|mb|1N|mb|2C|mb|2H|mb|p|mb|4H|mb|p|mb|p|mb|p|pc|CA|pc|C6|pc|C3|pc|C2|pc|D3|pc|D4|pc|DA|pc|D6|pc|D2|pc|DK|pc|D7|pc|D9|pc|H2|pc|H4|pc|HK|pc|HJ|pc|H3|pc|C5|pc|HA|pc|H9|pc|H7|pc|HT|pc|HQ|pc|C8|pc|CK|pc|C9|pc|S3|pc|C4|pc|C7|pc|CJ|pc|H8|pc|CT|pc|S4|pc|S2|pc|SK|pc|SQ|pc|H5|pc|CQ|pc|S6|pc|S7|pc|H6|pc|D5|pc|DJ|pc|DQ|pc|S5|pc|D8|pc|SA|pc|S9|pc|S8|pc|SJ|pc|ST|pc|DT|mc|10|zz|-2.90|pg||</LIN_DATA>
                 </TRAVELLER_LINE>
                 <TRAVELLER_LINE>
                     <DIRECTION>EW</DIRECTION>
@@ -7384,7 +7384,7 @@
                 <IMPS>2</IMPS>
                 <TRAVELLER_LINE>
                     <DIRECTION>NS</DIRECTION>
-                    <NS_PAIR_NUMBER>14:6</NS_PAIR_NUMBER>
+                    <NS_PAIR_NUMBER>14:1</NS_PAIR_NUMBER>
                     <EW_PAIR_NUMBER>25:4</EW_PAIR_NUMBER>
                     <CONTRACT>3N</CONTRACT>
                     <PLAYED_BY>S</PLAYED_BY>
@@ -7414,7 +7414,7 @@
                 <IMPS>0</IMPS>
                 <TRAVELLER_LINE>
                     <DIRECTION>NS</DIRECTION>
-                    <NS_PAIR_NUMBER>14:6</NS_PAIR_NUMBER>
+                    <NS_PAIR_NUMBER>14:1</NS_PAIR_NUMBER>
                     <EW_PAIR_NUMBER>25:4</EW_PAIR_NUMBER>
                     <CONTRACT>2S</CONTRACT>
                     <PLAYED_BY>E</PLAYED_BY>
@@ -7444,7 +7444,7 @@
                 <IMPS>0</IMPS>
                 <TRAVELLER_LINE>
                     <DIRECTION>NS</DIRECTION>
-                    <NS_PAIR_NUMBER>14:6</NS_PAIR_NUMBER>
+                    <NS_PAIR_NUMBER>14:1</NS_PAIR_NUMBER>
                     <EW_PAIR_NUMBER>25:4</EW_PAIR_NUMBER>
                     <CONTRACT>3N</CONTRACT>
                     <PLAYED_BY>N</PLAYED_BY>
@@ -7474,7 +7474,7 @@
                 <IMPS>-10</IMPS>
                 <TRAVELLER_LINE>
                     <DIRECTION>NS</DIRECTION>
-                    <NS_PAIR_NUMBER>14:6</NS_PAIR_NUMBER>
+                    <NS_PAIR_NUMBER>14:1</NS_PAIR_NUMBER>
                     <EW_PAIR_NUMBER>25:4</EW_PAIR_NUMBER>
                     <CONTRACT>2S</CONTRACT>
                     <PLAYED_BY>N</PLAYED_BY>
@@ -7504,7 +7504,7 @@
                 <IMPS>-2</IMPS>
                 <TRAVELLER_LINE>
                     <DIRECTION>NS</DIRECTION>
-                    <NS_PAIR_NUMBER>14:6</NS_PAIR_NUMBER>
+                    <NS_PAIR_NUMBER>14:1</NS_PAIR_NUMBER>
                     <EW_PAIR_NUMBER>25:4</EW_PAIR_NUMBER>
                     <CONTRACT>2H</CONTRACT>
                     <PLAYED_BY>E</PLAYED_BY>
@@ -7534,7 +7534,7 @@
                 <IMPS>2</IMPS>
                 <TRAVELLER_LINE>
                     <DIRECTION>NS</DIRECTION>
-                    <NS_PAIR_NUMBER>14:6</NS_PAIR_NUMBER>
+                    <NS_PAIR_NUMBER>14:1</NS_PAIR_NUMBER>
                     <EW_PAIR_NUMBER>25:4</EW_PAIR_NUMBER>
                     <CONTRACT>2N</CONTRACT>
                     <PLAYED_BY>S</PLAYED_BY>
@@ -7564,7 +7564,7 @@
                 <IMPS>0</IMPS>
                 <TRAVELLER_LINE>
                     <DIRECTION>NS</DIRECTION>
-                    <NS_PAIR_NUMBER>14:6</NS_PAIR_NUMBER>
+                    <NS_PAIR_NUMBER>14:1</NS_PAIR_NUMBER>
                     <EW_PAIR_NUMBER>25:4</EW_PAIR_NUMBER>
                     <CONTRACT>2S</CONTRACT>
                     <PLAYED_BY>W</PLAYED_BY>
@@ -7594,7 +7594,7 @@
                 <IMPS>0</IMPS>
                 <TRAVELLER_LINE>
                     <DIRECTION>NS</DIRECTION>
-                    <NS_PAIR_NUMBER>14:6</NS_PAIR_NUMBER>
+                    <NS_PAIR_NUMBER>14:1</NS_PAIR_NUMBER>
                     <EW_PAIR_NUMBER>25:4</EW_PAIR_NUMBER>
                     <CONTRACT>3N</CONTRACT>
                     <PLAYED_BY>S</PLAYED_BY>
@@ -7624,7 +7624,7 @@
                 <IMPS>0</IMPS>
                 <TRAVELLER_LINE>
                     <DIRECTION>NS</DIRECTION>
-                    <NS_PAIR_NUMBER>14:6</NS_PAIR_NUMBER>
+                    <NS_PAIR_NUMBER>14:1</NS_PAIR_NUMBER>
                     <EW_PAIR_NUMBER>25:4</EW_PAIR_NUMBER>
                     <CONTRACT>4HX</CONTRACT>
                     <PLAYED_BY>E</PLAYED_BY>
@@ -7654,7 +7654,7 @@
                 <IMPS>6</IMPS>
                 <TRAVELLER_LINE>
                     <DIRECTION>NS</DIRECTION>
-                    <NS_PAIR_NUMBER>14:6</NS_PAIR_NUMBER>
+                    <NS_PAIR_NUMBER>14:1</NS_PAIR_NUMBER>
                     <EW_PAIR_NUMBER>25:4</EW_PAIR_NUMBER>
                     <CONTRACT>2C</CONTRACT>
                     <PLAYED_BY>N</PLAYED_BY>
@@ -7684,7 +7684,7 @@
                 <IMPS>5</IMPS>
                 <TRAVELLER_LINE>
                     <DIRECTION>NS</DIRECTION>
-                    <NS_PAIR_NUMBER>14:6</NS_PAIR_NUMBER>
+                    <NS_PAIR_NUMBER>14:1</NS_PAIR_NUMBER>
                     <EW_PAIR_NUMBER>25:4</EW_PAIR_NUMBER>
                     <CONTRACT>2S</CONTRACT>
                     <PLAYED_BY>W</PLAYED_BY>
@@ -7714,7 +7714,7 @@
                 <IMPS>-1</IMPS>
                 <TRAVELLER_LINE>
                     <DIRECTION>NS</DIRECTION>
-                    <NS_PAIR_NUMBER>14:6</NS_PAIR_NUMBER>
+                    <NS_PAIR_NUMBER>14:1</NS_PAIR_NUMBER>
                     <EW_PAIR_NUMBER>25:4</EW_PAIR_NUMBER>
                     <CONTRACT>3N</CONTRACT>
                     <PLAYED_BY>E</PLAYED_BY>
@@ -7744,7 +7744,7 @@
                 <IMPS>2</IMPS>
                 <TRAVELLER_LINE>
                     <DIRECTION>NS</DIRECTION>
-                    <NS_PAIR_NUMBER>14:6</NS_PAIR_NUMBER>
+                    <NS_PAIR_NUMBER>14:1</NS_PAIR_NUMBER>
                     <EW_PAIR_NUMBER>25:4</EW_PAIR_NUMBER>
                     <CONTRACT>2S</CONTRACT>
                     <PLAYED_BY>W</PLAYED_BY>
@@ -7774,7 +7774,7 @@
                 <IMPS>5</IMPS>
                 <TRAVELLER_LINE>
                     <DIRECTION>NS</DIRECTION>
-                    <NS_PAIR_NUMBER>14:6</NS_PAIR_NUMBER>
+                    <NS_PAIR_NUMBER>14:1</NS_PAIR_NUMBER>
                     <EW_PAIR_NUMBER>25:4</EW_PAIR_NUMBER>
                     <CONTRACT>1N</CONTRACT>
                     <PLAYED_BY>E</PLAYED_BY>
@@ -7804,7 +7804,7 @@
                 <IMPS>0</IMPS>
                 <TRAVELLER_LINE>
                     <DIRECTION>NS</DIRECTION>
-                    <NS_PAIR_NUMBER>14:6</NS_PAIR_NUMBER>
+                    <NS_PAIR_NUMBER>14:1</NS_PAIR_NUMBER>
                     <EW_PAIR_NUMBER>25:4</EW_PAIR_NUMBER>
                     <CONTRACT>4H</CONTRACT>
                     <PLAYED_BY>S</PLAYED_BY>
@@ -7834,7 +7834,7 @@
                 <IMPS>-5</IMPS>
                 <TRAVELLER_LINE>
                     <DIRECTION>NS</DIRECTION>
-                    <NS_PAIR_NUMBER>14:6</NS_PAIR_NUMBER>
+                    <NS_PAIR_NUMBER>14:1</NS_PAIR_NUMBER>
                     <EW_PAIR_NUMBER>25:4</EW_PAIR_NUMBER>
                     <CONTRACT>3N</CONTRACT>
                     <PLAYED_BY>S</PLAYED_BY>
@@ -7864,7 +7864,7 @@
                 <IMPS>-7</IMPS>
                 <TRAVELLER_LINE>
                     <DIRECTION>NS</DIRECTION>
-                    <NS_PAIR_NUMBER>14:6</NS_PAIR_NUMBER>
+                    <NS_PAIR_NUMBER>14:1</NS_PAIR_NUMBER>
                     <EW_PAIR_NUMBER>25:4</EW_PAIR_NUMBER>
                     <CONTRACT>4D</CONTRACT>
                     <PLAYED_BY>S</PLAYED_BY>
@@ -7894,7 +7894,7 @@
                 <IMPS>0</IMPS>
                 <TRAVELLER_LINE>
                     <DIRECTION>NS</DIRECTION>
-                    <NS_PAIR_NUMBER>14:6</NS_PAIR_NUMBER>
+                    <NS_PAIR_NUMBER>14:1</NS_PAIR_NUMBER>
                     <EW_PAIR_NUMBER>25:4</EW_PAIR_NUMBER>
                     <CONTRACT>2H</CONTRACT>
                     <PLAYED_BY>E</PLAYED_BY>
@@ -7924,7 +7924,7 @@
                 <IMPS>0</IMPS>
                 <TRAVELLER_LINE>
                     <DIRECTION>NS</DIRECTION>
-                    <NS_PAIR_NUMBER>14:6</NS_PAIR_NUMBER>
+                    <NS_PAIR_NUMBER>14:1</NS_PAIR_NUMBER>
                     <EW_PAIR_NUMBER>25:4</EW_PAIR_NUMBER>
                     <CONTRACT>2D</CONTRACT>
                     <PLAYED_BY>N</PLAYED_BY>
@@ -7954,7 +7954,7 @@
                 <IMPS>0</IMPS>
                 <TRAVELLER_LINE>
                     <DIRECTION>NS</DIRECTION>
-                    <NS_PAIR_NUMBER>14:6</NS_PAIR_NUMBER>
+                    <NS_PAIR_NUMBER>14:1</NS_PAIR_NUMBER>
                     <EW_PAIR_NUMBER>25:4</EW_PAIR_NUMBER>
                     <CONTRACT>4S</CONTRACT>
                     <PLAYED_BY>E</PLAYED_BY>
@@ -7993,7 +7993,7 @@
                 <IMPS>8</IMPS>
                 <TRAVELLER_LINE>
                     <DIRECTION>NS</DIRECTION>
-                    <NS_PAIR_NUMBER>15:8</NS_PAIR_NUMBER>
+                    <NS_PAIR_NUMBER>15:3</NS_PAIR_NUMBER>
                     <EW_PAIR_NUMBER>22:4</EW_PAIR_NUMBER>
                     <CONTRACT>5D</CONTRACT>
                     <PLAYED_BY>N</PLAYED_BY>
@@ -8023,7 +8023,7 @@
                 <IMPS>2</IMPS>
                 <TRAVELLER_LINE>
                     <DIRECTION>NS</DIRECTION>
-                    <NS_PAIR_NUMBER>15:8</NS_PAIR_NUMBER>
+                    <NS_PAIR_NUMBER>15:3</NS_PAIR_NUMBER>
                     <EW_PAIR_NUMBER>22:4</EW_PAIR_NUMBER>
                     <CONTRACT>2D</CONTRACT>
                     <PLAYED_BY>S</PLAYED_BY>
@@ -8053,7 +8053,7 @@
                 <IMPS>0</IMPS>
                 <TRAVELLER_LINE>
                     <DIRECTION>NS</DIRECTION>
-                    <NS_PAIR_NUMBER>15:8</NS_PAIR_NUMBER>
+                    <NS_PAIR_NUMBER>15:3</NS_PAIR_NUMBER>
                     <EW_PAIR_NUMBER>22:4</EW_PAIR_NUMBER>
                     <CONTRACT>3N</CONTRACT>
                     <PLAYED_BY>N</PLAYED_BY>
@@ -8083,7 +8083,7 @@
                 <IMPS>-10</IMPS>
                 <TRAVELLER_LINE>
                     <DIRECTION>NS</DIRECTION>
-                    <NS_PAIR_NUMBER>15:8</NS_PAIR_NUMBER>
+                    <NS_PAIR_NUMBER>15:3</NS_PAIR_NUMBER>
                     <EW_PAIR_NUMBER>22:4</EW_PAIR_NUMBER>
                     <CONTRACT>2S</CONTRACT>
                     <PLAYED_BY>N</PLAYED_BY>
@@ -8113,7 +8113,7 @@
                 <IMPS>3</IMPS>
                 <TRAVELLER_LINE>
                     <DIRECTION>NS</DIRECTION>
-                    <NS_PAIR_NUMBER>15:8</NS_PAIR_NUMBER>
+                    <NS_PAIR_NUMBER>15:3</NS_PAIR_NUMBER>
                     <EW_PAIR_NUMBER>22:4</EW_PAIR_NUMBER>
                     <CONTRACT>2S</CONTRACT>
                     <PLAYED_BY>N</PLAYED_BY>
@@ -8143,7 +8143,7 @@
                 <IMPS>-7</IMPS>
                 <TRAVELLER_LINE>
                     <DIRECTION>NS</DIRECTION>
-                    <NS_PAIR_NUMBER>15:8</NS_PAIR_NUMBER>
+                    <NS_PAIR_NUMBER>15:3</NS_PAIR_NUMBER>
                     <EW_PAIR_NUMBER>22:4</EW_PAIR_NUMBER>
                     <CONTRACT>3C</CONTRACT>
                     <PLAYED_BY>S</PLAYED_BY>
@@ -8173,7 +8173,7 @@
                 <IMPS>1</IMPS>
                 <TRAVELLER_LINE>
                     <DIRECTION>NS</DIRECTION>
-                    <NS_PAIR_NUMBER>15:8</NS_PAIR_NUMBER>
+                    <NS_PAIR_NUMBER>15:3</NS_PAIR_NUMBER>
                     <EW_PAIR_NUMBER>22:4</EW_PAIR_NUMBER>
                     <CONTRACT>4S</CONTRACT>
                     <PLAYED_BY>W</PLAYED_BY>
@@ -8203,7 +8203,7 @@
                 <IMPS>1</IMPS>
                 <TRAVELLER_LINE>
                     <DIRECTION>NS</DIRECTION>
-                    <NS_PAIR_NUMBER>15:8</NS_PAIR_NUMBER>
+                    <NS_PAIR_NUMBER>15:3</NS_PAIR_NUMBER>
                     <EW_PAIR_NUMBER>22:4</EW_PAIR_NUMBER>
                     <CONTRACT>3N</CONTRACT>
                     <PLAYED_BY>S</PLAYED_BY>
@@ -8233,7 +8233,7 @@
                 <IMPS>-9</IMPS>
                 <TRAVELLER_LINE>
                     <DIRECTION>NS</DIRECTION>
-                    <NS_PAIR_NUMBER>15:8</NS_PAIR_NUMBER>
+                    <NS_PAIR_NUMBER>15:3</NS_PAIR_NUMBER>
                     <EW_PAIR_NUMBER>22:4</EW_PAIR_NUMBER>
                     <CONTRACT>4SX</CONTRACT>
                     <PLAYED_BY>S</PLAYED_BY>
@@ -8263,7 +8263,7 @@
                 <IMPS>5</IMPS>
                 <TRAVELLER_LINE>
                     <DIRECTION>NS</DIRECTION>
-                    <NS_PAIR_NUMBER>15:8</NS_PAIR_NUMBER>
+                    <NS_PAIR_NUMBER>15:3</NS_PAIR_NUMBER>
                     <EW_PAIR_NUMBER>22:4</EW_PAIR_NUMBER>
                     <CONTRACT>3D</CONTRACT>
                     <PLAYED_BY>W</PLAYED_BY>
@@ -8293,7 +8293,7 @@
                 <IMPS>-7</IMPS>
                 <TRAVELLER_LINE>
                     <DIRECTION>NS</DIRECTION>
-                    <NS_PAIR_NUMBER>15:8</NS_PAIR_NUMBER>
+                    <NS_PAIR_NUMBER>15:3</NS_PAIR_NUMBER>
                     <EW_PAIR_NUMBER>22:4</EW_PAIR_NUMBER>
                     <CONTRACT>3C</CONTRACT>
                     <PLAYED_BY>E</PLAYED_BY>
@@ -8323,7 +8323,7 @@
                 <IMPS>0</IMPS>
                 <TRAVELLER_LINE>
                     <DIRECTION>NS</DIRECTION>
-                    <NS_PAIR_NUMBER>15:8</NS_PAIR_NUMBER>
+                    <NS_PAIR_NUMBER>15:3</NS_PAIR_NUMBER>
                     <EW_PAIR_NUMBER>22:4</EW_PAIR_NUMBER>
                     <CONTRACT>3N</CONTRACT>
                     <PLAYED_BY>E</PLAYED_BY>
@@ -8353,7 +8353,7 @@
                 <IMPS>0</IMPS>
                 <TRAVELLER_LINE>
                     <DIRECTION>NS</DIRECTION>
-                    <NS_PAIR_NUMBER>15:8</NS_PAIR_NUMBER>
+                    <NS_PAIR_NUMBER>15:3</NS_PAIR_NUMBER>
                     <EW_PAIR_NUMBER>22:4</EW_PAIR_NUMBER>
                     <CONTRACT>1N</CONTRACT>
                     <PLAYED_BY>N</PLAYED_BY>
@@ -8383,7 +8383,7 @@
                 <IMPS>-1</IMPS>
                 <TRAVELLER_LINE>
                     <DIRECTION>NS</DIRECTION>
-                    <NS_PAIR_NUMBER>15:8</NS_PAIR_NUMBER>
+                    <NS_PAIR_NUMBER>15:3</NS_PAIR_NUMBER>
                     <EW_PAIR_NUMBER>22:4</EW_PAIR_NUMBER>
                     <CONTRACT>2S</CONTRACT>
                     <PLAYED_BY>W</PLAYED_BY>
@@ -8413,7 +8413,7 @@
                 <IMPS>0</IMPS>
                 <TRAVELLER_LINE>
                     <DIRECTION>NS</DIRECTION>
-                    <NS_PAIR_NUMBER>15:8</NS_PAIR_NUMBER>
+                    <NS_PAIR_NUMBER>15:3</NS_PAIR_NUMBER>
                     <EW_PAIR_NUMBER>22:4</EW_PAIR_NUMBER>
                     <CONTRACT>4H</CONTRACT>
                     <PLAYED_BY>S</PLAYED_BY>
@@ -8443,7 +8443,7 @@
                 <IMPS>-6</IMPS>
                 <TRAVELLER_LINE>
                     <DIRECTION>NS</DIRECTION>
-                    <NS_PAIR_NUMBER>15:8</NS_PAIR_NUMBER>
+                    <NS_PAIR_NUMBER>15:3</NS_PAIR_NUMBER>
                     <EW_PAIR_NUMBER>22:4</EW_PAIR_NUMBER>
                     <CONTRACT>1N</CONTRACT>
                     <PLAYED_BY>N</PLAYED_BY>
@@ -8473,7 +8473,7 @@
                 <IMPS>-2</IMPS>
                 <TRAVELLER_LINE>
                     <DIRECTION>NS</DIRECTION>
-                    <NS_PAIR_NUMBER>15:8</NS_PAIR_NUMBER>
+                    <NS_PAIR_NUMBER>15:3</NS_PAIR_NUMBER>
                     <EW_PAIR_NUMBER>22:4</EW_PAIR_NUMBER>
                     <CONTRACT>4N</CONTRACT>
                     <PLAYED_BY>N</PLAYED_BY>
@@ -8503,7 +8503,7 @@
                 <IMPS>0</IMPS>
                 <TRAVELLER_LINE>
                     <DIRECTION>NS</DIRECTION>
-                    <NS_PAIR_NUMBER>15:8</NS_PAIR_NUMBER>
+                    <NS_PAIR_NUMBER>15:3</NS_PAIR_NUMBER>
                     <EW_PAIR_NUMBER>22:4</EW_PAIR_NUMBER>
                     <CONTRACT>2H</CONTRACT>
                     <PLAYED_BY>E</PLAYED_BY>
@@ -8533,7 +8533,7 @@
                 <IMPS>4</IMPS>
                 <TRAVELLER_LINE>
                     <DIRECTION>NS</DIRECTION>
-                    <NS_PAIR_NUMBER>15:8</NS_PAIR_NUMBER>
+                    <NS_PAIR_NUMBER>15:3</NS_PAIR_NUMBER>
                     <EW_PAIR_NUMBER>22:4</EW_PAIR_NUMBER>
                     <CONTRACT>PASS</CONTRACT>
                     <SCORE>0</SCORE>
@@ -8560,7 +8560,7 @@
                 <IMPS>13</IMPS>
                 <TRAVELLER_LINE>
                     <DIRECTION>NS</DIRECTION>
-                    <NS_PAIR_NUMBER>15:8</NS_PAIR_NUMBER>
+                    <NS_PAIR_NUMBER>15:3</NS_PAIR_NUMBER>
                     <EW_PAIR_NUMBER>22:4</EW_PAIR_NUMBER>
                     <CONTRACT>3C</CONTRACT>
                     <PLAYED_BY>N</PLAYED_BY>
@@ -9828,7 +9828,7 @@
                 <TRAVELLER_LINE>
                     <DIRECTION>EW</DIRECTION>
                     <NS_PAIR_NUMBER>23:6</NS_PAIR_NUMBER>
-                    <EW_PAIR_NUMBER>20:6</EW_PAIR_NUMBER>
+                    <EW_PAIR_NUMBER>20:2</EW_PAIR_NUMBER>
                     <CONTRACT>5D</CONTRACT>
                     <PLAYED_BY>N</PLAYED_BY>
                     <LEAD>HA</LEAD>
@@ -9858,7 +9858,7 @@
                 <TRAVELLER_LINE>
                     <DIRECTION>EW</DIRECTION>
                     <NS_PAIR_NUMBER>23:6</NS_PAIR_NUMBER>
-                    <EW_PAIR_NUMBER>20:6</EW_PAIR_NUMBER>
+                    <EW_PAIR_NUMBER>20:2</EW_PAIR_NUMBER>
                     <CONTRACT>2S</CONTRACT>
                     <PLAYED_BY>E</PLAYED_BY>
                     <LEAD>DA</LEAD>
@@ -9888,7 +9888,7 @@
                 <TRAVELLER_LINE>
                     <DIRECTION>EW</DIRECTION>
                     <NS_PAIR_NUMBER>23:6</NS_PAIR_NUMBER>
-                    <EW_PAIR_NUMBER>20:6</EW_PAIR_NUMBER>
+                    <EW_PAIR_NUMBER>20:2</EW_PAIR_NUMBER>
                     <CONTRACT>3N</CONTRACT>
                     <PLAYED_BY>S</PLAYED_BY>
                     <LEAD>D4</LEAD>
@@ -9918,7 +9918,7 @@
                 <TRAVELLER_LINE>
                     <DIRECTION>EW</DIRECTION>
                     <NS_PAIR_NUMBER>23:6</NS_PAIR_NUMBER>
-                    <EW_PAIR_NUMBER>20:6</EW_PAIR_NUMBER>
+                    <EW_PAIR_NUMBER>20:2</EW_PAIR_NUMBER>
                     <CONTRACT>2S</CONTRACT>
                     <PLAYED_BY>N</PLAYED_BY>
                     <LEAD>H3</LEAD>
@@ -9948,7 +9948,7 @@
                 <TRAVELLER_LINE>
                     <DIRECTION>EW</DIRECTION>
                     <NS_PAIR_NUMBER>23:6</NS_PAIR_NUMBER>
-                    <EW_PAIR_NUMBER>20:6</EW_PAIR_NUMBER>
+                    <EW_PAIR_NUMBER>20:2</EW_PAIR_NUMBER>
                     <CONTRACT>3N</CONTRACT>
                     <PLAYED_BY>S</PLAYED_BY>
                     <LEAD>CQ</LEAD>
@@ -9975,7 +9975,7 @@
                 <TRAVELLER_LINE>
                     <DIRECTION>EW</DIRECTION>
                     <NS_PAIR_NUMBER>23:6</NS_PAIR_NUMBER>
-                    <EW_PAIR_NUMBER>20:6</EW_PAIR_NUMBER>
+                    <EW_PAIR_NUMBER>20:2</EW_PAIR_NUMBER>
                     <CONTRACT>2N</CONTRACT>
                     <PLAYED_BY>S</PLAYED_BY>
                     <LEAD>S9</LEAD>
@@ -10005,7 +10005,7 @@
                 <TRAVELLER_LINE>
                     <DIRECTION>EW</DIRECTION>
                     <NS_PAIR_NUMBER>23:6</NS_PAIR_NUMBER>
-                    <EW_PAIR_NUMBER>20:6</EW_PAIR_NUMBER>
+                    <EW_PAIR_NUMBER>20:2</EW_PAIR_NUMBER>
                     <CONTRACT>4S</CONTRACT>
                     <PLAYED_BY>W</PLAYED_BY>
                     <LEAD>H3</LEAD>
@@ -10035,7 +10035,7 @@
                 <TRAVELLER_LINE>
                     <DIRECTION>EW</DIRECTION>
                     <NS_PAIR_NUMBER>23:6</NS_PAIR_NUMBER>
-                    <EW_PAIR_NUMBER>20:6</EW_PAIR_NUMBER>
+                    <EW_PAIR_NUMBER>20:2</EW_PAIR_NUMBER>
                     <CONTRACT>3N</CONTRACT>
                     <PLAYED_BY>S</PLAYED_BY>
                     <LEAD>D4</LEAD>
@@ -10065,7 +10065,7 @@
                 <TRAVELLER_LINE>
                     <DIRECTION>EW</DIRECTION>
                     <NS_PAIR_NUMBER>23:6</NS_PAIR_NUMBER>
-                    <EW_PAIR_NUMBER>20:6</EW_PAIR_NUMBER>
+                    <EW_PAIR_NUMBER>20:2</EW_PAIR_NUMBER>
                     <CONTRACT>3S</CONTRACT>
                     <PLAYED_BY>S</PLAYED_BY>
                     <LEAD>H6</LEAD>
@@ -10095,7 +10095,7 @@
                 <TRAVELLER_LINE>
                     <DIRECTION>EW</DIRECTION>
                     <NS_PAIR_NUMBER>23:6</NS_PAIR_NUMBER>
-                    <EW_PAIR_NUMBER>20:6</EW_PAIR_NUMBER>
+                    <EW_PAIR_NUMBER>20:2</EW_PAIR_NUMBER>
                     <CONTRACT>3H</CONTRACT>
                     <PLAYED_BY>S</PLAYED_BY>
                     <LEAD>DJ</LEAD>
@@ -10125,7 +10125,7 @@
                 <TRAVELLER_LINE>
                     <DIRECTION>EW</DIRECTION>
                     <NS_PAIR_NUMBER>23:6</NS_PAIR_NUMBER>
-                    <EW_PAIR_NUMBER>20:6</EW_PAIR_NUMBER>
+                    <EW_PAIR_NUMBER>20:2</EW_PAIR_NUMBER>
                     <CONTRACT>1N</CONTRACT>
                     <PLAYED_BY>S</PLAYED_BY>
                     <LEAD>D4</LEAD>
@@ -10155,7 +10155,7 @@
                 <TRAVELLER_LINE>
                     <DIRECTION>EW</DIRECTION>
                     <NS_PAIR_NUMBER>23:6</NS_PAIR_NUMBER>
-                    <EW_PAIR_NUMBER>20:6</EW_PAIR_NUMBER>
+                    <EW_PAIR_NUMBER>20:2</EW_PAIR_NUMBER>
                     <CONTRACT>3N</CONTRACT>
                     <PLAYED_BY>E</PLAYED_BY>
                     <LEAD>D3</LEAD>
@@ -10185,7 +10185,7 @@
                 <TRAVELLER_LINE>
                     <DIRECTION>EW</DIRECTION>
                     <NS_PAIR_NUMBER>23:6</NS_PAIR_NUMBER>
-                    <EW_PAIR_NUMBER>20:6</EW_PAIR_NUMBER>
+                    <EW_PAIR_NUMBER>20:2</EW_PAIR_NUMBER>
                     <CONTRACT>2S</CONTRACT>
                     <PLAYED_BY>W</PLAYED_BY>
                     <LEAD>HK</LEAD>
@@ -10215,7 +10215,7 @@
                 <TRAVELLER_LINE>
                     <DIRECTION>EW</DIRECTION>
                     <NS_PAIR_NUMBER>23:6</NS_PAIR_NUMBER>
-                    <EW_PAIR_NUMBER>20:6</EW_PAIR_NUMBER>
+                    <EW_PAIR_NUMBER>20:2</EW_PAIR_NUMBER>
                     <CONTRACT>2S</CONTRACT>
                     <PLAYED_BY>W</PLAYED_BY>
                     <LEAD>HK</LEAD>
@@ -10245,7 +10245,7 @@
                 <TRAVELLER_LINE>
                     <DIRECTION>EW</DIRECTION>
                     <NS_PAIR_NUMBER>23:6</NS_PAIR_NUMBER>
-                    <EW_PAIR_NUMBER>20:6</EW_PAIR_NUMBER>
+                    <EW_PAIR_NUMBER>20:2</EW_PAIR_NUMBER>
                     <CONTRACT>4H</CONTRACT>
                     <PLAYED_BY>S</PLAYED_BY>
                     <LEAD>CK</LEAD>
@@ -10275,7 +10275,7 @@
                 <TRAVELLER_LINE>
                     <DIRECTION>EW</DIRECTION>
                     <NS_PAIR_NUMBER>23:6</NS_PAIR_NUMBER>
-                    <EW_PAIR_NUMBER>20:6</EW_PAIR_NUMBER>
+                    <EW_PAIR_NUMBER>20:2</EW_PAIR_NUMBER>
                     <CONTRACT>3N</CONTRACT>
                     <PLAYED_BY>S</PLAYED_BY>
                     <LEAD>C6</LEAD>
@@ -10305,7 +10305,7 @@
                 <TRAVELLER_LINE>
                     <DIRECTION>EW</DIRECTION>
                     <NS_PAIR_NUMBER>23:6</NS_PAIR_NUMBER>
-                    <EW_PAIR_NUMBER>20:6</EW_PAIR_NUMBER>
+                    <EW_PAIR_NUMBER>20:2</EW_PAIR_NUMBER>
                     <CONTRACT>3N</CONTRACT>
                     <PLAYED_BY>N</PLAYED_BY>
                     <LEAD>H3</LEAD>
@@ -10335,7 +10335,7 @@
                 <TRAVELLER_LINE>
                     <DIRECTION>EW</DIRECTION>
                     <NS_PAIR_NUMBER>23:6</NS_PAIR_NUMBER>
-                    <EW_PAIR_NUMBER>20:6</EW_PAIR_NUMBER>
+                    <EW_PAIR_NUMBER>20:2</EW_PAIR_NUMBER>
                     <CONTRACT>2H</CONTRACT>
                     <PLAYED_BY>E</PLAYED_BY>
                     <LEAD>DQ</LEAD>
@@ -10362,7 +10362,7 @@
                 <TRAVELLER_LINE>
                     <DIRECTION>EW</DIRECTION>
                     <NS_PAIR_NUMBER>23:6</NS_PAIR_NUMBER>
-                    <EW_PAIR_NUMBER>20:6</EW_PAIR_NUMBER>
+                    <EW_PAIR_NUMBER>20:2</EW_PAIR_NUMBER>
                     <CONTRACT>2S</CONTRACT>
                     <PLAYED_BY>E</PLAYED_BY>
                     <LEAD>DA</LEAD>
@@ -10392,7 +10392,7 @@
                 <TRAVELLER_LINE>
                     <DIRECTION>EW</DIRECTION>
                     <NS_PAIR_NUMBER>23:6</NS_PAIR_NUMBER>
-                    <EW_PAIR_NUMBER>20:6</EW_PAIR_NUMBER>
+                    <EW_PAIR_NUMBER>20:2</EW_PAIR_NUMBER>
                     <CONTRACT>5CX</CONTRACT>
                     <PLAYED_BY>N</PLAYED_BY>
                     <LEAD>SA</LEAD>
