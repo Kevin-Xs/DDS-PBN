@@ -3227,10 +3227,13 @@
        The PBN stays the main source for everything (matches, boards,
        replay, DD table and Par all read the PBN). The LIN is loaded
        ONLY for the VP排名 below the match list: from its PARTICIPANTS
-       section we take, per TEAM, the TEAM_NAME, TOTAL_SCORE (that
-       team's current-round VP, used as-is — never recomputed from
-       PBN IMPs) and CARRY_FORWARD (carryover VP), plus the file's
-       ROUND_NUMBER values. No boards are parsed out of the LIN and
+       section we take, per TEAM, the TEAM_NAME, TOTAL_SCORE, CARRY_FORWARD
+       (carryover VP) and ADJUSTMENT (Adj), plus the file's ROUND_NUMBER
+       values. The round column shows the PBN-computed round VP (IMP ->
+       WBF VP); TOTAL_SCORE already includes the adjustment (in R6,
+       TOTAL_SCORE = PBN round VP + ADJUSTMENT for all 32 teams), so
+       showing TOTAL_SCORE in the round column would count Adj twice.
+       Total = C/O + 本轮 + Adj. No boards are parsed out of the LIN and
        loading it never triggers any double-dummy work.
        Team matching is exact, by the PBN HomeTeam / VisitTeam name
        against the LIN TEAM_NAME. A missing CARRY_FORWARD is normal
@@ -3270,9 +3273,14 @@
         var carryRaw = linChildNumber(body, "CARRY_FORWARD");
         // No CARRY_FORWARD tag is normal (round 1): carryover is 0.
         var carry = carryRaw === null ? 0 : carryRaw;
+        var adjRaw = linChildNumber(body, "ADJUSTMENT");
+        // No ADJUSTMENT tag means no adjustment: 0, as in the screenshot
+        // where a zero Adj cell is blank.
+        var adj = adjRaw === null ? 0 : adjRaw;
         teams[name] = {
           total: linChildNumber(body, "TOTAL_SCORE"),
           carry: carry,
+          adj: adj,
           hasCarry: true
         };
         count++;
@@ -3379,14 +3387,26 @@
         var lin = auxLin ? auxLin.teams[name] : null;
         var fromLin = !!(lin && typeof lin.total === "number");
         if(lin) matched++;
-        var roundVP = fromLin ? lin.total
-          : (Object.prototype.hasOwnProperty.call(pbnVP, name) ? pbnVP[name] : null);
+        // Adj (ADJUSTMENT) is a separate column, as in the screenshot.
+        // LIN TOTAL_SCORE already includes it (in DreamlandCup_R6,
+        // TOTAL_SCORE = PBN round VP + ADJUSTMENT for all 32 teams),
+        // so the round column must show the pre-adjustment round VP
+        // and Total must add Adj only once: Total = C/O + 本轮 + Adj.
+        // The pre-adjustment round VP is the PBN-computed VP when
+        // available (it is the value shown in the screenshot's round
+        // column); if the PBN has no VP for this team, fall back to
+        // TOTAL_SCORE - Adj.
+        var adj = (lin && typeof lin.adj === "number") ? lin.adj : 0;
+        var pbnRoundVP = Object.prototype.hasOwnProperty.call(pbnVP, name) ? pbnVP[name] : null;
+        var roundVP = fromLin
+          ? (pbnRoundVP !== null ? pbnRoundVP : lin.total - adj)
+          : pbnRoundVP;
         // Carryover is always a number: a LIN team without a
         // CARRY_FORWARD tag (normal in round 1) and a PBN team with
         // no LIN entry at all both count as 0.
         var carry = (lin && typeof lin.carry === "number") ? lin.carry : 0;
-        var total = (roundVP === null) ? null : roundVP + carry;
-        return {team: name, roundVP: roundVP, carry: carry, hasCarry: true, fromLin: fromLin, total: total};
+        var total = (roundVP === null) ? null : roundVP + carry + adj;
+        return {team: name, roundVP: roundVP, carry: carry, adj: adj, hasCarry: true, fromLin: fromLin, total: total};
       });
       rows.sort(function(a, b){
         if(a.total === null && b.total !== null) return 1;
@@ -3408,7 +3428,7 @@
       var roundHead = "本轮";
       $("vpRankHead").innerHTML = '<tr><th scope="col" class="vp-rank-no">排名</th><th scope="col">队伍</th>'
         + '<th scope="col">C/O</th>'
-        + '<th scope="col">' + esc(roundHead) + '</th><th scope="col">总VP</th></tr>';
+        + '<th scope="col">' + esc(roundHead) + '</th><th scope="col">Adj</th><th scope="col">总VP</th></tr>';
       var html = "", rank = 0, prevTotal = null;
       rows.forEach(function(r, i){
         if(r.total === null){ rank = i + 1; prevTotal = null; }
@@ -3418,23 +3438,24 @@
           + '<td><span class="team-name">' + esc(r.team) + "</span></td>"
           + '<td class="vp-num">' + fmtVP(r.carry) + "</td>"
           + '<td class="vp-num">' + (r.roundVP === null ? '<span class="muted">—</span>' : fmtVP(r.roundVP)) + "</td>"
+          + '<td class="vp-num">' + (r.adj === 0 ? "" : fmtVP(r.adj)) + "</td>"
           + '<td class="vp-total">' + (r.total === null ? '<span class="muted">—</span>' : fmtVP(r.total)) + "</td></tr>";
       });
       $("vpRankRows").innerHTML = html;
       $("vpRankCount").textContent = "（共 " + rows.length + " 支队伍）";
       var note;
       if(auxLin){
-        note = "按总 VP 从高到低排列，并列共享名次。本轮 VP 与 C/O 取自 LIN 文件「<b>" + esc(auxLin.sourceName)
-          + "</b>」的 PARTICIPANTS（本轮 = TOTAL_SCORE，C/O = CARRY_FORWARD，没有 CARRY_FORWARD 的队伍按 0.00 计，总 VP = C/O + 本轮），已按队名精确匹配 <b>"
+        note = "按总 VP 从高到低排列，并列共享名次。C/O 与 Adj 取自 LIN 文件「<b>" + esc(auxLin.sourceName)
+          + "</b>」的 PARTICIPANTS（C/O = CARRY_FORWARD，没有 CARRY_FORWARD 的队伍按 0.00 计；Adj = ADJUSTMENT，没有 ADJUSTMENT 的队伍按 0 计，Adj 为 0 时该格留空；本轮 = PBN 按 IMP 换算的 VP，总 VP = C/O + 本轮 + Adj），已按队名精确匹配 <b>"
           + matched + " / " + rows.length + "</b> 支队伍"
-          + (matched < rows.length ? "；LIN 里找不到的队伍，本轮改用 PBN 按 IMP 换算的 VP，C/O 按 0.00 计，总 VP 即该 PBN VP" : "")
+          + (matched < rows.length ? "；LIN 里找不到的队伍，本轮改用 PBN 按 IMP 换算的 VP，C/O 与 Adj 均按 0 计，总 VP 即该 PBN VP" : "")
           + "。比赛、牌局与双明手仍全部来自 PBN。";
       } else if(linLookupState === "pending") {
-        note = "按总 VP 从高到低排列，并列共享名次。正在按 PBN 文件名在服务器上查找同名 LIN 文件，找到后本轮与 C/O 改取 LIN 的 TOTAL_SCORE / CARRY_FORWARD；暂先按 PBN 计算显示。";
+        note = "按总 VP 从高到低排列，并列共享名次。正在按 PBN 文件名在服务器上查找同名 LIN 文件，找到后 C/O 与 Adj 改取 LIN 的 CARRY_FORWARD / ADJUSTMENT；暂先按 PBN 计算显示。";
       } else if(linLookupState === "notfound") {
-        note = "按总 VP 从高到低排列，并列共享名次。未找到同名 LIN 文件，VP 按 PBN 计算：本轮 VP 由 PBN 的 IMP 按 WBF 连续 VP 表换算，C/O 按 0.00 计，总 VP 即本轮 VP。";
+        note = "按总 VP 从高到低排列，并列共享名次。未找到同名 LIN 文件，VP 按 PBN 计算：本轮 VP 由 PBN 的 IMP 按 WBF 连续 VP 表换算，C/O 与 Adj 均按 0 计，总 VP 即本轮 VP。";
       } else {
-        note = "按总 VP 从高到低排列，并列共享名次。VP 按 PBN 计算：本轮 VP 由 PBN 的 IMP 按 WBF 连续 VP 表换算，C/O 按 0.00 计，总 VP 即本轮 VP。";
+        note = "按总 VP 从高到低排列，并列共享名次。VP 按 PBN 计算：本轮 VP 由 PBN 的 IMP 按 WBF 连续 VP 表换算，C/O 与 Adj 均按 0 计，总 VP 即本轮 VP。";
       }
       $("vpRankNote").innerHTML = note;
     }
