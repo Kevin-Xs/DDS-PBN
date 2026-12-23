@@ -1,0 +1,2514 @@
+% PBN 2.1
+% Content-type: text/x-pbn; charset=UTF-8
+
+[Event "Dreamland Cup 2026 Final"]
+[Site "RealBridge"]
+[Date "2026.12.22"]
+[Board "1"]
+[West "Kevin Xyou#"]
+[North "Xi Xing#"]
+[East "Xinshan Zhao#"]
+[South "Suyan Liu#"]
+[Dealer "N"]
+[Vulnerable "-"]
+[Deal "N:KQJ43.Q7.85.A983 .K42.AKJ43.QT762 A8652.T9.QT92.J4 T97.AJ8653.76.K5"]
+[Scoring "IMP"]
+[Declarer "N"]
+[Contract "4S"]
+[Result "9"]
+[Score "NS -50"]
+[Table "2"]
+[Room "Open"]
+[HomeTeam "知行致远"]
+[VisitTeam "茶馆聚朋友"]
+[ScoreIMP "NS -5 EW 5"]
+[DoubleDummyTricks "581345813475c9975c99"]
+[OptimumResultTable "Declarer;Denomination\2R;Result\2R"]
+N NT  5
+N  S  8
+N  H  1
+N  D  3
+N  C  4
+S NT  5
+S  S  8
+S  H  1
+S  D  3
+S  C  4
+E NT  7
+E  S  5
+E  H 12
+E  D  9
+E  C  9
+W NT  7
+W  S  5
+W  H 12
+W  D  9
+W  C  9
+[OptimumScore "NS -800"]
+[Competition "Teams"]
+% RBDATA 18,2,1,119,291,309,86,33,503,46,99,43,30,612,24,19,10,84,21,68,32,29,113,15,23,42,62,25,50,18,100,17,8,146,54,28,18,21,26,12,9,226
+[Auction "N"]
+1S 2NT 4S Pass 
+Pass Pass 
+[Play "E"]
+DA D2 D6 D5 
+DK D9 D7 D8 
+D3 DT S7 SQ 
+D4 S2 ST SJ 
+C7 SA S9 S4 
+DJ DQ H6 H7 
+C2 C4 CK CA 
+CQ CJ C5 C3 
+C6 -  -  -  
+*
+
+[Event "Dreamland Cup 2026 Final"]
+[Site "RealBridge"]
+[Date "2026.12.22"]
+[Board "1"]
+[West "Jay Tang#"]
+[North "Teresasun#"]
+[East "Jianqiao Gu#"]
+[South "Ying Wang#"]
+[Dealer "N"]
+[Vulnerable "-"]
+[Deal "N:KQJ43.Q7.85.A983 .K42.AKJ43.QT762 A8652.T9.QT92.J4 T97.AJ8653.76.K5"]
+[Scoring "IMP"]
+[Declarer "E"]
+[Contract "5D"]
+[Result "8"]
+[Score "NS 150"]
+[Table "1"]
+[Room "Closed"]
+[HomeTeam "知行致远"]
+[VisitTeam "茶馆聚朋友"]
+[ScoreIMP "NS 5 EW -5"]
+[DoubleDummyTricks "581345813475c9975c99"]
+[OptimumResultTable "Declarer;Denomination\2R;Result\2R"]
+N NT  5
+N  S  8
+N  H  1
+N  D  3
+N  C  4
+S NT  5
+S  S  8
+S  H  1
+S  D  3
+S  C  4
+E NT  7
+E  S  5
+E  H 12
+E  D  9
+E  C  9
+W NT  7
+W  S  5
+W  H 12
+W  D  9
+W  C  9
+[OptimumScore "NS -800"]
+[Competition "Teams"]
+% RBDATA 21,0,3,135,124,256,99,91,37,68,81,74,38,82,39,1093,57,39,27,33,41,51,22,50,27,52,101,27,48,67,151,23,20,42,110,40,19,27,31,20,22,34,28,211,19,58,24,21,28,19,42,23,18,15,52,22,29,11,29
+[Auction "N"]
+1S 2D 4S Pass 
+Pass 5C Pass 5D 
+Pass Pass Pass 
+[Play "S"]
+SA S7 S3 D3 
+H9 HA H7 H2 
+DQ D6 D5 DJ 
+S5 S9 SQ D4 
+HT H3 HQ HK 
+D2 D7 D8 DK 
+D9 ST S4 DA 
+DT H5 C8 H4 
+S2 H6 SJ C2 
+S6 H8 SK C6 
+C4 C5 CA C7 
+-  -  C3 -  
+*
+
+[Event "Dreamland Cup 2026 Final"]
+[Site "RealBridge"]
+[Date "2026.12.22"]
+[Board "2"]
+[West "Jay Tang#"]
+[North "Teresasun#"]
+[East "Jianqiao Gu#"]
+[South "Ying Wang#"]
+[Dealer "E"]
+[Vulnerable "NS"]
+[Deal "N:KQ73.K.J874.K654 JT.65.T6532.A973 8542.QJ98.9.QJT2 A96.AT7432.AKQ.8"]
+[Scoring "IMP"]
+[Declarer "W"]
+[Contract "2H"]
+[Result "10"]
+[Score "NS -170"]
+[Table "1"]
+[Room "Closed"]
+[HomeTeam "知行致远"]
+[VisitTeam "茶馆聚朋友"]
+[ScoreIMP "NS -7 EW 7"]
+[DoubleDummyTricks "78447784476599665996"]
+[OptimumResultTable "Declarer;Denomination\2R;Result\2R"]
+N NT  7
+N  S  8
+N  H  4
+N  D  4
+N  C  7
+S NT  7
+S  S  8
+S  H  4
+S  D  4
+S  C  7
+E NT  6
+E  S  5
+E  H  9
+E  D  9
+E  C  6
+W NT  6
+W  S  5
+W  H  9
+W  D  9
+W  C  6
+[OptimumScore "NS -140"]
+[Competition "Teams"]
+% RBDATA 7,0,3,429,38,90,120,115,49,94,231,134,617,81,143,102,26,12,91,30,29,69,29,23,47,36,48,14,35,15,13,12,87,17,258,14,36,51,36,51,16,22,74,14,19,153
+[Auction "E"]
+Pass Pass 1H X 
+Pass 1S 2H Pass 
+Pass Pass 
+[Play "N"]
+SK SJ S5 SA 
+S3 ST S2 S6 
+HK H5 H8 HA 
+SQ H6 S4 S9 
+D4 D2 D9 DA 
+S7 C3 H9 H3 
+C4 D3 S8 H2 
+D7 C7 HJ H7 
+-  -  CQ -  
+*
+
+[Event "Dreamland Cup 2026 Final"]
+[Site "RealBridge"]
+[Date "2026.12.22"]
+[Board "2"]
+[West "Kevin Xyou#"]
+[North "Xi Xing#"]
+[East "Xinshan Zhao#"]
+[South "Suyan Liu#"]
+[Dealer "E"]
+[Vulnerable "NS"]
+[Deal "N:KQ73.K.J874.K654 JT.65.T6532.A973 8542.QJ98.9.QJT2 A96.AT7432.AKQ.8"]
+[Scoring "IMP"]
+[Declarer "S"]
+[Contract "2S"]
+[Result "8"]
+[Score "NS 110"]
+[Table "2"]
+[Room "Open"]
+[HomeTeam "知行致远"]
+[VisitTeam "茶馆聚朋友"]
+[ScoreIMP "NS 7 EW -7"]
+[DoubleDummyTricks "78447784476599665996"]
+[OptimumResultTable "Declarer;Denomination\2R;Result\2R"]
+N NT  7
+N  S  8
+N  H  4
+N  D  4
+N  C  7
+S NT  7
+S  S  8
+S  H  4
+S  D  4
+S  C  7
+E NT  6
+E  S  5
+E  H  9
+E  D  9
+E  C  6
+W NT  6
+W  S  5
+W  H  9
+W  D  9
+W  C  6
+[OptimumScore "NS -140"]
+[Competition "Teams"]
+% RBDATA 8,2,1,186,148,52,80,74,116,111,115,281,51,131,248,50,324,15,485,39,5,29,68,70,13,6,306,23,120,31,36,15,43,19,102,100,12,35,21,449,24,12,88,25,28,28,14,58,47,6,18,128,8,14,16,16
+[Auction "E"]
+Pass Pass 1H X 
+Pass 1S 2H 2S 
+Pass Pass Pass 
+[Play "W"]
+DA D4 D6 D9 
+DK D7 D2 S2 
+HA HK H5 H8 
+C8 C4 CA C2 
+S6 C5 C9 CT 
+H2 D8 H6 H9 
+S9 SQ ST S4 
+DQ DJ D5 S5 
+SA S3 SJ S8 
+H4 S7 D3 HJ 
+-  SK DT -  
+*
+
+[Event "Dreamland Cup 2026 Final"]
+[Site "RealBridge"]
+[Date "2026.12.22"]
+[Board "3"]
+[West "Kevin Xyou#"]
+[North "Xi Xing#"]
+[East "Xinshan Zhao#"]
+[South "Suyan Liu#"]
+[Dealer "S"]
+[Vulnerable "EW"]
+[Deal "N:T53.T4.A853.AJ92 J97.AJ752.K64.T3 Q8.K83.J97.KQ875 AK642.Q96.QT2.64"]
+[Scoring "IMP"]
+[Declarer "W"]
+[Contract "2S"]
+[Result "8"]
+[Score "NS -110"]
+[Table "2"]
+[Room "Open"]
+[HomeTeam "知行致远"]
+[VisitTeam "茶馆聚朋友"]
+[ScoreIMP "NS 1 EW -1"]
+[DoubleDummyTricks "64478644786996569965"]
+[OptimumResultTable "Declarer;Denomination\2R;Result\2R"]
+N NT  6
+N  S  4
+N  H  4
+N  D  7
+N  C  8
+S NT  6
+S  S  4
+S  H  4
+S  D  7
+S  C  8
+E NT  6
+E  S  9
+E  H  9
+E  D  6
+E  C  5
+W NT  6
+W  S  9
+W  H  9
+W  D  6
+W  C  5
+[OptimumScore "NS -140"]
+[Competition "Teams"]
+% RBDATA 8,2,1,73,268,43,227,252,24,63,669,430,31,37,141,25,19,10,231,48,199,34,29,21,24,18,19,407,57,148,19,21,19,11,41,25,12,8
+[Auction "S"]
+Pass 1S Pass 2S 
+Pass Pass Pass 
+[Play "N"]
+HT H2 HK H6 
+C2 C3 CK C6 
+CA CT CQ C4 
+DA D4 D9 D2 
+C9 S9 C5 DT 
+S3 S7 S8 SA 
+S5 SJ SQ SK 
+*
+
+[Event "Dreamland Cup 2026 Final"]
+[Site "RealBridge"]
+[Date "2026.12.22"]
+[Board "3"]
+[West "Jay Tang#"]
+[North "Teresasun#"]
+[East "Jianqiao Gu#"]
+[South "Ying Wang#"]
+[Dealer "S"]
+[Vulnerable "EW"]
+[Deal "N:T53.T4.A853.AJ92 J97.AJ752.K64.T3 Q8.K83.J97.KQ875 AK642.Q96.QT2.64"]
+[Scoring "IMP"]
+[Declarer "W"]
+[Contract "3S"]
+[Result "9"]
+[Score "NS -140"]
+[Table "1"]
+[Room "Closed"]
+[HomeTeam "知行致远"]
+[VisitTeam "茶馆聚朋友"]
+[ScoreIMP "NS -1 EW 1"]
+[DoubleDummyTricks "64478644786996569965"]
+[OptimumResultTable "Declarer;Denomination\2R;Result\2R"]
+N NT  6
+N  S  4
+N  H  4
+N  D  7
+N  C  8
+S NT  6
+S  S  4
+S  H  4
+S  D  7
+S  C  8
+E NT  6
+E  S  9
+E  H  9
+E  D  6
+E  C  5
+W NT  6
+W  S  9
+W  H  9
+W  D  6
+W  C  5
+[OptimumScore "NS -140"]
+[Competition "Teams"]
+% RBDATA 13,0,3,169,43,144,174,60,65,463,149,64,66,36,42,229,42,81,373,731,35,21,22,32,15,54,22,37,14,28,96,40,31,17,27,153,37,50,24,109,14,25,15,26,44,17,19,21,139,20,27,23,15,10,26
+[Auction "S"]
+Pass 1S Pass 2S 
+Pass Pass 2NT X 
+3C Pass Pass 3S 
+Pass Pass Pass 
+[Play "N"]
+HT HA H3 H6 
+S3 S7 S8 SA 
+S5 S9 SQ SK 
+ST SJ C5 S2 
+H4 H2 H8 HQ 
+D8 H5 HK H9 
+C2 C3 CK C6 
+CA CT CQ C4 
+DA D4 D9 D2 
+CJ -  -  -  
+*
+
+[Event "Dreamland Cup 2026 Final"]
+[Site "RealBridge"]
+[Date "2026.12.22"]
+[Board "4"]
+[West "Kevin Xyou#"]
+[North "Xi Xing#"]
+[East "Xinshan Zhao#"]
+[South "Suyan Liu#"]
+[Dealer "W"]
+[Vulnerable "All"]
+[Deal "N:K63.2.KJT976.QT4 QT85.J75.54.K952 A.A984.AQ83.AJ86 J9742.KQT63.2.73"]
+[Scoring "IMP"]
+[Declarer "S"]
+[Contract "3NT"]
+[Result "12"]
+[Score "NS 690"]
+[Table "2"]
+[Room "Open"]
+[HomeTeam "知行致远"]
+[VisitTeam "茶馆聚朋友"]
+[ScoreIMP "NS -1 EW 1"]
+[DoubleDummyTricks "d78ddd78dd0550005500"]
+[OptimumResultTable "Declarer;Denomination\2R;Result\2R"]
+N NT 13
+N  S  7
+N  H  8
+N  D 13
+N  C 13
+S NT 13
+S  S  7
+S  H  8
+S  D 13
+S  C 13
+E NT  0
+E  S  5
+E  H  5
+E  D  0
+E  C  0
+W NT  0
+W  S  5
+W  H  5
+W  D  0
+W  C  0
+[OptimumScore "NS +2220"]
+[Competition "Teams"]
+% RBDATA 14,2,1,97,85,127,626,58,53,50,55,133,197,15,34,47,16,58,13,45,12,8,21,422,30,14,13,99,17,72,14,129,23,46,20,13,61,17,34,14,28,61,43,18,21,21,19,16,24,63
+[Auction "W"]
+Pass 2D Pass 3NT 
+Pass Pass Pass 
+[Play "W"]
+HK H2 H5 HA 
+S4 S3 S5 SA 
+D2 D6 D4 DA 
+S7 D7 D5 DQ 
+H3 D9 C5 D8 
+C3 DT HJ D3 
+H6 DJ C2 C6 
+C7 DK S8 H4 
+S2 SK ST H8 
+HT CQ CK CA 
+*
+
+[Event "Dreamland Cup 2026 Final"]
+[Site "RealBridge"]
+[Date "2026.12.22"]
+[Board "4"]
+[West "Jay Tang#"]
+[North "Teresasun#"]
+[East "Jianqiao Gu#"]
+[South "Ying Wang#"]
+[Dealer "W"]
+[Vulnerable "All"]
+[Deal "N:K63.2.KJT976.QT4 QT85.J75.54.K952 A.A984.AQ83.AJ86 J9742.KQT63.2.73"]
+[Scoring "IMP"]
+[Declarer "N"]
+[Contract "3NT"]
+[Result "13"]
+[Score "NS 720"]
+[Table "1"]
+[Room "Closed"]
+[HomeTeam "知行致远"]
+[VisitTeam "茶馆聚朋友"]
+[ScoreIMP "NS 1 EW -1"]
+[DoubleDummyTricks "d78ddd78dd0550005500"]
+[OptimumResultTable "Declarer;Denomination\2R;Result\2R"]
+N NT 13
+N  S  7
+N  H  8
+N  D 13
+N  C 13
+S NT 13
+S  S  7
+S  H  8
+S  D 13
+S  C 13
+E NT  0
+E  S  5
+E  H  5
+E  D  0
+E  C  0
+W NT  0
+W  S  5
+W  H  5
+W  D  0
+W  C  0
+[OptimumScore "NS +2220"]
+[Competition "Teams"]
+% RBDATA 14,0,3,134,180,62,36,325,202,75,151,42,285,32,30,22,42,30,31,198,30,61,43,44,74,82,45,359,39,64,124,31,34,31,130,35,29,38,31,36,47,66,203,49,24,423,42,76,46,228,29,43,34,14,29,92,26,14,31,45,107,17,77,36,26,11,14,27,14,7
+[Auction "W"]
+Pass Pass Pass 1D 
+Pass 2D Pass 2H 
+Pass 2NT Pass 3NT 
+Pass Pass Pass 
+[Play "E"]
+S5 SA S2 S3 
+D4 D3 D2 DT 
+C2 C6 C7 CT 
+C5 CJ C3 C4 
+C9 CA H6 CQ 
+D5 DA H3 D6 
+S8 DQ S4 D7 
+H5 D8 HK DK 
+ST H4 S7 DJ 
+SQ H8 S9 D9 
+H7 C8 SJ SK 
+CK H9 HT S6 
+HJ HA HQ H2 
+
+[Event "Dreamland Cup 2026 Final"]
+[Site "RealBridge"]
+[Date "2026.12.22"]
+[Board "5"]
+[West "Kevin Xyou#"]
+[North "Xi Xing#"]
+[East "Xinshan Zhao#"]
+[South "Suyan Liu#"]
+[Dealer "N"]
+[Vulnerable "NS"]
+[Deal "N:T.AK85.AT87.QT73 AJ85.J72.Q9.AKJ8 7432.Q9.KJ632.92 KQ96.T643.54.654"]
+[Scoring "IMP"]
+[Declarer "E"]
+[Contract "4S"]
+[Result "8"]
+[Score "NS 100"]
+[Table "2"]
+[Room "Open"]
+[HomeTeam "知行致远"]
+[VisitTeam "茶馆聚朋友"]
+[ScoreIMP "NS -3 EW 3"]
+[DoubleDummyTricks "667a6667a65763657636"]
+[OptimumResultTable "Declarer;Denomination\2R;Result\2R"]
+N NT  6
+N  S  6
+N  H  7
+N  D 10
+N  C  6
+S NT  6
+S  S  6
+S  H  7
+S  D 10
+S  C  6
+E NT  5
+E  S  7
+E  H  6
+E  D  3
+E  C  6
+W NT  5
+W  S  7
+W  H  6
+W  D  3
+W  C  6
+[OptimumScore "NS +130"]
+[Competition "Teams"]
+% RBDATA 18,2,1,54,444,498,222,70,270,44,23,65,179,298,31,58,143,26,7,18,28,11,11,10,84,21,30,18,188,27,7,17,8,23,6,97,10,21,13,45,11,29,7,18
+[Auction "N"]
+1D =1= X 2D X =2= 
+Pass 4S Pass Pass 
+Pass 
+[Note "1:  * 4+ [0:33]"]
+[Note "2: 2M "]
+[Play "S"]
+C9 C4 C7 CA 
+S2 S6 ST SA 
+S3 SK H5 S5 
+C2 C5 C3 C8 
+S4 S9 D7 SJ 
+S7 SQ D8 S8 
+D3 C6 CT CJ 
+D2 D4 CQ CK 
+*
+
+[Event "Dreamland Cup 2026 Final"]
+[Site "RealBridge"]
+[Date "2026.12.22"]
+[Board "5"]
+[West "Jay Tang#"]
+[North "Teresasun#"]
+[East "Jianqiao Gu#"]
+[South "Ying Wang#"]
+[Dealer "N"]
+[Vulnerable "NS"]
+[Deal "N:T.AK85.AT87.QT73 AJ85.J72.Q9.AKJ8 7432.Q9.KJ632.92 KQ96.T643.54.654"]
+[Scoring "IMP"]
+[Declarer "E"]
+[Contract "4S"]
+[Result "6"]
+[Score "NS 200"]
+[Table "1"]
+[Room "Closed"]
+[HomeTeam "知行致远"]
+[VisitTeam "茶馆聚朋友"]
+[ScoreIMP "NS 3 EW -3"]
+[DoubleDummyTricks "667a6667a65763657636"]
+[OptimumResultTable "Declarer;Denomination\2R;Result\2R"]
+N NT  6
+N  S  6
+N  H  7
+N  D 10
+N  C  6
+S NT  6
+S  S  6
+S  H  7
+S  D 10
+S  C  6
+E NT  5
+E  S  7
+E  H  6
+E  D  3
+E  C  6
+W NT  5
+W  S  7
+W  H  6
+W  D  3
+W  C  6
+[OptimumScore "NS +130"]
+[Competition "Teams"]
+% RBDATA 18,0,3,656,397,218,74,269,490,36,57,45,27,26,19,256,337,278,42,53,105,34,46,34,147,32,21,42,329,234,20,45,57,22,34,21,95,27,54,19,755,62,31,20,13,23,29,15,37,22,26,17,18,22,15,9,32
+[Auction "N"]
+1D X 3D Pass 
+Pass X Pass 4D 
+Pass 4S Pass Pass 
+Pass 
+[Play "S"]
+S2 S6 ST SJ 
+S3 S9 DT S5 
+C2 C4 C3 CJ 
+HQ H3 H5 H2 
+H9 H4 HK H7 
+C9 H6 HA HJ 
+S4 C5 C7 CK 
+D2 D4 DA D9 
+S7 C6 CT CA 
+DK D5 D7 DQ 
+DJ -  -  -  
+*
+
+[Event "Dreamland Cup 2026 Final"]
+[Site "RealBridge"]
+[Date "2026.12.22"]
+[Board "6"]
+[West "Kevin Xyou#"]
+[North "Xi Xing#"]
+[East "Xinshan Zhao#"]
+[South "Suyan Liu#"]
+[Dealer "E"]
+[Vulnerable "EW"]
+[Deal "N:7.QJT764.7.AQJT6 AKQT93.K5.AKQ8.8 J65.A92.J95.K532 842.83.T6432.974"]
+[Scoring "IMP"]
+[Declarer "N"]
+[Contract "5HX"]
+[Result "11"]
+[Score "NS 650"]
+[Table "2"]
+[Room "Open"]
+[HomeTeam "知行致远"]
+[VisitTeam "茶馆聚朋友"]
+[ScoreIMP "NS 16 EW -16"]
+[DoubleDummyTricks "22b1b22b1b2a2a12a2a1"]
+[OptimumResultTable "Declarer;Denomination\2R;Result\2R"]
+N NT  2
+N  S  2
+N  H 11
+N  D  1
+N  C 11
+S NT  2
+S  S  2
+S  H 11
+S  D  1
+S  C 11
+E NT  2
+E  S 10
+E  H  2
+E  D 10
+E  C  1
+W NT  2
+W  S 10
+W  H  2
+W  D 10
+W  C  1
+[OptimumScore "NS +200"]
+[Competition "Teams"]
+% RBDATA 22,2,1,399,36,42,112,40,377,186,32,131,46,17,79,100,27,27,26,17,22,51,40,44,20,63,18,41,49,17,41,27,16,29,14,19,8
+[Auction "E"]
+2C Pass 2D 2H 
+2S 4H X Pass 
+4S Pass Pass 5H 
+Pass Pass X Pass 
+Pass Pass 
+[Play "E"]
+SK S5 S8 S7 
+SA S6 S4 H6 
+HK HA H3 HQ 
+H5 H2 H8 HJ 
+*
+
+[Event "Dreamland Cup 2026 Final"]
+[Site "RealBridge"]
+[Date "2026.12.22"]
+[Board "6"]
+[West "Jay Tang#"]
+[North "Teresasun#"]
+[East "Jianqiao Gu#"]
+[South "Ying Wang#"]
+[Dealer "E"]
+[Vulnerable "EW"]
+[Deal "N:7.QJT764.7.AQJT6 AKQT93.K5.AKQ8.8 J65.A92.J95.K532 842.83.T6432.974"]
+[Scoring "IMP"]
+[Declarer "E"]
+[Contract "5S"]
+[Result "12"]
+[Score "NS -680"]
+[Table "1"]
+[Room "Closed"]
+[HomeTeam "知行致远"]
+[VisitTeam "茶馆聚朋友"]
+[ScoreIMP "NS -16 EW 16"]
+[DoubleDummyTricks "22b1b22b1b2a2a12a2a1"]
+[OptimumResultTable "Declarer;Denomination\2R;Result\2R"]
+N NT  2
+N  S  2
+N  H 11
+N  D  1
+N  C 11
+S NT  2
+S  S  2
+S  H 11
+S  D  1
+S  C 11
+E NT  2
+E  S 10
+E  H  2
+E  D 10
+E  C  1
+W NT  2
+W  S 10
+W  H  2
+W  D 10
+W  C  1
+[OptimumScore "NS +200"]
+[Competition "Teams"]
+% RBDATA 23,0,3,328,53,131,56,49,366,285,40,51,52,106,80,145,70,65,26,20,31,40,39,23,20,22,19,18,15,38,21,19,17,139,61,19,45,26,295,28,56,29,215,19,17,28,55,20,18
+[Auction "E"]
+2C Pass 2H =1= 4H 
+4S 5H 5S Pass 
+Pass Pass 
+[Note "1: bust"]
+[Play "S"]
+HA H3 H7 H5 
+H2 H8 HJ HK 
+S6 S2 S7 SA 
+S5 S4 H4 SK 
+SJ S8 H6 SQ 
+C3 C4 HT ST 
+H9 C7 CJ S9 
+C2 C9 CQ S3 
+D5 D2 D7 DA 
+*
+
+[Event "Dreamland Cup 2026 Final"]
+[Site "RealBridge"]
+[Date "2026.12.22"]
+[Board "7"]
+[West "Kevin Xyou#"]
+[North "Xi Xing#"]
+[East "Xinshan Zhao#"]
+[South "Suyan Liu#"]
+[Dealer "S"]
+[Vulnerable "All"]
+[Deal "N:K.KQT5.AJT73.873 A7643.A8432.9.54 QJT8.76.542.QJT6 952.J9.KQ86.AK92"]
+[Scoring "IMP"]
+[Declarer "E"]
+[Contract "2S"]
+[Result "8"]
+[Score "NS -110"]
+[Table "2"]
+[Room "Open"]
+[HomeTeam "知行致远"]
+[VisitTeam "茶馆聚朋友"]
+[ScoreIMP "NS -7 EW 7"]
+[DoubleDummyTricks "75666756666876668766"]
+[OptimumResultTable "Declarer;Denomination\2R;Result\2R"]
+N NT  7
+N  S  5
+N  H  6
+N  D  6
+N  C  6
+S NT  7
+S  S  5
+S  H  6
+S  D  6
+S  C  6
+E NT  6
+E  S  8
+E  H  7
+E  D  6
+E  C  6
+W NT  6
+W  S  8
+W  H  7
+W  D  6
+W  C  6
+[OptimumScore "NS -110"]
+[Competition "Teams"]
+% RBDATA 8,2,1,257,106,42,171,91,109,36,141,44,54,21,78,27,479,120,31,17,57,81,18,14,48,47,16,32,41,101,17,7,317,20,13,7,354,26,35,22,100,22,10,19,39,106,22,11,42,48,11,10,39,16,7,27,10,18,29,10,28
+[Auction "S"]
+Pass 1D Pass 1S 
+Pass 1NT Pass 2H 
+Pass 2S Pass Pass 
+Pass 
+[Play "S"]
+CQ CA C8 C5 
+H6 HJ HK HA 
+D5 DQ DA D9 
+S8 S2 SK S3 
+H7 H9 HQ H2 
+CT CK C7 C4 
+C6 C2 C3 S4 
+ST D6 H5 H3 
+D4 DK D3 H4 
+SJ S5 D7 SA 
+SQ C9 HT H8 
+D2 -  -  -  
+*
+
+[Event "Dreamland Cup 2026 Final"]
+[Site "RealBridge"]
+[Date "2026.12.22"]
+[Board "7"]
+[West "Jay Tang#"]
+[North "Teresasun#"]
+[East "Jianqiao Gu#"]
+[South "Ying Wang#"]
+[Dealer "S"]
+[Vulnerable "All"]
+[Deal "N:K.KQT5.AJT73.873 A7643.A8432.9.54 QJT8.76.542.QJT6 952.J9.KQ86.AK92"]
+[Scoring "IMP"]
+[Declarer "E"]
+[Contract "3S"]
+[Result "7"]
+[Score "NS 200"]
+[Table "1"]
+[Room "Closed"]
+[HomeTeam "知行致远"]
+[VisitTeam "茶馆聚朋友"]
+[ScoreIMP "NS 7 EW -7"]
+[DoubleDummyTricks "75666756666876668766"]
+[OptimumResultTable "Declarer;Denomination\2R;Result\2R"]
+N NT  7
+N  S  5
+N  H  6
+N  D  6
+N  C  6
+S NT  7
+S  S  5
+S  H  6
+S  D  6
+S  C  6
+E NT  6
+E  S  8
+E  H  7
+E  D  6
+E  C  6
+W NT  6
+W  S  8
+W  H  7
+W  D  6
+W  C  6
+[OptimumScore "NS -110"]
+[Competition "Teams"]
+% RBDATA 13,0,3,175,108,142,101,136,213,82,162,38,76,36,476,28,31,126,44,111,22,36,31,49,132,32,19,63,149,399,22,35,159,80,49,21,14,18,18,20,28,18,54,18,42,24,37,87,21,22,46,7,127,25,49,26,64,29,19,26,19,21,22,20,12,11,11,15
+[Auction "S"]
+Pass 1D 1H 1S 
+Pass 2C Pass 2S 
+Pass 3S Pass Pass 
+Pass 
+[Play "S"]
+H7 H9 HT HA 
+D5 DQ DA D9 
+H6 HJ HQ H2 
+S8 S2 SK SA 
+ST C2 H5 H3 
+SQ S5 D3 S3 
+SJ S9 C8 S4 
+CQ CA C3 C4 
+D2 DK D7 H4 
+D4 D6 DT S6 
+CT CK C7 C5 
+C6 D8 DJ S7 
+CJ C9 HK H8 
+
+[Event "Dreamland Cup 2026 Final"]
+[Site "RealBridge"]
+[Date "2026.12.22"]
+[Board "8"]
+[West "Kevin Xyou#"]
+[North "Xi Xing#"]
+[East "Xinshan Zhao#"]
+[South "Suyan Liu#"]
+[Dealer "W"]
+[Vulnerable "-"]
+[Deal "N:54.AQ4.92.AJT865 AKJT7.JT83.AQ7.K Q8.K52.J864.9742 9632.976.KT53.Q3"]
+[Scoring "IMP"]
+[Declarer "W"]
+[Contract "4S"]
+[Result "10"]
+[Score "NS -420"]
+[Table "2"]
+[Room "Open"]
+[HomeTeam "知行致远"]
+[VisitTeam "茶馆聚朋友"]
+[ScoreIMP "NS 0 EW -0"]
+[DoubleDummyTricks "43448434489989599895"]
+[OptimumResultTable "Declarer;Denomination\2R;Result\2R"]
+N NT  4
+N  S  3
+N  H  4
+N  D  4
+N  C  8
+S NT  4
+S  S  3
+S  H  4
+S  D  4
+S  C  8
+E NT  9
+E  S  9
+E  H  8
+E  D  9
+E  C  5
+W NT  9
+W  S  9
+W  H  8
+W  D  9
+W  C  5
+[OptimumScore "NS -300"]
+[Competition "Teams"]
+% RBDATA 18,2,1,79,116,144,115,51,37,545,146,60,35,73,641,31,37,18,20,19,9,22,21,32,37,25,19,17,12,23,7,45,15,21,23,22,8,51,27,51,26,20,29,11,12,10
+[Auction "W"]
+Pass 1C =1= X Pass 
+1S Pass 4S Pass 
+Pass Pass 
+[Note "1: 2+"]
+[Play "N"]
+D9 DA D4 D5 
+S5 SA S8 S3 
+S4 SK SQ S2 
+D2 DQ D6 D3 
+C8 D7 D8 DT 
+C6 CK DJ DK 
+H4 H3 HK H7 
+HQ H8 H5 H6 
+HA -  -  -  
+*
+
+[Event "Dreamland Cup 2026 Final"]
+[Site "RealBridge"]
+[Date "2026.12.22"]
+[Board "8"]
+[West "Jay Tang#"]
+[North "Teresasun#"]
+[East "Jianqiao Gu#"]
+[South "Ying Wang#"]
+[Dealer "W"]
+[Vulnerable "-"]
+[Deal "N:54.AQ4.92.AJT865 AKJT7.JT83.AQ7.K Q8.K52.J864.9742 9632.976.KT53.Q3"]
+[Scoring "IMP"]
+[Declarer "W"]
+[Contract "4S"]
+[Result "10"]
+[Score "NS -420"]
+[Table "1"]
+[Room "Closed"]
+[HomeTeam "知行致远"]
+[VisitTeam "茶馆聚朋友"]
+[ScoreIMP "NS -0 EW 0"]
+[DoubleDummyTricks "43448434489989599895"]
+[OptimumResultTable "Declarer;Denomination\2R;Result\2R"]
+N NT  4
+N  S  3
+N  H  4
+N  D  4
+N  C  8
+S NT  4
+S  S  3
+S  H  4
+S  D  4
+S  C  8
+E NT  9
+E  S  9
+E  H  8
+E  D  9
+E  C  5
+W NT  9
+W  S  9
+W  H  8
+W  D  9
+W  C  5
+[OptimumScore "NS -300"]
+[Competition "Teams"]
+% RBDATA 18,0,3,50,46,70,153,114,129,40,36,36,224,90,151,37,18,71,32,24,40,22,133,93,25,22,44,155,19,24,52,33,44,16,13,23,38,120,23,15,35,23
+[Auction "W"]
+Pass 1C X 2C 
+2S 3C 4S Pass 
+Pass Pass 
+[Play "N"]
+S5 SA S8 S3 
+CA CK C2 C3 
+D9 D7 DJ DK 
+S4 SK SQ S2 
+D2 DQ D4 D3 
+C8 DA D6 D5 
+C5 S7 D8 S9 
+-  -  -  DT 
+*
+
+[Event "Dreamland Cup 2026 Final"]
+[Site "RealBridge"]
+[Date "2026.12.22"]
+[Board "9"]
+[West "Kevin Xyou#"]
+[North "Xi Xing#"]
+[East "Xinshan Zhao#"]
+[South "Suyan Liu#"]
+[Dealer "N"]
+[Vulnerable "EW"]
+[Deal "N:AJ5.843.43.AKJ73 KQT84.T952.QT95. 3.A6.AKJ872.Q965 9762.KQJ7.6.T842"]
+[Scoring "IMP"]
+[Declarer "N"]
+[Contract "3NT"]
+[Result "9"]
+[Score "NS 400"]
+[Table "2"]
+[Room "Open"]
+[HomeTeam "知行致远"]
+[VisitTeam "茶馆聚朋友"]
+[ScoreIMP "NS -11 EW 11"]
+[DoubleDummyTricks "b55bca55bc1881018710"]
+[OptimumResultTable "Declarer;Denomination\2R;Result\2R"]
+N NT 11
+N  S  5
+N  H  5
+N  D 11
+N  C 12
+S NT 10
+S  S  5
+S  H  5
+S  D 11
+S  C 12
+E NT  1
+E  S  8
+E  H  8
+E  D  1
+E  C  0
+W NT  1
+W  S  8
+W  H  7
+W  D  1
+W  C  0
+[OptimumScore "NS +920"]
+[Competition "Teams"]
+% RBDATA 14,2,1,336,162,152,237,195,90,28,221,33,107,110,136,215,21,503,125,22,18,49,32,13,109,39,32,12,43,20,109,15,110,34,54,23,34,29,25,13,21,39,52,28,26,32,21,9,9,15,16,36,64
+[Auction "N"]
+1C 1S 2D 2S 
+2NT Pass 3NT Pass 
+Pass Pass 
+[Play "E"]
+SQ S3 S6 S5 
+HT HA H7 H3 
+H2 C5 C4 CK 
+D5 DA D6 D3 
+H5 CQ C2 C3 
+S4 C9 CT CJ 
+H9 C6 C8 CA 
+S8 H6 S2 C7 
+ST D2 S7 SA 
+D9 DK S9 D4 
+*
+
+[Event "Dreamland Cup 2026 Final"]
+[Site "RealBridge"]
+[Date "2026.12.22"]
+[Board "9"]
+[West "Jay Tang#"]
+[North "Teresasun#"]
+[East "Jianqiao Gu#"]
+[South "Ying Wang#"]
+[Dealer "N"]
+[Vulnerable "EW"]
+[Deal "N:AJ5.843.43.AKJ73 KQT84.T952.QT95. 3.A6.AKJ872.Q965 9762.KQJ7.6.T842"]
+[Scoring "IMP"]
+[Declarer "N"]
+[Contract "6C"]
+[Result "12"]
+[Score "NS 920"]
+[Table "1"]
+[Room "Closed"]
+[HomeTeam "知行致远"]
+[VisitTeam "茶馆聚朋友"]
+[ScoreIMP "NS 11 EW -11"]
+[DoubleDummyTricks "b55bca55bc1881018710"]
+[OptimumResultTable "Declarer;Denomination\2R;Result\2R"]
+N NT 11
+N  S  5
+N  H  5
+N  D 11
+N  C 12
+S NT 10
+S  S  5
+S  H  5
+S  D 11
+S  C 12
+E NT  1
+E  S  8
+E  H  8
+E  D  1
+E  C  0
+W NT  1
+W  S  8
+W  H  7
+W  D  1
+W  C  0
+[OptimumScore "NS +920"]
+[Competition "Teams"]
+% RBDATA 25,0,3,413,126,336,80,55,367,130,86,241,581,249,71,781,124,92,71,259,45,36,27,96,132,31,47,84,159,272,36,107,48,51,20,25,29,28,252,26,25,34,38,300,167,50,250,551,42,29,38,82,346,29,256,17,75,30,42,26,17,51,120
+[Auction "N"]
+1C Pass 1D Pass 
+1NT Pass 2D =1= Pass 
+2S Pass 4C =2= Pass 
+4D =3= Pass 5C Pass 
+6C Pass Pass Pass 
+[Note "1: GF"]
+[Note "2: MW"]
+[Note "3: 03"]
+[Play "E"]
+SK S3 S7 SA 
+H2 C5 C2 CA 
+S4 CQ C4 C3 
+H5 C6 C8 CK 
+D5 DJ D6 D3 
+D9 D7 HK D4 
+HT HA H7 H4 
+DT DA CT CJ 
+S8 C9 S2 S5 
+DQ DK S6 SJ 
+*
+
+[Event "Dreamland Cup 2026 Final"]
+[Site "RealBridge"]
+[Date "2026.12.22"]
+[Board "10"]
+[West "Kevin Xyou#"]
+[North "Xi Xing#"]
+[East "Xinshan Zhao#"]
+[South "Suyan Liu#"]
+[Dealer "E"]
+[Vulnerable "All"]
+[Deal "N:K9.A3.KQT85.AJ53 T763.Q852.96.762 QJ842.KJT96.72.T A5.74.AJ43.KQ984"]
+[Scoring "IMP"]
+[Declarer "N"]
+[Contract "4H"]
+[Result "10"]
+[Score "NS 620"]
+[Table "2"]
+[Room "Open"]
+[HomeTeam "知行致远"]
+[VisitTeam "茶馆聚朋友"]
+[ScoreIMP "NS 0 EW -0"]
+[DoubleDummyTricks "9aa979aa973224633346"]
+[OptimumResultTable "Declarer;Denomination\2R;Result\2R"]
+N NT  9
+N  S 10
+N  H 10
+N  D  9
+N  C  7
+S NT  9
+S  S 10
+S  H 10
+S  D  9
+S  C  7
+E NT  3
+E  S  2
+E  H  2
+E  D  4
+E  C  6
+W NT  3
+W  S  3
+W  H  3
+W  D  4
+W  C  6
+[OptimumScore "NS +620"]
+[Competition "Teams"]
+% RBDATA 17,2,1,179,35,320,126,89,86,102,43,44,311,33,42,57,267,55,75,174,262,150,619,30,22,25,115,14,401,32,20,20,22,25,11,12,25,10,17,18,11,69,21,177,25
+[Auction "E"]
+Pass Pass 1C =1= 1NT 
+Pass 2D =2= Pass 2H 
+Pass 2S Pass 3NT 
+Pass 4H Pass Pass 
+Pass 
+[Note "1: 2+"]
+[Note "2:  * to H [0:06]"]
+[Play "E"]
+D9 D2 DA DT 
+S7 S2 SA S9 
+S3 S4 S5 SK 
+H2 H6 H4 HA 
+H5 HK H7 H3 
+HQ H9 C9 C3 
+C2 -  -  -  
+*
+
+[Event "Dreamland Cup 2026 Final"]
+[Site "RealBridge"]
+[Date "2026.12.22"]
+[Board "10"]
+[West "Jay Tang#"]
+[North "Teresasun#"]
+[East "Jianqiao Gu#"]
+[South "Ying Wang#"]
+[Dealer "E"]
+[Vulnerable "All"]
+[Deal "N:K9.A3.KQT85.AJ53 T763.Q852.96.762 QJ842.KJT96.72.T A5.74.AJ43.KQ984"]
+[Scoring "IMP"]
+[Declarer "N"]
+[Contract "3NT"]
+[Result "10"]
+[Score "NS 630"]
+[Table "1"]
+[Room "Closed"]
+[HomeTeam "知行致远"]
+[VisitTeam "茶馆聚朋友"]
+[ScoreIMP "NS -0 EW 0"]
+[DoubleDummyTricks "9aa979aa973224633346"]
+[OptimumResultTable "Declarer;Denomination\2R;Result\2R"]
+N NT  9
+N  S 10
+N  H 10
+N  D  9
+N  C  7
+S NT  9
+S  S 10
+S  H 10
+S  D  9
+S  C  7
+E NT  3
+E  S  2
+E  H  2
+E  D  4
+E  C  6
+W NT  3
+W  S  3
+W  H  3
+W  D  4
+W  C  6
+[OptimumScore "NS +620"]
+[Competition "Teams"]
+% RBDATA 14,0,3,259,180,119,146,161,350,69,97,43,33,49,256,68,138,39,36,127,47,60,17,135,62,30,27,31,53,55,27,201,36,27,476,63,18,26,128,32,33,21,53,51,67,41,31,29,28,65,31,32,27,12,36,31,24,11,20,54,22,12,25,20,30,10,19,12,17,21
+[Auction "E"]
+Pass Pass 1D 1NT 
+Pass 2D =1= Pass 2H 
+Pass 2S =2= Pass 3NT 
+Pass Pass Pass 
+[Note "1:  * H [0:17]"]
+[Note "2:  * NAT [0:24]"]
+[Play "E"]
+D9 D2 DA D5 
+C6 CT CK CA 
+S3 S2 SA SK 
+C2 H6 C8 C3 
+D6 D7 D4 DT 
+S6 SQ S5 S9 
+S7 SJ C4 C5 
+H2 HJ H4 HA 
+C7 H9 D3 DK 
+H5 S4 DJ DQ 
+H8 S8 H7 D8 
+HQ HK C9 H3 
+ST HT CQ CJ 
+
+[Event "Dreamland Cup 2026 Final"]
+[Site "RealBridge"]
+[Date "2026.12.22"]
+[Board "11"]
+[West "Kevin Xyou#"]
+[North "Xi Xing#"]
+[East "Xinshan Zhao#"]
+[South "Suyan Liu#"]
+[Dealer "S"]
+[Vulnerable "-"]
+[Deal "N:J82.KT65.KQ642.7 T6.J7.85.KQJT984 754.Q982.A973.A6 AKQ93.A43.JT.532"]
+[Scoring "IMP"]
+[Declarer "W"]
+[Contract "3C"]
+[Result "10"]
+[Score "NS -130"]
+[Table "2"]
+[Room "Open"]
+[HomeTeam "知行致远"]
+[VisitTeam "茶馆聚朋友"]
+[ScoreIMP "NS -5 EW 5"]
+[DoubleDummyTricks "63882638826844a6844a"]
+[OptimumResultTable "Declarer;Denomination\2R;Result\2R"]
+N NT  6
+N  S  3
+N  H  8
+N  D  8
+N  C  2
+S NT  6
+S  S  3
+S  H  8
+S  D  8
+S  C  2
+E NT  6
+E  S  8
+E  H  4
+E  D  4
+E  C 10
+W NT  6
+W  S  8
+W  H  4
+W  D  4
+W  C 10
+[OptimumScore "NS -130"]
+[Competition "Teams"]
+% RBDATA 10,2,1,325,58,63,87,43,78,145,110,52,36,35,96,551,31,16,138,18,21,11,99,112,24,13,17,23,10,21,17,10,10,11,18,10,12,17
+[Auction "S"]
+Pass 1S Pass 1NT =1= 
+Pass 2C =2= Pass 3C 
+Pass Pass Pass 
+[Note "1: f"]
+[Note "2:  * 2+ [0:23]"]
+[Play "N"]
+DK D5 D3 DT 
+D2 D8 DA DJ 
+H5 H7 H2 HA 
+S2 S6 S4 SA 
+S8 ST S5 SK 
+SJ HJ S7 SQ 
+*
+
+[Event "Dreamland Cup 2026 Final"]
+[Site "RealBridge"]
+[Date "2026.12.22"]
+[Board "11"]
+[West "Jay Tang#"]
+[North "Teresasun#"]
+[East "Jianqiao Gu#"]
+[South "Ying Wang#"]
+[Dealer "S"]
+[Vulnerable "-"]
+[Deal "N:J82.KT65.KQ642.7 T6.J7.85.KQJT984 754.Q982.A973.A6 AKQ93.A43.JT.532"]
+[Scoring "IMP"]
+[Declarer "W"]
+[Contract "5C"]
+[Result "10"]
+[Score "NS 50"]
+[Table "1"]
+[Room "Closed"]
+[HomeTeam "知行致远"]
+[VisitTeam "茶馆聚朋友"]
+[ScoreIMP "NS 5 EW -5"]
+[DoubleDummyTricks "63882638826844a6844a"]
+[OptimumResultTable "Declarer;Denomination\2R;Result\2R"]
+N NT  6
+N  S  3
+N  H  8
+N  D  8
+N  C  2
+S NT  6
+S  S  3
+S  H  8
+S  D  8
+S  C  2
+E NT  6
+E  S  8
+E  H  4
+E  D  4
+E  C 10
+W NT  6
+W  S  8
+W  H  4
+W  D  4
+W  C 10
+[OptimumScore "NS -130"]
+[Competition "Teams"]
+% RBDATA 20,0,3,462,145,134,199,46,90,337,96,59,98,102,34,124,31,17,72,23,41,16,114,38,37,16,17,63,14,26,17,31,14,16,18,32,16,12,18,29,17
+[Auction "S"]
+Pass 1S Pass 1NT =1= 
+Pass 2C Pass 5C 
+Pass Pass Pass 
+[Note "1: f1"]
+[Play "N"]
+DK D5 D3 DJ 
+D6 D8 DA DT 
+H5 H7 H2 HA 
+S8 S6 S5 SA 
+S2 ST S4 SK 
+SJ HJ S7 SQ 
+C7 CK -  C3 
+*
+
+[Event "Dreamland Cup 2026 Final"]
+[Site "RealBridge"]
+[Date "2026.12.22"]
+[Board "12"]
+[West "Kevin Xyou#"]
+[North "Xi Xing#"]
+[East "Xinshan Zhao#"]
+[South "Suyan Liu#"]
+[Dealer "W"]
+[Vulnerable "NS"]
+[Deal "N:KQJ32.T64.K7.A32 .K952.Q82.KQ9765 A9864.QJ7.943.T4 T75.A83.AJT65.J8"]
+[Scoring "IMP"]
+[Declarer "N"]
+[Contract "2S"]
+[Result "9"]
+[Score "NS 140"]
+[Table "2"]
+[Room "Open"]
+[HomeTeam "知行致远"]
+[VisitTeam "茶馆聚朋友"]
+[ScoreIMP "NS 6 EW -6"]
+[DoubleDummyTricks "6942269422648aa648aa"]
+[OptimumResultTable "Declarer;Denomination\2R;Result\2R"]
+N NT  6
+N  S  9
+N  H  4
+N  D  2
+N  C  2
+S NT  6
+S  S  9
+S  H  4
+S  D  2
+S  C  2
+E NT  6
+E  S  4
+E  H  8
+E  D 10
+E  C 10
+W NT  6
+W  S  4
+W  H  8
+W  D 10
+W  C 10
+[OptimumScore "NS -130"]
+[Competition "Teams"]
+% RBDATA 8,2,1,77,34,117,137,141,71,217,58,59,45,30,15,186,11,28,21,17,15,24,11,62,8,40,25,42,10,204,128,19,31,9,28,20,18,7,20,18,15,8,16,22,23,14,9
+[Auction "W"]
+Pass 1S 2C 2S 
+Pass Pass Pass 
+[Play "E"]
+CK C4 C8 CA 
+C7 S4 S5 SK 
+C5 S6 S7 SQ 
+H2 S8 ST SJ 
+H5 H7 HA HT 
+C6 CT CJ C3 
+D2 D3 DA D7 
+D8 D4 DJ DK 
+HK HJ H3 H4 
+DQ -  -  -  
+*
+
+[Event "Dreamland Cup 2026 Final"]
+[Site "RealBridge"]
+[Date "2026.12.22"]
+[Board "12"]
+[West "Jay Tang#"]
+[North "Teresasun#"]
+[East "Jianqiao Gu#"]
+[South "Ying Wang#"]
+[Dealer "W"]
+[Vulnerable "NS"]
+[Deal "N:KQJ32.T64.K7.A32 .K952.Q82.KQ9765 A9864.QJ7.943.T4 T75.A83.AJT65.J8"]
+[Scoring "IMP"]
+[Declarer "N"]
+[Contract "4S"]
+[Result "9"]
+[Score "NS -100"]
+[Table "1"]
+[Room "Closed"]
+[HomeTeam "知行致远"]
+[VisitTeam "茶馆聚朋友"]
+[ScoreIMP "NS -6 EW 6"]
+[DoubleDummyTricks "6942269422648aa648aa"]
+[OptimumResultTable "Declarer;Denomination\2R;Result\2R"]
+N NT  6
+N  S  9
+N  H  4
+N  D  2
+N  C  2
+S NT  6
+S  S  9
+S  H  4
+S  D  2
+S  C  2
+E NT  6
+E  S  4
+E  H  8
+E  D 10
+E  C 10
+W NT  6
+W  S  4
+W  H  8
+W  D 10
+W  C 10
+[OptimumScore "NS -130"]
+[Competition "Teams"]
+% RBDATA 18,0,3,98,249,356,124,107,45,35,31,127,30,31,24,90,42,44,110,40,16,13,33,80,27,58,28,238,38,155,61,39,54,26,12
+[Auction "W"]
+Pass 1S 2C 4S 
+Pass Pass Pass 
+[Play "E"]
+CK C4 C8 CA 
+C5 S4 S5 SK 
+C6 S6 S7 SQ 
+H2 SA ST S2 
+HK H7 H3 HT 
+DQ D3 DA D7 
+-  -  CJ -  
+*
+
+[Event "Dreamland Cup 2026 Final"]
+[Site "RealBridge"]
+[Date "2026.12.22"]
+[Board "13"]
+[West "Kevin Xyou#"]
+[North "Xi Xing#"]
+[East "Xinshan Zhao#"]
+[South "Suyan Liu#"]
+[Dealer "N"]
+[Vulnerable "All"]
+[Deal "N:KJ8.AKJ.876542.2 T4.Q4.AJ9.QJ9865 Q97632.986.K3.A4 A5.T7532.QT.KT73"]
+[Scoring "IMP"]
+[Declarer "S"]
+[Contract "4S"]
+[Result "11"]
+[Score "NS 650"]
+[Table "2"]
+[Room "Open"]
+[HomeTeam "知行致远"]
+[VisitTeam "茶馆聚朋友"]
+[ScoreIMP "NS 1 EW -1"]
+[DoubleDummyTricks "6b6a56b6a54273842738"]
+[OptimumResultTable "Declarer;Denomination\2R;Result\2R"]
+N NT  6
+N  S 11
+N  H  6
+N  D 10
+N  C  5
+S NT  6
+S  S 11
+S  H  6
+S  D 10
+S  C  5
+E NT  4
+E  S  2
+E  H  7
+E  D  3
+E  C  8
+W NT  4
+W  S  2
+W  H  7
+W  D  3
+W  C  8
+[OptimumScore "NS +650"]
+[Competition "Teams"]
+% RBDATA 18,2,1,63,176,116,90,248,121,34,226,32,74,88,26,19,77,13,36,21,30,19,776,128,20,55,31,45,59,13,17,43,23,17,40,15,17,24,6,20,19,14,9,13,11,26,18
+[Auction "N"]
+1D 2C 2S 3C 
+4S Pass Pass Pass 
+[Play "W"]
+CK C2 C5 CA 
+C7 S8 C6 C4 
+SA SK S4 S2 
+S5 SJ ST S3 
+DT D2 DA D3 
+C3 HJ CQ S6 
+DQ D4 D9 DK 
+H5 HK H4 H6 
+H2 D5 DJ S7 
+*
+
+[Event "Dreamland Cup 2026 Final"]
+[Site "RealBridge"]
+[Date "2026.12.22"]
+[Board "13"]
+[West "Jay Tang#"]
+[North "Teresasun#"]
+[East "Jianqiao Gu#"]
+[South "Ying Wang#"]
+[Dealer "N"]
+[Vulnerable "All"]
+[Deal "N:KJ8.AKJ.876542.2 T4.Q4.AJ9.QJ9865 Q97632.986.K3.A4 A5.T7532.QT.KT73"]
+[Scoring "IMP"]
+[Declarer "S"]
+[Contract "4S"]
+[Result "10"]
+[Score "NS 620"]
+[Table "1"]
+[Room "Closed"]
+[HomeTeam "知行致远"]
+[VisitTeam "茶馆聚朋友"]
+[ScoreIMP "NS -1 EW 1"]
+[DoubleDummyTricks "6b6a56b6a54273842738"]
+[OptimumResultTable "Declarer;Denomination\2R;Result\2R"]
+N NT  6
+N  S 11
+N  H  6
+N  D 10
+N  C  5
+S NT  6
+S  S 11
+S  H  6
+S  D 10
+S  C  5
+E NT  4
+E  S  2
+E  H  7
+E  D  3
+E  C  8
+W NT  4
+W  S  2
+W  H  7
+W  D  3
+W  C  8
+[OptimumScore "NS +650"]
+[Competition "Teams"]
+% RBDATA 18,0,3,117,154,45,80,71,72,146,78,50,23,304,391,31,33,42,39,14,19,51,37,167,37,56,113,19,189,221,52,76,17,58,67,90,29,296,57,40,43,103,32,88,36,15,36,14,22,18,89,20,13,13
+[Auction "N"]
+1D Pass 1S Pass 
+2S Pass 4S Pass 
+Pass Pass 
+[Play "W"]
+C3 C2 CJ CA 
+C7 S8 C5 C4 
+SA SK S4 S2 
+S5 SJ ST SQ 
+H2 D2 C9 S9 
+H3 D4 C6 S7 
+H7 HJ HQ H6 
+CT D5 CQ S3 
+H5 HK H4 H8 
+DT D6 DA D3 
+-  -  C8 -  
+*
+
+[Event "Dreamland Cup 2026 Final"]
+[Site "RealBridge"]
+[Date "2026.12.22"]
+[Board "14"]
+[West "Kevin Xyou#"]
+[North "Xi Xing#"]
+[East "Xinshan Zhao#"]
+[South "Suyan Liu#"]
+[Dealer "E"]
+[Vulnerable "-"]
+[Deal "N:JT3.T94.J52.AKT2 A.AJ8532.AT964.J Q972.Q.K3.Q98765 K8654.K76.Q87.43"]
+[Scoring "IMP"]
+[Declarer "E"]
+[Contract "4H"]
+[Result "11"]
+[Score "NS -450"]
+[Table "2"]
+[Room "Open"]
+[HomeTeam "知行致远"]
+[VisitTeam "茶馆聚朋友"]
+[ScoreIMP "NS 1 EW -1"]
+[DoubleDummyTricks "451184511877bb477bb4"]
+[OptimumResultTable "Declarer;Denomination\2R;Result\2R"]
+N NT  4
+N  S  5
+N  H  1
+N  D  1
+N  C  8
+S NT  4
+S  S  5
+S  H  1
+S  D  1
+S  C  8
+E NT  7
+E  S  7
+E  H 11
+E  D 11
+E  C  4
+W NT  7
+W  S  7
+W  H 11
+W  D 11
+W  C  4
+[OptimumScore "NS -450"]
+[Competition "Teams"]
+% RBDATA 17,2,1,204,147,278,51,259,38,781,31,652,40,85,216,170,34,43,47,14,7,55,39,7,9,18,26,8,9,21,22,8,30,24,42,14,34,47,14,14,5,16,26,6,10
+[Auction "E"]
+1H Pass 2H Pass 
+3D Pass 4H Pass 
+Pass Pass 
+[Play "S"]
+S7 S8 ST SA 
+HQ H6 H4 HA 
+C5 H7 HT HJ 
+C6 HK H9 H2 
+S2 SK S3 CJ 
+DK DQ D5 D4 
+C7 C3 CK H5 
+D3 D7 D2 DA 
+*
+
+[Event "Dreamland Cup 2026 Final"]
+[Site "RealBridge"]
+[Date "2026.12.22"]
+[Board "14"]
+[West "Jay Tang#"]
+[North "Teresasun#"]
+[East "Jianqiao Gu#"]
+[South "Ying Wang#"]
+[Dealer "E"]
+[Vulnerable "-"]
+[Deal "N:JT3.T94.J52.AKT2 A.AJ8532.AT964.J Q972.Q.K3.Q98765 K8654.K76.Q87.43"]
+[Scoring "IMP"]
+[Declarer "E"]
+[Contract "4H"]
+[Result "12"]
+[Score "NS -480"]
+[Table "1"]
+[Room "Closed"]
+[HomeTeam "知行致远"]
+[VisitTeam "茶馆聚朋友"]
+[ScoreIMP "NS -1 EW 1"]
+[DoubleDummyTricks "451184511877bb477bb4"]
+[OptimumResultTable "Declarer;Denomination\2R;Result\2R"]
+N NT  4
+N  S  5
+N  H  1
+N  D  1
+N  C  8
+S NT  4
+S  S  5
+S  H  1
+S  D  1
+S  C  8
+E NT  7
+E  S  7
+E  H 11
+E  D 11
+E  C  4
+W NT  7
+W  S  7
+W  H 11
+W  D 11
+W  C  4
+[OptimumScore "NS -450"]
+[Competition "Teams"]
+% RBDATA 17,0,3,181,147,220,90,51,65,61,33,90,117,72,72,21,73,128,45,24,54,28,57,20,38,26,93,22,58,13,22,24,27,17,49,30,29,21,26
+[Auction "E"]
+1H Pass 2H =1= Pass 
+4H Pass Pass Pass 
+[Note "1: 7-10"]
+[Play "S"]
+S7 S4 ST SA 
+HQ HK H4 H2 
+S2 SK S3 CJ 
+C6 H6 H9 HJ 
+C5 H7 HT HA 
+D3 D7 D5 DA 
+DK D8 D2 D4 
+*
+
+[Event "Dreamland Cup 2026 Final"]
+[Site "RealBridge"]
+[Date "2026.12.22"]
+[Board "15"]
+[West "Kevin Xyou#"]
+[North "Xi Xing#"]
+[East "Xinshan Zhao#"]
+[South "Suyan Liu#"]
+[Dealer "S"]
+[Vulnerable "NS"]
+[Deal "N:K643.AQ3.T4.KQ96 J97.K98742.972.4 T852.5.AK65.T732 AQ.JT6.QJ83.AJ85"]
+[Scoring "IMP"]
+[Declarer "W"]
+[Contract "2H"]
+[Result "8"]
+[Score "NS -110"]
+[Table "2"]
+[Room "Open"]
+[HomeTeam "知行致远"]
+[VisitTeam "茶馆聚朋友"]
+[ScoreIMP "NS 1 EW -1"]
+[DoubleDummyTricks "69569695696386473864"]
+[OptimumResultTable "Declarer;Denomination\2R;Result\2R"]
+N NT  6
+N  S  9
+N  H  5
+N  D  6
+N  C  9
+S NT  6
+S  S  9
+S  H  5
+S  D  6
+S  C  9
+E NT  6
+E  S  3
+E  H  8
+E  D  6
+E  C  4
+W NT  7
+W  S  3
+W  H  8
+W  D  6
+W  C  4
+[OptimumScore "NS +140"]
+[Competition "Teams"]
+% RBDATA 7,2,1,112,261,75,126,184,62,62,89,169,30,321,31,42,63,32,34,9,193,607,42,44,698,42,26,18,13,19,50,59,58,44,23,11,32,24,25,9,16,21,76,15
+[Auction "S"]
+Pass 1NT =1= Pass 2D =2= 
+Pass 2H Pass Pass 
+Pass 
+[Note "1: 15-17"]
+[Note "2: h"]
+[Play "N"]
+CK C4 C2 CA 
+HA H2 H5 HJ 
+C6 H7 C3 C5 
+S3 S7 S8 SA 
+H3 HK D5 HT 
+D4 D2 DK D3 
+SK S9 S2 SQ 
+HQ H4 CT H6 
+*
+
+[Event "Dreamland Cup 2026 Final"]
+[Site "RealBridge"]
+[Date "2026.12.22"]
+[Board "15"]
+[West "Jay Tang#"]
+[North "Teresasun#"]
+[East "Jianqiao Gu#"]
+[South "Ying Wang#"]
+[Dealer "S"]
+[Vulnerable "NS"]
+[Deal "N:K643.AQ3.T4.KQ96 J97.K98742.972.4 T852.5.AK65.T732 AQ.JT6.QJ83.AJ85"]
+[Scoring "IMP"]
+[Declarer "W"]
+[Contract "2H"]
+[Result "9"]
+[Score "NS -140"]
+[Table "1"]
+[Room "Closed"]
+[HomeTeam "知行致远"]
+[VisitTeam "茶馆聚朋友"]
+[ScoreIMP "NS -1 EW 1"]
+[DoubleDummyTricks "69569695696386473864"]
+[OptimumResultTable "Declarer;Denomination\2R;Result\2R"]
+N NT  6
+N  S  9
+N  H  5
+N  D  6
+N  C  9
+S NT  6
+S  S  9
+S  H  5
+S  D  6
+S  C  9
+E NT  6
+E  S  3
+E  H  8
+E  D  6
+E  C  4
+W NT  7
+W  S  3
+W  H  8
+W  D  6
+W  C  4
+[OptimumScore "NS +140"]
+[Competition "Teams"]
+% RBDATA 7,0,3,177,88,52,121,36,38,33,40,139,125,106,31,33,55,53,22,22,41,30,29,18,149,362,34,15,21,27,92,58,88,26,27,18,47,81,20,19,26,19,31,12
+[Auction "S"]
+Pass 1NT =1= Pass 2D =2= 
+Pass 2H Pass Pass 
+Pass 
+[Note "1: 15-17"]
+[Note "2: H"]
+[Play "N"]
+CK C4 C2 CA 
+HA H2 H5 HJ 
+DT D2 DK D3 
+S3 S7 S8 SA 
+H3 H8 D5 H6 
+HQ HK C3 HT 
+D4 D7 DA D8 
+SK S9 S2 SQ 
+*
+
+[Event "Dreamland Cup 2026 Final"]
+[Site "RealBridge"]
+[Date "2026.12.22"]
+[Board "16"]
+[West "Kevin Xyou#"]
+[North "Xi Xing#"]
+[East "Xinshan Zhao#"]
+[South "Suyan Liu#"]
+[Dealer "W"]
+[Vulnerable "EW"]
+[Deal "N:KJ763.A8765.76.T AQ542.432.QJ8.83 98.QJ.AT942.AQ95 T.KT9.K53.KJ7642"]
+[Scoring "IMP"]
+[Declarer "W"]
+[Contract "2CX"]
+[Result "8"]
+[Score "NS -180"]
+[Table "2"]
+[Room "Open"]
+[HomeTeam "知行致远"]
+[VisitTeam "茶馆聚朋友"]
+[ScoreIMP "NS 3 EW -3"]
+[DoubleDummyTricks "68985679756545865458"]
+[OptimumResultTable "Declarer;Denomination\2R;Result\2R"]
+N NT  6
+N  S  8
+N  H  9
+N  D  8
+N  C  5
+S NT  6
+S  S  7
+S  H  9
+S  D  7
+S  C  5
+E NT  6
+E  S  5
+E  H  4
+E  D  5
+E  C  8
+W NT  6
+W  S  5
+W  H  4
+W  D  5
+W  C  8
+[OptimumScore "NS +140"]
+[Competition "Teams"]
+% RBDATA 5,2,1,194,78,63,37,72,52,312,60,100,55,182,31,18,13,78,30,10,32,16,13,20,42,123,26,38,243,19,30,11,13,33,11,15,1771,26,20,45,20,84,1170,18,23,21,11,27
+[Auction "W"]
+Pass Pass Pass 1D 
+2C X Pass Pass 
+Pass 
+[Play "N"]
+D7 DQ DA D5 
+HA H2 HQ HK 
+H8 H3 HJ HT 
+D6 D8 D2 D3 
+CT C3 CA C4 
+H6 DJ D4 DK 
+S3 SA S8 ST 
+S6 C8 C5 CJ 
+H5 S2 C9 CK 
+*
+
+[Event "Dreamland Cup 2026 Final"]
+[Site "RealBridge"]
+[Date "2026.12.22"]
+[Board "16"]
+[West "Jay Tang#"]
+[North "Teresasun#"]
+[East "Jianqiao Gu#"]
+[South "Ying Wang#"]
+[Dealer "W"]
+[Vulnerable "EW"]
+[Deal "N:KJ763.A8765.76.T AQ542.432.QJ8.83 98.QJ.AT942.AQ95 T.KT9.K53.KJ7642"]
+[Scoring "IMP"]
+[Declarer "S"]
+[Contract "3NTX"]
+[Result "7"]
+[Score "NS -300"]
+[Table "1"]
+[Room "Closed"]
+[HomeTeam "知行致远"]
+[VisitTeam "茶馆聚朋友"]
+[ScoreIMP "NS -3 EW 3"]
+[DoubleDummyTricks "68985679756545865458"]
+[OptimumResultTable "Declarer;Denomination\2R;Result\2R"]
+N NT  6
+N  S  8
+N  H  9
+N  D  8
+N  C  5
+S NT  6
+S  S  7
+S  H  9
+S  D  7
+S  C  5
+E NT  6
+E  S  5
+E  H  4
+E  D  5
+E  C  8
+W NT  6
+W  S  5
+W  H  4
+W  D  5
+W  C  8
+[OptimumScore "NS +140"]
+[Competition "Teams"]
+% RBDATA 14,0,3,140,98,121,214,48,162,47,72,53,42,54,461,24,159,39,32,41,227,31,123,31,48,275,66,36,43,95,58,37,55,253,694,41,25,47,26,29,31,152,58,97,256,17,474,21,22,26,47,25,25,16,184,17,332,22,23,32,32,13,35,10,14,10,12,8,17,11,10,8,14
+[Auction "W"]
+Pass Pass Pass 1D 
+2C 2S Pass 2NT 
+Pass 3H Pass 3NT 
+Pass Pass X Pass 
+Pass Pass 
+[Play "W"]
+C6 CT C8 C5 
+HK H5 H2 HQ 
+ST SJ SQ S8 
+CK H6 C3 CQ 
+HT H7 H3 HJ 
+C2 SK SA S9 
+D3 D6 DQ DA 
+D5 D7 DJ D9 
+DK S3 D8 DT 
+H9 HA H4 D2 
+C4 S6 S2 D4 
+C7 S7 S4 C9 
+CJ H8 S5 CA 
+
+[Event "Dreamland Cup 2026 Final"]
+[Site "RealBridge"]
+[Date "2026.12.22"]
+[Board "17"]
+[West "Kevin Xyou#"]
+[North "Xi Xing#"]
+[East "Xinshan Zhao#"]
+[South "Suyan Liu#"]
+[Dealer "N"]
+[Vulnerable "-"]
+[Deal "N:AQJ.A5.A8653.K74 KT.KJT932.42.QT3 98743.76.K97.A95 652.Q84.QJT.J862"]
+[Scoring "IMP"]
+[Declarer "N"]
+[Contract "3NT"]
+[Result "9"]
+[Score "NS 400"]
+[Table "2"]
+[Room "Open"]
+[HomeTeam "知行致远"]
+[VisitTeam "茶馆聚朋友"]
+[ScoreIMP "NS -1 EW 1"]
+[DoubleDummyTricks "7a6a77a6a74372543725"]
+[OptimumResultTable "Declarer;Denomination\2R;Result\2R"]
+N NT  7
+N  S 10
+N  H  6
+N  D 10
+N  C  7
+S NT  7
+S  S 10
+S  H  6
+S  D 10
+S  C  7
+E NT  4
+E  S  3
+E  H  7
+E  D  2
+E  C  5
+W NT  4
+W  S  3
+W  H  7
+W  D  2
+W  C  5
+[OptimumScore "NS +420"]
+[Competition "Teams"]
+% RBDATA 14,2,1,289,205,155,74,353,136,120,35,245,49,37,65,685,748,175,20,16,29,18,53,283,22,221,27,21,19,11,33,22,62,15,14,15,16,27,30,17,303,22,51,21,23,19,15,37,18,20,6,19,15,8,8
+[Auction "N"]
+1D 2H X Pass 
+3H Pass 3S Pass 
+3NT Pass Pass Pass 
+[Play "E"]
+C3 CA C6 C4 
+SK S3 S6 SQ 
+CQ C5 C2 CK 
+ST S4 S5 SA 
+H3 S7 S2 SJ 
+D2 DK DJ D3 
+HK S9 HQ C7 
+HJ S8 H4 H5 
+D4 D9 DT DA 
+H2 H6 H8 HA 
+*
+
+[Event "Dreamland Cup 2026 Final"]
+[Site "RealBridge"]
+[Date "2026.12.22"]
+[Board "17"]
+[West "Jay Tang#"]
+[North "Teresasun#"]
+[East "Jianqiao Gu#"]
+[South "Ying Wang#"]
+[Dealer "N"]
+[Vulnerable "-"]
+[Deal "N:AQJ.A5.A8653.K74 KT.KJT932.42.QT3 98743.76.K97.A95 652.Q84.QJT.J862"]
+[Scoring "IMP"]
+[Declarer "S"]
+[Contract "4S"]
+[Result "10"]
+[Score "NS 420"]
+[Table "1"]
+[Room "Closed"]
+[HomeTeam "知行致远"]
+[VisitTeam "茶馆聚朋友"]
+[ScoreIMP "NS 1 EW -1"]
+[DoubleDummyTricks "7a6a77a6a74372543725"]
+[OptimumResultTable "Declarer;Denomination\2R;Result\2R"]
+N NT  7
+N  S 10
+N  H  6
+N  D 10
+N  C  7
+S NT  7
+S  S 10
+S  H  6
+S  D 10
+S  C  7
+E NT  4
+E  S  3
+E  H  7
+E  D  2
+E  C  5
+W NT  4
+W  S  3
+W  H  7
+W  D  2
+W  C  5
+[OptimumScore "NS +420"]
+[Competition "Teams"]
+% RBDATA 18,0,3,421,257,106,77,49,38,46,51,511,43,250,103,145,39,32,68,255,541,93,17,21,30,21,18,25,30,15,103,158,33,21,8,1000,49,16,19,46,35,32,17,162,36,21,19
+[Auction "N"]
+1D 2H Pass Pass 
+X Pass 2S Pass 
+3D Pass 3S Pass 
+4S Pass Pass Pass 
+[Play "W"]
+H4 HA H2 H7 
+DT D3 D2 DK 
+S2 SJ SK S3 
+H8 H5 HK H6 
+S5 SQ ST S4 
+S6 SA H3 S7 
+DJ D5 D4 D9 
+*
+
+[Event "Dreamland Cup 2026 Final"]
+[Site "RealBridge"]
+[Date "2026.12.22"]
+[Board "18"]
+[West "Kevin Xyou#"]
+[North "Xi Xing#"]
+[East "Xinshan Zhao#"]
+[South "Suyan Liu#"]
+[Dealer "E"]
+[Vulnerable "NS"]
+[Deal "N:A97.J9.7653.AQ85 84.7652.AKJ9.J92 QJT632.KQT.2.KT6 K5.A843.QT84.743"]
+[Scoring "IMP"]
+[Declarer "S"]
+[Contract "4S"]
+[Result "11"]
+[Score "NS 650"]
+[Table "2"]
+[Room "Open"]
+[HomeTeam "知行致远"]
+[VisitTeam "茶馆聚朋友"]
+[ScoreIMP "NS 0 EW -0"]
+[DoubleDummyTricks "8b77b8b77b3166231662"]
+[OptimumResultTable "Declarer;Denomination\2R;Result\2R"]
+N NT  8
+N  S 11
+N  H  7
+N  D  7
+N  C 11
+S NT  8
+S  S 11
+S  H  7
+S  D  7
+S  C 11
+E NT  3
+E  S  1
+E  H  6
+E  D  6
+E  C  2
+W NT  3
+W  S  1
+W  H  6
+W  D  6
+W  C  2
+[OptimumScore "NS +650"]
+[Competition "Teams"]
+% RBDATA 18,2,1,145,327,144,107,30,49,289,37,31,140,212,545,134,61,15,28,15,138,11,15,61,23,5,53,10,25,18
+[Auction "E"]
+Pass 1S Pass 1NT =1= 
+Pass 2S Pass 4S 
+Pass Pass Pass 
+[Note "1:  * F [0:04]"]
+[Play "W"]
+D8 D3 DK D2 
+DT D5 DA S2 
+SK SA S8 SQ 
+S5 S9 S4 S3 
+*
+
+[Event "Dreamland Cup 2026 Final"]
+[Site "RealBridge"]
+[Date "2026.12.22"]
+[Board "18"]
+[West "Jay Tang#"]
+[North "Teresasun#"]
+[East "Jianqiao Gu#"]
+[South "Ying Wang#"]
+[Dealer "E"]
+[Vulnerable "NS"]
+[Deal "N:A97.J9.7653.AQ85 84.7652.AKJ9.J92 QJT632.KQT.2.KT6 K5.A843.QT84.743"]
+[Scoring "IMP"]
+[Declarer "S"]
+[Contract "4S"]
+[Result "11"]
+[Score "NS 650"]
+[Table "1"]
+[Room "Closed"]
+[HomeTeam "知行致远"]
+[VisitTeam "茶馆聚朋友"]
+[ScoreIMP "NS -0 EW 0"]
+[DoubleDummyTricks "8b77b8b77b3166231662"]
+[OptimumResultTable "Declarer;Denomination\2R;Result\2R"]
+N NT  8
+N  S 11
+N  H  7
+N  D  7
+N  C 11
+S NT  8
+S  S 11
+S  H  7
+S  D  7
+S  C 11
+E NT  3
+E  S  1
+E  H  6
+E  D  6
+E  C  2
+W NT  3
+W  S  1
+W  H  6
+W  D  6
+W  C  2
+[OptimumScore "NS +650"]
+[Competition "Teams"]
+% RBDATA 18,0,3,229,34,64,100,234,79,50,140,45,30,39,32,179,46,22,37,42,18,63,42,39,23,10,59,40,26,20
+[Auction "E"]
+Pass 1S Pass 1NT 
+Pass 2S Pass 4S 
+Pass Pass Pass 
+[Play "W"]
+D4 D3 DK D2 
+D8 D5 DA S2 
+SK SA S4 SQ 
+S5 S7 S8 ST 
+*
+
+[Event "Dreamland Cup 2026 Final"]
+[Site "RealBridge"]
+[Date "2026.12.22"]
+[Board "19"]
+[West "Kevin Xyou#"]
+[North "Xi Xing#"]
+[East "Xinshan Zhao#"]
+[South "Suyan Liu#"]
+[Dealer "S"]
+[Vulnerable "EW"]
+[Deal "N:AT985.A743.3.K85 .JT8.QJ875.AT763 Q643.K92.A96.Q94 KJ72.Q65.KT42.J2"]
+[Scoring "IMP"]
+[Declarer "N"]
+[Contract "4S"]
+[Result "8"]
+[Score "NS -100"]
+[Table "2"]
+[Room "Open"]
+[HomeTeam "知行致远"]
+[VisitTeam "茶馆聚朋友"]
+[ScoreIMP "NS -2 EW 2"]
+[DoubleDummyTricks "79846798466459664596"]
+[OptimumResultTable "Declarer;Denomination\2R;Result\2R"]
+N NT  7
+N  S  9
+N  H  8
+N  D  4
+N  C  6
+S NT  7
+S  S  9
+S  H  8
+S  D  4
+S  C  6
+E NT  6
+E  S  4
+E  H  5
+E  D  9
+E  C  6
+W NT  6
+W  S  4
+W  H  5
+W  D  9
+W  C  6
+[OptimumScore "NS +140"]
+[Competition "Teams"]
+% RBDATA 18,2,1,110,78,31,118,103,138,281,84,148,36,36,37,294,106,32,25,137,39,22,21,179,55,31,49,252,37,978,44,51,45,75,77,252,40,9,18,13,18,10,16,13,33,14,25,22,16,15,59,25,26,44,5,22,25,52,11,14,9,12,8,7,11,5,10
+[Auction "S"]
+Pass Pass 1S Pass 
+2C =1= Pass 2H Pass 
+4S Pass Pass Pass 
+[Note "1:  * 3-way drury  [0:09] * can be 3S Cons/4S Cons/4S Limit [0:41]"]
+[Play "E"]
+DQ DA D2 D3 
+C3 S3 S2 SA 
+H8 H9 HQ H3 
+C6 CQ CJ C5 
+D5 D6 DT S5 
+HJ H2 H6 HA 
+HT HK H5 H4 
+D7 D9 DK ST 
+D8 C4 S7 H7 
+CT C9 C2 C8 
+CA S4 SJ CK 
+C7 S6 SK S8 
+DJ SQ D4 S9 
+
+[Event "Dreamland Cup 2026 Final"]
+[Site "RealBridge"]
+[Date "2026.12.22"]
+[Board "19"]
+[West "Jay Tang#"]
+[North "Teresasun#"]
+[East "Jianqiao Gu#"]
+[South "Ying Wang#"]
+[Dealer "S"]
+[Vulnerable "EW"]
+[Deal "N:AT985.A743.3.K85 .JT8.QJ875.AT763 Q643.K92.A96.Q94 KJ72.Q65.KT42.J2"]
+[Scoring "IMP"]
+[Declarer "N"]
+[Contract "4S"]
+[Result "9"]
+[Score "NS -50"]
+[Table "1"]
+[Room "Closed"]
+[HomeTeam "知行致远"]
+[VisitTeam "茶馆聚朋友"]
+[ScoreIMP "NS 2 EW -2"]
+[DoubleDummyTricks "79846798466459664596"]
+[OptimumResultTable "Declarer;Denomination\2R;Result\2R"]
+N NT  7
+N  S  9
+N  H  8
+N  D  4
+N  C  6
+S NT  7
+S  S  9
+S  H  8
+S  D  4
+S  C  6
+E NT  6
+E  S  4
+E  H  5
+E  D  9
+E  C  6
+W NT  6
+W  S  4
+W  H  5
+W  D  9
+W  C  6
+[OptimumScore "NS +140"]
+[Competition "Teams"]
+% RBDATA 18,0,3,133,46,60,54,163,252,414,53,34,86,259,225,40,24,29,42,27,52,527,51,28,19,25,107,32,14,354,34,27,26,28,26,26,22,239,48,25,86,18,31,31,34,1467,52,34,30,140,46,55,94,16,27,67,25,24,93,23,22,10,20,19,14
+[Auction "S"]
+Pass Pass 1S 2NT =1= 
+3D =2= 3NT 4S Pass 
+Pass Pass 
+[Note "1:  * mm [0:06]"]
+[Note "2: LR"]
+[Play "E"]
+DQ DA D2 D3 
+D5 S3 S2 S9 
+H8 HK H6 H3 
+C3 S4 SJ SA 
+HJ H2 H5 HA 
+HT H9 HQ H4 
+D7 D6 DK S5 
+C6 CQ C2 C5 
+D8 D9 DT S8 
+C7 C4 S7 H7 
+CT S6 SK ST 
+CA C9 CJ CK 
+DJ SQ D4 C8 
+
+[Event "Dreamland Cup 2026 Final"]
+[Site "RealBridge"]
+[Date "2026.12.22"]
+[Board "20"]
+[West "Kevin Xyou#"]
+[North "Xi Xing#"]
+[East "Xinshan Zhao#"]
+[South "Suyan Liu#"]
+[Dealer "W"]
+[Vulnerable "All"]
+[Deal "N:KT543.62.4.KQT85 Q9.KQJ854.AJ2.A9 A862.A.QT983.J32 J7.T973.K765.764"]
+[Scoring "IMP"]
+[Declarer "N"]
+[Contract "4S"]
+[Result "11"]
+[Score "NS 650"]
+[Table "2"]
+[Room "Open"]
+[HomeTeam "知行致远"]
+[VisitTeam "茶馆聚朋友"]
+[ScoreIMP "NS -4 EW 4"]
+[DoubleDummyTricks "6b57b6b57b3286232862"]
+[OptimumResultTable "Declarer;Denomination\2R;Result\2R"]
+N NT  6
+N  S 11
+N  H  5
+N  D  7
+N  C 11
+S NT  6
+S  S 11
+S  H  5
+S  D  7
+S  C 11
+E NT  3
+E  S  2
+E  H  8
+E  D  6
+E  C  2
+W NT  3
+W  S  2
+W  H  8
+W  D  6
+W  C  2
+[OptimumScore "NS +650"]
+[Competition "Teams"]
+% RBDATA 18,2,1,81,35,49,203,283,70,419,38,40,30,69,451,19,23,23,9,13,11,14,19,7,65,87,18,12,21,25,14,20
+[Auction "W"]
+Pass Pass 1H X 
+2H 4S Pass Pass 
+Pass 
+[Play "E"]
+HK HA H7 H2 
+S9 SA S7 S3 
+SQ S2 SJ SK 
+CA C2 C7 C5 
+C9 C3 C6 CQ 
+*
+
+[Event "Dreamland Cup 2026 Final"]
+[Site "RealBridge"]
+[Date "2026.12.22"]
+[Board "20"]
+[West "Jay Tang#"]
+[North "Teresasun#"]
+[East "Jianqiao Gu#"]
+[South "Ying Wang#"]
+[Dealer "W"]
+[Vulnerable "All"]
+[Deal "N:KT543.62.4.KQT85 Q9.KQJ854.AJ2.A9 A862.A.QT983.J32 J7.T973.K765.764"]
+[Scoring "IMP"]
+[Declarer "E"]
+[Contract "5HX"]
+[Result "8"]
+[Score "NS 800"]
+[Table "1"]
+[Room "Closed"]
+[HomeTeam "知行致远"]
+[VisitTeam "茶馆聚朋友"]
+[ScoreIMP "NS 4 EW -4"]
+[DoubleDummyTricks "6b57b6b57b3286232862"]
+[OptimumResultTable "Declarer;Denomination\2R;Result\2R"]
+N NT  6
+N  S 11
+N  H  5
+N  D  7
+N  C 11
+S NT  6
+S  S 11
+S  H  5
+S  D  7
+S  C 11
+E NT  3
+E  S  2
+E  H  8
+E  D  6
+E  C  2
+W NT  3
+W  S  2
+W  H  8
+W  D  6
+W  C  2
+[OptimumScore "NS +650"]
+[Competition "Teams"]
+% RBDATA 22,0,3,121,104,243,170,70,81,341,219,38,34,39,30,19,90,99,143,46,141,20,25,19,231,62,23,39,37,40,44,23,18,20,26,26,33,24,24,10,73,74,22,15,30,29,18,15,16,28,19,17,44,103,18,17,14,51,10,37,22
+[Auction "W"]
+Pass Pass 1H X 
+3H 4S 5H Pass 
+Pass X Pass Pass 
+Pass 
+[Play "S"]
+SA S7 S3 SQ 
+S6 SJ SK S9 
+DQ DK D4 DJ 
+HA H3 H2 HK 
+DT D5 H6 D2 
+C3 C4 CK CA 
+S2 H7 S4 HQ 
+S8 H9 S5 H4 
+D3 D6 C5 DA 
+D8 HT C8 H8 
+D9 D7 CT C9 
+C2 -  -  -  
+*
